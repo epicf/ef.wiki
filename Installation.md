@@ -6,9 +6,11 @@ On Debian GNU/Linux:
 2) Install necessary libraries( boost, petsc, hdf5 ):
 
 3) Obtain the sources:
+
     git clone https://github.com/epicf/epicf
 
 4) Compile:
+
     cd epicf-dir 
     make 
 
@@ -20,6 +22,7 @@ use python and 'h5py' library. You'll need python3, numpy and matplotlib.
 2) Epicf comes with FreeCAD module. FreeCAD is a parametric 3d-modelling software. 
 To use FreeCAD module, install FreeCAD and create a link from it's module directory
 (typically, ~/.FreeCAD/Mod, to 'freecad' folder in distribution.
+
     ln -s /home/noway/progs/c/pic/freecad/ .FreeCAD/Mod/epicf
 
 3) Paraview.
@@ -29,6 +32,7 @@ To perform complex visualization of large amount of data several excellent tools
 Two of the are 'Paraview' and 'Visit' [links]. Epicf comes with paraview 'plugin'.
 Create a link from Paraview macros directory to 'epcif_paraview_loader.py' script in 
 epicf distribution.
+
     ln -s /home/noway/progs/paraview/epicf_macros/epicf.py /home/noway/.config/ParaView/Macros/epicf.py
 
 # Note on installation on HPC clusters:
