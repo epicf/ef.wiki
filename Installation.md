@@ -15,6 +15,7 @@ On Debian GNU/Linux:
     make 
 
 ## Optional dependencies
+1) Hdftools and hdfview are helpfull in order to examine output files. 
 
 1) While there are many tools to work with hdf5 files, examples in the repositories
 use python and 'h5py' library. You'll need python3, numpy and matplotlib.
