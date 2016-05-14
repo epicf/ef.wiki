@@ -19,6 +19,22 @@ Drop PETSc as Poisson' solver. Switch to something faster and more specialized.
 
 **Speed improvement**
 
+1. Improve existing support for parrallel execution on CPU (MPI).
+
+2. Implement support for parallel execution on GPU.
+
 **Better control of simulation process**
 
- 
+1. Continue interrupted execution using one of output files as starting point.
+
+2. Import electromagnetic fields calculated in external programms.
+
+3. Import particle distribution from external programms. 
+
+4. Better control of particle sources: number of generated particles varies with time, 
+support for various momentum distributions.
+
+5. Visualize intermediate results.
+
+6. Choose data to save and saving periodicity.
+
