@@ -1,9 +1,14 @@
-Epicf is a software for simulation of dynamics of large number of charged particles. Primary areas of application are accelerator science and plasma physics. 
+Epicf is a software for simulation of dynamics of charged particles. Primary areas of application are accelerator science and plasma physics. 
 
-In high energy physics, many state-of-the-art specialized tools exists to simulate various aspects of beam dynamics.
-In epicf, relativistic dynamics is not yet implemented, and the focus is on low-energy beams, such that can be found in ion sources and electron guns.  
+Epicf focuses on nonrelativistic energies. 
+Currently, particular emphasis is placed on low-energy beams, such that can be found in ion sources and electron guns.
 
-External electromagnetic field can be specified(?).  
-Besides, particle self-interaction is taken into account with particle-in-cell method.
+Particles dynamics is traced under action of external electromagnetic fields. 
+Particle self-interaction is taken into account with particle-in-cell method.
 
-Attention is given to integration with CAD software. An experimental plugin for FreeCAD exists, which simplifies geometry modelling process. 
+Attention is given to integration with CAD software to allow simulation of complex real-life experimental setups.
+A plugin for FreeCAD exists.
+
+Epicf is a free software, with source code being open and avaible for modification and redistribution. 
+It is written mostly in C++. 
+MPI support allows for execution in multiprocessor environment.
