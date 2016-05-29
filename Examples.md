@@ -30,7 +30,9 @@ It is possible to read from them timestep and particle position, therefore obtai
 
 In the plotting script, first all *.h5 files in the directory are found.
 Then, time moment and particle position are read from each of them. 
-This numerical trajectory is then plotted against analytical.
+These data are numerical trajectory. For analytical trajectory initial position and 
+momentum are necessary. They are extracted from [t=0] file. 
+Then, numerical trajectory is plotted against analytical. 
 
 Apart from trajectory, kinetic energy is also plotted. 
 In theory, particle should not gain or loss any energy by interacting with magnetic field. 
