@@ -2,7 +2,7 @@
 
 ### Single particle in a uniform magnetic field
 In this example, we compare exact analytical trajectory for a charged particle
-moving in a uniform magnetic field with numerical simulations. 
+moving in a uniform magnetic field with results of numerical simulation. 
 
 It is well know, that a charged particle moves in uniform magnetic field 
 in spiral trajectory [wiki].
