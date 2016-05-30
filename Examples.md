@@ -1,7 +1,33 @@
 ### Single particle in a free space
+Dynamics of a single particle in a free space is the simplest kind of simulation.
+It allows to check some basic functionality of the program and to become familiar with results postprocessing.
+
+In the absence of external forces, a body moves in straight line with constant speed
+[enq].
+
+To perform simulation, we need to prepare a config file. 
+First, we need to set total time of simulation and time step. 
+Besides, we need a frequency of writing output files to disk.
+[conf part].
+
+Next, we need to define a computation volume. 
+It's size and it's discretization by rectangular grid. 
+[conf part]
+
+Next, a particle source. 
+We need a single particle at startup [pars], somewhere in the middle of computation volume[pars].
+It's momentum can be arbitrary. 
+[conf part]
+
+Boundary conditions. In a free space, potentials on each boundary should
+be equal. 
+[conf part]
+
+
+
 
 ### Single particle in a uniform magnetic field
-In this example, we compare exact analytical trajectory for a charged particle
+In this example, we compare exact analytical trajectory of a charged particle
 moving in a uniform magnetic field with results of numerical simulation. 
 
 It is well know, that a charged particle moves in uniform magnetic field 
