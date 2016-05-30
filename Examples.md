@@ -23,8 +23,47 @@ Boundary conditions. In a free space, potentials on each boundary should
 be equal. 
 [conf part]
 
+Particle interaction mode. 
+Since there is only one particle, there is no need to use PIC method, and noninteracting mode is enough.
+Moreover, PIC will lead to wrong results. 
+[conf part].
 
+The last step is to specify output file names. They will be of the form [form].
+[conf part].
 
+Feed this config to 'epicf' and wait until it finishes simulation.
+[console cmd].
+
+After the simulation, a bunch of *.h5 files will emerge in the directory.
+To open them and glance over the results, an 'hdfview' program is a convenient tool.
+In this simulation, two places are of interest: 'current time' and particle postition
+and velocity at this time moment.
+[hdfview fig.]
+
+If we were able to extract [t,pos,moment] from each file, we would obtain numerical trajectory, which could be compared with the analytical one. 
+Data extraction and comparison are accomplished with python script. 
+
+It uses 'h5py' library to work with h5 files. 
+And 'matplotlib' to perform plotting of the trajectory. 
+[code]
+
+To extract data, first we find all *.h5 files in the current directory.
+[code]
+
+Then script iterates over them and extracts a relevant data from each one. 
+[code].
+In the end of this process, 'num' array contains positions and velocities of particle at different
+time steps. In is convenient to sort it over time values
+[code].
+
+We have a numerical trajectory. 
+For analytical trajectory, we need initial position and momentum.
+They can be extracted directly from numerical trajectory
+[code].
+
+Finally, both numerical and analytical trajectories are plotted in 3d and side views. 
+Px, py, and pz momenta are also compared. 
+[figs].
 
 ### Single particle in a uniform magnetic field
 In this example, we compare exact analytical trajectory of a charged particle
