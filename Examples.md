@@ -139,6 +139,13 @@ They can be extracted directly from numerical trajectory
 
 Finally, both numerical and analytical trajectories are plotted in 3d and side views. 
 Px, py, and pz momenta are also compared. 
+
+    def plot_trajectories( num , an ):
+        plot_3d( num, an )
+        plot_2d( num, an )
+        plot_kin_en( num , an )
+
+This results in the following figures:
 [figs].
 
 ### Single particle in a uniform magnetic field
