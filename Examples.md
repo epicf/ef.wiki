@@ -102,13 +102,35 @@ And 'matplotlib' to perform plotting of the trajectory.
     from mpl_toolkits.mplot3d import Axes3D 
 
 To extract data, first we find all *.h5 files in the current directory.
-[code]
 
-Then script iterates over them and extracts a relevant data from each one. 
-[code].
+    def find_necessary_out_files():
+        os.chdir("./")
+        h5files = []
+        for file in glob.glob("single_particle_mgn_field_[0-9]*.h5"):
+            h5files.append( file )
+        return h5files
+
+Then script iterates over them and extracts a relevant data from each one
+
+    def extract_time_pos_mom( h5file ):
+        h5 = h5py.File( h5file, mode="r")
+        t = h5["/Time_grid"].attrs["current_time"][0]
+        t_pos_mom = ()
+        if ( len(h5["/Particle_sources/emit_single_particle"]) > 0 ):
+            particle = h5["/Particle_sources/emit_single_particle"][0]
+            xyz = list( particle[1] )
+            pxpypz = list( particle[2] )
+            t_pos_mom = tuple( [t] + xyz + pxpypz )
+        h5.close()
+        return( t_pos_mom )
+
 In the end of this process, 'num' array contains positions and velocities of particle at different
 time steps. In is convenient to sort it over time values
-[code].
+
+    def remove_empty_and_sort_by_time( num_trajectory ):
+        removed_empty = [ x for x in num_trajectory if x ]
+        sorted_by_time = sorted( removed_empty, key = lambda x: x[0] )
+        return ( sorted_by_time )
 
 We have a numerical trajectory. 
 For analytical trajectory, we need initial position and momentum.
