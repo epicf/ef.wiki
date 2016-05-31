@@ -121,13 +121,21 @@ To extract data, first we find all *.h5 files in the current directory `out_file
 Then script iterates over them and extracts a relevant data from each one `for f in out_files:
 num_trajectory.append( extract_time_pos_mom( f ) )`    
 In the end of this process, 'num' array contains positions and velocities of particle at different
-time steps. In is convenient to sort it over time values  `num_trajectory = remove_empty_and_sort_by_time( num_trajectory )`
+time steps. In is convenient to sort it over time values  
+`num_trajectory = remove_empty_and_sort_by_time( num_trajectory )`
 
 
 We have a numerical trajectory. 
 For analytical trajectory, we need initial position and momentum.
-They can be extracted directly from numerical trajectory
-[code].
+They can be extracted directly from numerical trajectory 
+( see `def eval_an_trajectory_at_num_time_points( num_trajectory ):` )
+
+    global B0, q, m
+    B0 = extract_magn_field( initial_h5 )
+    q, m = extract_particle_charge_and_mass( initial_h5 )
+    global x0, y0, z0, px0, py0, pz0, vx0, vy0, vz0
+    x0, y0, z0, px0, py0, pz0 = extract_initial_pos_and_mom( initial_h5 )
+    vx0, vy0, vz0 = px0/m, py0/m, pz0/m 
 
 Finally, both numerical and analytical trajectories are plotted in 3d and side views. 
 Px, py, and pz momenta are also compared. 
