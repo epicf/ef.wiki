@@ -12,3 +12,5 @@ A plugin for FreeCAD exists.
 Epicf is a free software, with source code being open and avaible for modification and redistribution. 
 It is written mostly in C++. 
 MPI support allows for execution in multiprocessor environment.
+
+Development goals are [short version] and described in detail in the appropriate wiki section. [link].
