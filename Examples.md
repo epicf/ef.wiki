@@ -101,14 +101,27 @@ And 'matplotlib' to perform plotting of the trajectory.
     import matplotlib.pyplot as plt
     from mpl_toolkits.mplot3d import Axes3D 
 
+Let's examine the process of obtaining numerical trajectory:
+ 
+   def extract_num_trajectory_from_out_files():
+        out_files = find_necessary_out_files()    
+
+        num_trajectory = []
+        for f in out_files:
+            num_trajectory.append( extract_time_pos_mom( f ) )    
+
+        num_trajectory = remove_empty_and_sort_by_time( num_trajectory )
+        num_trajectory = np.array( num_trajectory, 
+                                   dtype=[('t','float'),
+                                          ('x','float'), ('y','float'), ('z','float'),
+                                          ('px','float'), ('py','float'), ('pz','float') ] )
+        return( num_trajectory )
+
 To extract data, first we find all *.h5 files in the current directory.
 
-    def find_necessary_out_files():
-        os.chdir("./")
-        h5files = []
-        for file in glob.glob("single_particle_mgn_field_[0-9]*.h5"):
-            h5files.append( file )
-        return h5files
+    out_files = find_necessary_out_files() 
+
+
 
 Then script iterates over them and extracts a relevant data from each one
 
