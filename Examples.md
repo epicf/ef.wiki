@@ -103,7 +103,7 @@ And 'matplotlib' to perform plotting of the trajectory.
 
 Let's examine the process of obtaining numerical trajectory:
  
-   def extract_num_trajectory_from_out_files():
+    def extract_num_trajectory_from_out_files():
         out_files = find_necessary_out_files()    
 
         num_trajectory = []
