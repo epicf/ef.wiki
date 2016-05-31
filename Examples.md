@@ -8,31 +8,74 @@ In the absence of external forces, a body moves in straight line with constant s
 To perform simulation, we need to prepare a config file. 
 First, we need to set total time of simulation and time step. 
 Besides, we need a frequency of writing output files to disk.
-[conf part].
+
+    [Time grid]
+    total_time = 6e-3
+    time_step_size = 1.0e-8
+    time_save_step = 1.0e-5
 
 Next, we need to define a computation volume. 
 It's size and it's discretization by rectangular grid. 
-[conf part]
+
+    [Spatial mesh]
+    grid_x_size = 1.0
+    grid_x_step = 0.1
+    grid_y_size = 3.0
+    grid_y_step = 0.3
+    grid_z_size = 5.0
+    grid_z_step = 0.5
 
 Next, a particle source. 
 We need a single particle at startup [pars], somewhere in the middle of computation volume[pars].
 It's momentum can be arbitrary. 
-[conf part]
+
+    [Source.emit_single_particle]
+    particle_source_initial_number_of_particles = 1
+    particle_source_particles_to_generate_each_step = 0
+    particle_source_x_left = 0.50
+    particle_source_x_right = 0.51
+    particle_source_y_bottom = 1.50
+    particle_source_y_top = 1.51
+    particle_source_z_near = 2.50
+    particle_source_z_far = 2.51
+    particle_source_mean_momentum_x = 1.0e-19
+    particle_source_mean_momentum_y = 1.0e-19
+    particle_source_mean_momentum_z = 1.0e-19
+    particle_source_temperature = 0.0
+    # macroparticle of 100000 protons
+    particle_source_charge = 4.8e-4
+    particle_source_mass = 1.6e-18
 
 Boundary conditions. In a free space, potentials on each boundary should
 be equal. 
-[conf part]
+
+    [Boundary conditions]
+    boundary_phi_left = 0.0 
+    boundary_phi_right = 0.0
+    boundary_phi_bottom = 0.0
+    boundary_phi_top = 0.0
+    boundary_phi_near = 0.0
+    boundary_phi_far = 0.0	
 
 Particle interaction mode. 
 Since there is only one particle, there is no need to use PIC method, and noninteracting mode is enough.
 Moreover, PIC will lead to wrong results. 
-[conf part].
+
+    [Particle interaction model]
+    # 'noninteracting' or 'PIC'; without quotes
+    particle_interaction_model = noninteracting
+    # particle_interaction_model = PIC
 
 The last step is to specify output file names. They will be of the form [form].
-[conf part].
+
+    [Output filename]
+    # No quotes; no spaces till end of line
+    output_filename_prefix = single_particle_free_space_
+    output_filename_suffix = .h5
 
 Feed this config to 'epicf' and wait until it finishes simulation.
-[console cmd].
+
+    ../../epicf.out single_particle_in_free_space.conf
 
 After the simulation, a bunch of *.h5 files will emerge in the directory.
 To open them and glance over the results, an 'hdfview' program is a convenient tool.
@@ -43,9 +86,20 @@ and velocity at this time moment.
 If we were able to extract [t,pos,moment] from each file, we would obtain numerical trajectory, which could be compared with the analytical one. 
 Data extraction and comparison are accomplished with python script. 
 
+    def main():
+        num = extract_num_trajectory_from_out_files()
+        an = eval_an_trajectory_at_num_time_points( num )
+        plot_trajectories( num , an )
+
+
 It uses 'h5py' library to work with h5 files. 
 And 'matplotlib' to perform plotting of the trajectory. 
-[code]
+
+    import os, glob
+    import h5py
+    import numpy as np
+    import matplotlib.pyplot as plt
+    from mpl_toolkits.mplot3d import Axes3D 
 
 To extract data, first we find all *.h5 files in the current directory.
 [code]
