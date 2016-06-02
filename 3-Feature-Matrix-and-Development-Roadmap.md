@@ -13,7 +13,7 @@ Drop PETSc as Poisson' solver. Switch to something faster and more specialized.
 
 2. Compare speed of various algorithms to solve Poisson' equation. Incorporate the optimal one in the programm.
 
-3. Define regions with higher modelling accuracy.
+3. Ability to specify regions where higher modelling accuracy is necessary.
 
 4. Add support for several 'mesh-particle' interpolation functions. 
 
