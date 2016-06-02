@@ -9,7 +9,7 @@ Particle self-interaction is taken into account with particle-in-cell method.
 Attention is given to integration with CAD software to allow for simulation of complex real-life experimental setups.
 A plugin for FreeCAD exists.
 
-Epicf is a free software: it's source code is open and avaible for modification and redistribution. 
+Epicf is a free software -- it's source code is open and avaible for modification and redistribution. 
 It is written mostly in C++. 
 MPI support allows for execution in multiprocessor environment.
 
