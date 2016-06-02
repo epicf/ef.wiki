@@ -6,7 +6,7 @@ Currently, particular emphasis is placed on low-energy beams, such that can be f
 Particles dynamics is traced under action of external electromagnetic fields. 
 Particle self-interaction is taken into account with particle-in-cell method.
 
-Attention is given to integration with CAD software to allow simulation of complex real-life experimental setups.
+Attention is given to integration with CAD software to allow for simulation of complex real-life experimental setups.
 A plugin for FreeCAD exists.
 
 Epicf is a free software, with source code being open and avaible for modification and redistribution. 
