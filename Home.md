@@ -13,5 +13,9 @@ Epicf is a free software -- it's source code is open and avaible for modificatio
 It is written mostly in C++. 
 MPI support allows for execution in multiprocessor environment.
 
-Development goals and current features are described in detail in appropriate wiki sections [links],
-as well as installation procedure [link]. Some usage examples are also given [link].
+[Development goals](https://github.com/epicf/epicf/wiki/1-Rationale-and-Aims) 
+and 
+[current features](https://github.com/epicf/epicf/wiki/3-Feature-Matrix-and-Development-Roadmap) 
+are described in detail in appropriate wiki sections,
+as well as [installation procedure](https://github.com/epicf/epicf/wiki/4-Installation). 
+Some usage examples are also given [link].
