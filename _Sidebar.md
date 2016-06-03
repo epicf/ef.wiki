@@ -1,4 +1,4 @@
-* [Summary](https://github.com/epicf/epicf/wiki)
+* [Home](https://github.com/epicf/epicf/wiki)
 * [Rationale and Aims](https://github.com/epicf/epicf/wiki/1-Rationale-and-Aims)
 * [Alternatives](https://github.com/epicf/epicf/wiki/2-Alternatives)
 * [Feature Matrix and Development Roadmap](https://github.com/epicf/epicf/wiki/3-Feature-Matrix-and-Development-Roadmap)
