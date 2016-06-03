@@ -6,5 +6,5 @@
 * [How does it work](https://github.com/epicf/epicf/wiki/5-How-does-it-work)
 * [Examples](https://github.com/epicf/epicf/wiki/Examples)
     * [Single Particle In Free Space](https://github.com/epicf/epicf/wiki/ex.1:-Single-Particle-In-Free-Space)
-    * Single Particle In Magnetic Field 
+    * [Single Particle In Magnetic Field](https://github.com/epicf/epicf/wiki/Single-Particle-In-Uniform-Magnetic-Field)
 
