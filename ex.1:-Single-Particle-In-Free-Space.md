@@ -58,7 +58,7 @@ be equal.
     boundary_phi_near = 0.0
     boundary_phi_far = 0.0	
 
-Section with magnetic field is a mandatory.
+Section with magnetic field is mandatory.
 All of it's components are set to zero.
 [External magnetic field]
 magnetic_field_x = 0.0
