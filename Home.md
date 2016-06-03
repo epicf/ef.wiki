@@ -18,4 +18,4 @@ and
 [current features](https://github.com/epicf/epicf/wiki/3-Feature-Matrix-and-Development-Roadmap) 
 are described in detail in appropriate wiki sections,
 as well as [installation procedure](https://github.com/epicf/epicf/wiki/4-Installation). 
-Some usage examples are also given [link].
+Some usage [examples](https://github.com/epicf/epicf/wiki/Examples) are also given.
