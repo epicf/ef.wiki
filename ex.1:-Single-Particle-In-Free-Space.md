@@ -3,7 +3,8 @@ Dynamics of a single particle in a free space is the simplest kind of simulation
 It allows to check some basic functionality of the program and to become familiar with results postprocessing.
 
 In the absence of external forces, a body moves in straight line with constant speed
-[enq].
+
+![](http://mathurl.com/hk7w4d6.png)
 
 To perform simulation, we need to prepare a config file. 
 First, we need to set total time of simulation and time step. 
