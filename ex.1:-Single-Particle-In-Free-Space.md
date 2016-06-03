@@ -60,11 +60,12 @@ be equal.
 
 Section with magnetic field is mandatory.
 All of it's components are set to zero.
-[External magnetic field]
-magnetic_field_x = 0.0
-magnetic_field_y = 0.0
-magnetic_field_z = 0.0
-speed_of_light = 3.0e10
+
+    [External magnetic field]
+    magnetic_field_x = 0.0
+    magnetic_field_y = 0.0
+    magnetic_field_z = 0.0
+    speed_of_light = 3.0e10
 
 Particle interaction mode. 
 Since there is only one particle, there is no need to use PIC method, and noninteracting mode is enough.
