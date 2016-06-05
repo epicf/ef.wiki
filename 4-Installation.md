@@ -43,4 +43,4 @@ You'll have to either contact system administrator to install all missing librar
 Before compilation, you'll have to specify pathes to these libraries in Makefile.
 Example Makefile is attached [link to Makefile].
 
-Before running the program, you have to ensure that are seen in LD_LIBRARIES_PATH:
+Before running the program, you have to ensure that libraries you installed are seen in LD_LIBRARIES_PATH:
