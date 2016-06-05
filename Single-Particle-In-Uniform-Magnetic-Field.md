@@ -8,7 +8,7 @@ _[eqn]._
 
 An exact expressions for the trajectory can be obtained by solving Newton equation:
 
-![](http://mathurl.com/h3smmzl.png)
+![](http://mathurl.com/zsow45k.png)
 
 We chose z-axis to be directed along the magnetic field. 
 Then the previous expression becomes:
