@@ -20,7 +20,7 @@ Performing integration over time, it is possible to obtain
 
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
-to 'singe particle in free space' example, except this time we need
+to ['singe particle in free space'](https://github.com/epicf/epicf/wiki/Ex1:-Single-Particle-In-Free-Space) example, except this time we need
 nonzero magnetic field:
 
     [External magnetic field]
