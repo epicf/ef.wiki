@@ -7,3 +7,20 @@ Potential of a charged conducting sphere is constant inside the sphere and equal
 
 [eqn]
 
+In config file, definition of such sphere is done inside [inner_region_sphere] section.
+
+[code]
+
+Since we don't want any particles, there is no need to specify sources. 
+
+Currently, there is no option in Epicf to calculate fields only - the program will attempt to evaluate several dynamics time steps. To mitigate such effect, it is possible to set saving time step greter than total simulation time:
+
+[code]
+
+When analysing results, it is possible to plot 2d potential distribution similar to previous example.
+[pics]
+
+More illustrative is plot along axis passing though a center of the sphere:
+[pic] 
+
+It can be seen, that agreement is not very good.
