@@ -7,7 +7,8 @@ _A radius is given by the following equation, which is known as Larmor radius_
 _[eqn]._
 
 An exact expressions for the trajectory can be obtained by solving Newton equation:
-[eqn]
+
+![](http://mathurl.com/h3smmzl.png)
 
 We chose z-axis to be directed along the magnetic field. 
 Then the previous expression becomes:
