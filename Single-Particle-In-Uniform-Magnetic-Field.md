@@ -19,8 +19,15 @@ Performing integration over time, it is possible to obtain
 
 
 Now, to check this, in config file we define a single source which
-generates a single particle at a startup. 
-[config code].
+generates a single particle at a startup. Config is mostly similar
+to 'singe particle in free space' example, except this time we need
+nonzero magnetic field:
+
+    [External magnetic field]
+    magnetic_field_x = 0.0
+    magnetic_field_y = 0.0
+    magnetic_field_z = 1
+    speed_of_light = 3.0e10
 
 After simulation, a bunch of *.h5-files emerges in the output directory.
 It is possible to read from them timestep and particle position, therefore obtaining trajectory.
