@@ -18,7 +18,7 @@ Then the previous expression becomes:
 Performing integration over time, it is possible to obtain
 particle's law of motion:
 
-![](http://mathurl.com/jerq3dt.png)
+![](http://mathurl.com/zlg6c7j.png)
 
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
