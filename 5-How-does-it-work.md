@@ -1,8 +1,10 @@
 ### Simulation algorithm
-1) Generate particles
-2) Evaluate forces on particles
-3) Update particles' position and momentum according to acting forces.
-4) Remove particles that flew out of computation domain or hit objects inside domain. 
+
+
+1. Generate particles
+2. Evaluate forces on particles
+3. Update particles' position and momentum according to acting forces.
+4. Remove particles that flew out of computation domain or hit objects inside domain. 
 
 Time: simple integration scheme is used.
 [eqns].
