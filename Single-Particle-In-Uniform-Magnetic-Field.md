@@ -16,9 +16,9 @@ Then the previous expression becomes:
 ![](http://mathurl.com/hghqaa3.png)
 
 Performing integration over time, it is possible to obtain
-[x(t), y(t), z(t), vx(t), vy(t), vz(t)]
-[eqn]
+particle's law of motion:
 
+![](http://mathurl.com/jerq3dt.png)
 
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
