@@ -7,5 +7,5 @@
 * [Examples](https://github.com/epicf/epicf/wiki/Examples)
     * [Single Particle In Free Space](https://github.com/epicf/epicf/wiki/Ex1:-Single-Particle-In-Free-Space)
     * [Single Particle In Uniform Magnetic Field](https://github.com/epicf/epicf/wiki/Single-Particle-In-Uniform-Magnetic-Field)
-    * [Single Particle In Uniform Electric Field](https://github.com/epicf/epicf/wiki/Ex3.-Single-Particle-In-Uniform-Electric-Field)
+    * [Single Particle In Uniform Electric Field](https://github.com/epicf/epicf/wiki/Ex3:-Single-Particle-In-Uniform-Electric-Field)
 
