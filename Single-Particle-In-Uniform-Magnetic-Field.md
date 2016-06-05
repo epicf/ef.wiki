@@ -29,14 +29,10 @@ nonzero magnetic field:
     magnetic_field_z = 1
     speed_of_light = 3.0e10
 
-After simulation, a bunch of *.h5-files emerges in the output directory.
-It is possible to read from them timestep and particle position, therefore obtaining trajectory.
-
-In the plotting script, first all *.h5 files in the directory are found.
-Then, time moment and particle position are read from each of them. 
-These data are numerical trajectory. For analytical trajectory initial position and 
-momentum are necessary. They are extracted from [t=0] file. 
-Then, numerical trajectory is plotted against analytical. 
+Processing of simulation results is also mostly similar to previous example.
+The law of motion is more complicated this time, and to define it we need not only
+particle mass and initial position and momentum, but also it's charge and magnitude of magnetic field.
+All of this can be extracted from relevant sections of output *.h5 files. 
 
 Apart from trajectory, kinetic energy is also plotted. 
 In theory, particle should not gain or loss any energy by interacting with magnetic field. 
