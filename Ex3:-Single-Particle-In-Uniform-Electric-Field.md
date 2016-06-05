@@ -16,3 +16,15 @@ The simplest way to model this in epicf is to specify appropriate boundary condi
     boundary_phi_top = 0.0
     boundary_phi_near = -3.0
     boundary_phi_far = 3.0
+
+To ensure a good degree of field uniformity, we need distance between two "plates" (i.e. sides of the computational volume with potential difference) to be much less than size of the plates
+
+    [Spatial mesh]
+    grid_x_size = 10.0
+    grid_x_step = 0.3
+    grid_y_size = 10.0
+    grid_y_step = 0.3
+    grid_z_size = 1.0
+    grid_z_step = 0.03
+
+
