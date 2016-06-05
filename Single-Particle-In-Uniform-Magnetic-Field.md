@@ -20,7 +20,7 @@ particle's law of motion:
 
 ![](http://mathurl.com/zlg6c7j.png)
 
-with \Omega = q m / (H_z c).
+with ![](http://mathurl.com/h8pefc8.png) -- cyclotron frequency.
 
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
