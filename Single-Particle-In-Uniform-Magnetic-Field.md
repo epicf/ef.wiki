@@ -12,7 +12,8 @@ An exact expressions for the trajectory can be obtained by solving Newton equati
 
 We chose z-axis to be directed along the magnetic field. 
 Then the previous expression becomes:
-[eqn]
+
+![](http://mathurl.com/hghqaa3.png)
 
 Performing integration over time, it is possible to obtain
 [x(t), y(t), z(t), vx(t), vy(t), vz(t)]
