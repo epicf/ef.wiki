@@ -2,7 +2,7 @@
 
 # Plans
 
-Move support of STEP-files into 'experimental features'.
+Move support of STEP-models into 'experimental features'.
 Add better support of geometric primitives. 
 
 Drop PETSc as Poisson' solver. Switch to something faster and more specialized.
