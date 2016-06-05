@@ -7,7 +7,7 @@ On Debian GNU/Linux:
 
 3) Obtain the sources:
 
-    git clone https://github.com/epicf/epicf
+    git clone https://github.com/epicf/epicf epicf-dir
 
 4) Compile:
 
