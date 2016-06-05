@@ -38,3 +38,31 @@ Initial position of the particle had to be adjusted:
     particle_source_z_near = 0.10
     particle_source_z_far = 0.11
     ...
+
+After the simulation, it is useful to glance over potential distribution in the volume.
+3d figure is not very informative. 
+Use 2d colormaps at XY and XZ planes at nodes near particle initial position.
+Relevant part of the plotting script is
+[code]
+
+The results are
+[figs]
+
+Trajectories are plotted similarly to previous examples.
+Magnitude of electric field equals potential difference divided by distance between plates:
+[E_0 = delta phi / d ][eqn]
+
+Figures of trajectories:
+[figs]
+
+Degree of field uniformity can be estimated by evaluating difference
+of field components near initial and final points of particle trajectory:
+[code]
+
+For present choice of parameters: 
+
+    ( Exf - Exi ) / Ez0 = , 
+    ( Eyf - Eyi ) / Ez0 = , 
+    ( Ezf - Ezi ) / Ez0 = 
+
+It should not be very significant.
