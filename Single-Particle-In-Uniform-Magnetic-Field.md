@@ -20,6 +20,8 @@ particle's law of motion:
 
 ![](http://mathurl.com/zlg6c7j.png)
 
+with \Omega = q m / (H_z c).
+
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
 to ['singe particle in free space'](https://github.com/epicf/epicf/wiki/Ex1:-Single-Particle-In-Free-Space) example, except this time we need
