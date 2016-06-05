@@ -36,5 +36,4 @@ All of this can be extracted from relevant sections of output *.h5 files.
 
 Apart from trajectory, kinetic energy is also plotted. 
 In theory, particle should not gain or loss any energy by interacting with magnetic field. 
-However, due to numerical errors, this might not be the case in simulations. 
-[wiki, energy_gain].
+However, [due to numerical errors](https://en.wikipedia.org/wiki/Energy_drift), this might not be the case in simulations.
