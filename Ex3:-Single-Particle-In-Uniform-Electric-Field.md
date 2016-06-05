@@ -27,4 +27,14 @@ To ensure a good degree of field uniformity, we need distance between two "plate
     grid_z_size = 1.0
     grid_z_step = 0.03
 
+Apart from necessary adjustments of particle initial position:
 
+    [Source.emit_single_particle]
+    ...
+    particle_source_x_left = 5.00
+    particle_source_x_right = 5.01
+    particle_source_y_bottom = 5.00
+    particle_source_y_top = 5.01
+    particle_source_z_near = 0.10
+    particle_source_z_far = 0.11
+    ...
