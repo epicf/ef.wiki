@@ -5,4 +5,4 @@ List of examples:
 * [Single Particle In Uniform Electric Field](https://github.com/epicf/epicf/wiki/Ex3:-Single-Particle-In-Uniform-Electric-Field)
 * [Conducting Sphere Potential](https://github.com/epicf/epicf/wiki/Ex4:-Conducting-Sphere-Potential)
 * Single particle in radial electric field
-* Diode Child's Law
+* [Child-Langmuir Law for Planar Diode](https://github.com/epicf/epicf/wiki/Ex5:-Child-Langmuir-Law-for-Planar-Diode)
