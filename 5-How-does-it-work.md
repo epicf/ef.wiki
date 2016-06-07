@@ -23,6 +23,26 @@ discretization of computation volume and then solving Maxwell's equation at each
 ### Workflow
 
 Basic workflow goes like this:
-1) Create a config file describing your experiment [screens?, code?].
-2) Feed to 'epicf' to perform simulation.[screens?, command? ]
-3) Process output files.
+
+1. Create a config file describing your experiment [screens?, code?].
+2. Feed it to 'epicf' to perform simulation.[screens?, command? ]
+3. Process output files.
+
+Config file is just a simple plain-text .ini file.
+In simple cases it can be created with any text editor.
+For more complex geometries, it can be generated with help of FreeCAD plugin.
+
+After config is prepared, starting the simulation is straightforward: issue the command like
+
+    ./epicf.out test.conf
+
+In standard output stream some information about simulation progress will be displayed. 
+
+After the simulation is finished, a number of *.h5 files will emerge in the output directory.
+Each file contains particles' position and momenta at different time step, as well as 
+other supplemental information. An .h5 is [hdf5 format](https://www.hdfgroup.org/HDF5/). 
+Most languages and other tools used in scientific computing have a library to work with this format.
+Extracting relevant information from one or several files, it is possible to analyze various 
+properties of interest.
+
+
