@@ -42,7 +42,7 @@ After the simulation is finished, a number of *.h5 files will emerge in the outp
 Each file contains particles' position and momenta at different time step, as well as 
 other supplemental information. An .h5 is [hdf5 format](https://www.hdfgroup.org/HDF5/). 
 Most languages and other tools used in scientific computing have a library to work with this format.
-Extracting relevant information from one or several files, it is possible to analyze various 
-properties of interest.
+Extracting relevant information from one or several files, it is possible to postprocess, plot, 
+and analyze it.
 
 
