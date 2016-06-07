@@ -24,9 +24,9 @@ Current, by definition, is
 
 Each inner region tracks total charge it absorbed. 
 Therefore, to obtain current, we need to compute difference between total absorbed charge 
-at two consequtive time steps and divide it by time step value:
+at two time steps and divide it by time step difference:
 
-    [eqn] J_num = (Q_abs_n - Q_abs_n-1) / dt.
+    [eqn] J_num = (Q_abs_n - Q_abs_n-1) / (t_n - t_n-1).
 
 As of voltage, it is not possible to change voltage during the simulation.
 The only way is to run several simulations for several values of voltage.
