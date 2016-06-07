@@ -2,7 +2,7 @@ In this example, we are going to check Child-Langmuir Law.
 Which states that in planar diode for steady flow of electrons current and voltage 
 are related as follows:
 
-[eqn: J ~ V^3/2]
+    [eqn: J ~ V^3/2]
 
 We'll check this dependence, by defining planar diode configuration, 
 varying voltage and measuring current. 
@@ -10,7 +10,7 @@ varying voltage and measuring current.
 Strictly speaking, Child-Langmuir in the form above is valid only in 1d case. 
 System of equation, describing stable current is:
 
-[eqns and comment: potential, continuity, law of motion]
+    [eqns and comment: potential, continuity, law of motion]
 
 After solution, it is possible to obtain equation for potential between planes, as well as 
 connection between voltage and current
