@@ -27,25 +27,25 @@ It's size and it's discretization by rectangular grid.
     grid_z_step = 0.5
 
 Next, a particle source. 
-We need a single particle at startup [pars], somewhere in the middle of computation volume[pars].
+We need a single particle at startup ( `initial_number_of_particles = 1` ), somewhere in the middle of computation volume ( `box_x_left = 0.51` etc ).
 It's momentum can be arbitrary. 
 
-    [Source.emit_single_particle]
-    particle_source_initial_number_of_particles = 1
-    particle_source_particles_to_generate_each_step = 0
-    particle_source_x_left = 0.50
-    particle_source_x_right = 0.51
-    particle_source_y_bottom = 1.50
-    particle_source_y_top = 1.51
-    particle_source_z_near = 2.50
-    particle_source_z_far = 2.51
-    particle_source_mean_momentum_x = 1.0e-19
-    particle_source_mean_momentum_y = 1.0e-19
-    particle_source_mean_momentum_z = 1.0e-19
-    particle_source_temperature = 0.0
+    [Particle_source_box.emit_single_particle]
+    initial_number_of_particles = 1
+    particles_to_generate_each_step = 0
+    box_x_left = 0.51
+    box_x_right = 0.50
+    box_y_bottom = 1.50
+    box_y_top = 1.51
+    box_z_near = 2.50
+    box_z_far = 2.51
+    mean_momentum_x = 1.0e-19
+    mean_momentum_y = 1.0e-19
+    mean_momentum_z = 1.0e-19
+    temperature = 0.0
     # macroparticle of 100000 protons
-    particle_source_charge = 4.8e-4
-    particle_source_mass = 1.6e-18
+    charge = 4.8e-4
+    mass = 1.6e-18
 
 Boundary conditions. In a free space, potentials on each boundary should
 be equal. 
