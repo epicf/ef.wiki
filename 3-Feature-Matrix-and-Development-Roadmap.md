@@ -1,11 +1,27 @@
 # Features
 
+todo: make a table with common functionality present in particle dynamics software, and compare this program to others. 
+
+1. Ability to specify several sources of particles with various properties, such as charge, mass, mean momentum, etc.
+2. Choose between particle interaction model: noninteracting and PIC.
+3. Ability to specify inner regions, which act as conductors under fixed potential. Box, cyllinder and tube shapes are supported. 
+4. Support for uniform external magnetic field.
+5. Parallelization: field solver, particle pusher and results output are parallelized using MPI. 
+
+Experimental features:
+
+6. FreeCAD plugin for visual specification of simulation setup.
+7. Paraview plugin for easy visualization of simulation results.
+8. Support for STEP models as inner regions: seems to work correctly, but very slow. 
+
 # Plans
 
-Move support of STEP-models into 'experimental features'.
-Add better support of geometric primitives. 
+Current prioreties are:
 
-Drop PETSc as Poisson' solver. Switch to something faster and more specialized.
+1. Drop PETSc as Poisson' solver. Switch to something faster and more specialized.
+2. Implement support for specification of external electromagnetic fields. 
+
+More of less comprehensive task list is as follows:
 
 **Mathematical model improvements**
 
