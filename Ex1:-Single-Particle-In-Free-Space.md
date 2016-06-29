@@ -48,7 +48,7 @@ It's momentum can be arbitrary.
     mass = 1.6e-18
 
 Boundary conditions. In a free space, potentials on each boundary should
-be equal. 
+be equal. We set it to zero.
 
     [Boundary conditions]
     boundary_phi_left = 0.0 
@@ -69,14 +69,15 @@ All of it's components are set to zero.
 
 Particle interaction mode. 
 Since there is only one particle, there is no need to use PIC method, and noninteracting mode is enough.
-Moreover, PIC will lead to wrong results. 
+Moreover, PIC will lead to wrong results ( because particle produce electric field, that act back on the particle ). 
 
     [Particle interaction model]
     # 'noninteracting' or 'PIC'; without quotes
     particle_interaction_model = noninteracting
     # particle_interaction_model = PIC
 
-The last step is to specify output file names. They will be of the form [form].
+The last step is to specify output file names. They will be of the form `single_particle_free_space_0001000.h5`,
+where `0001000` is a time step number.
 
     [Output filename]
     # No quotes; no spaces till end of line
@@ -90,8 +91,9 @@ Feed this config to 'epicf' and wait until it finishes simulation.
 After the simulation, a bunch of *.h5 files will emerge in the directory.
 To open them and glance over the results, an 'hdfview' program is a convenient tool.
 In this simulation, two places are of interest: 'current time' and particle postition
-and velocity at this time moment.
-[hdfview fig.]
+and velocity at this time moment
+
+<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex1_single_particle_free_space/hdfview_results.png" alt="hdfview" width="800"/>
 
 If we were able to extract [t,pos,moment] from each file, we would obtain numerical trajectory, which could be compared with the analytical one. 
 Data extraction and comparison are accomplished with python script. 
