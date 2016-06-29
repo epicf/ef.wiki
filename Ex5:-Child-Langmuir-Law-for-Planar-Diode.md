@@ -59,7 +59,8 @@ We have to run a simulation for each config:
 
     [code]
 
-This will result in a number of output files, corresponding to different voltages. 
+This will result in a number of output files, corresponding to different voltages 
+(warning: computation might take couple of hours of time and several Gb of HDD-space). 
 For each voltage, we need to extract the current.
 We'll need a pair of out files, corresponding to two last time steps of simulation.
 This would allow to calculate current according to previously stated equation:
