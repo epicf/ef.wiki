@@ -157,7 +157,7 @@ Px, py, and pz momenta are also compared.
         plot_2d( num, an )
         plot_kin_en( num , an )
 
-This results in the following figures (todo: correct formatting):
+This results in the following figures (todo: fix figures appearance):
 
 <img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex1_single_particle_free_space/3d.png" width="500"/>
 <img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex1_single_particle_free_space/2d.png" width="500"/>
