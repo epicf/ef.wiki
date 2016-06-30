@@ -29,14 +29,14 @@ To ensure a good degree of field uniformity, we need distance between two "plate
 
 Initial position of the particle had to be adjusted:
 
-    [Source.emit_single_particle]
+    [Particle_source_box.emit_single_particle]
     ...
-    particle_source_x_left = 5.00
-    particle_source_x_right = 5.01
-    particle_source_y_bottom = 5.00
-    particle_source_y_top = 5.01
-    particle_source_z_near = 0.10
-    particle_source_z_far = 0.11
+    box_x_left = 5.00
+    box_x_right = 5.01
+    box_y_bottom = 5.00
+    box_y_top = 5.01
+    box_z_near = 0.10
+    box_z_far = 0.11
     ...
 
 After the simulation, it is useful to glance over potential distribution in the volume.
