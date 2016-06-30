@@ -7,9 +7,14 @@ Potential of a charged conducting sphere is constant inside the sphere and equal
 
 [eqn]
 
-In config file, definition of such sphere is done inside [inner_region_sphere] section.
+In config file, definition of such sphere is done inside `[Inner_region_sphere]` section.
 
-[code]
+    [Inner_region_sphere.sphere]
+    potential = 3.0
+    sphere_origin_x = 5.0
+    sphere_origin_y = 5.0
+    sphere_origin_z = 5.0
+    sphere_radius = 0.5
 
 Since we don't want any particles, there is no need to specify sources. 
 
