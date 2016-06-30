@@ -26,6 +26,6 @@ When analysing results, it is possible to plot 2d potential distribution similar
 [pics]
 
 More illustrative is plot along axis passing though a center of the sphere:
-[pic] 
+<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex4_conducting_sphere_potential/potential_along_z.png" width="500"/>
 
 It can be seen, that agreement is not very good.
