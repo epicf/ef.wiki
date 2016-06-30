@@ -5,7 +5,7 @@ In this example, numerically calculated potential of charged conducting sphere i
 
 Potential of a charged conducting sphere is constant inside the sphere and equals to point charge potential outside the sphere:
 
-[eqn]
+![](http://mathurl.com/z3vkdka.png)
 
 In config file, definition of such sphere is done inside `[Inner_region_sphere]` section.
 
