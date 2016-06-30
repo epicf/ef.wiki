@@ -28,4 +28,5 @@ When analysing results, it is possible to plot 2d potential distribution similar
 More illustrative is plot along axis passing though a center of the sphere:
 <img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex4_conducting_sphere_potential/potential_along_z.png" width="500"/>
 
-It can be seen, that agreement is not very good.
+It can be seen, that agreement is not very good. This can be related to the fact, that 
+in the simulation potentials on boundaries of computation domain are set to zero. In reality potential potential slowly approaches zero as distance from the sphere increases.  
