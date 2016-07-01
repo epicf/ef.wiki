@@ -22,10 +22,12 @@ Currently, there is no option in Epicf to calculate fields only - the program wi
 
 [code]
 
-When analysing results, it is possible to plot 2d potential distribution similar to previous example.
-[pics]
+When analysing results, it is possible to plot 2d potential distribution similar to previous example (todo: fix aspect ratio or plot 2 separate figures)
+
+<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex4_conducting_sphere_potential/potential_in_plane.png" width="500"/>
 
 More illustrative is plot along axis passing though a center of the sphere:
+
 <img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex4_conducting_sphere_potential/potential_along_z.png" width="500"/>
 
 It can be seen, that agreement is not very good. This can be related to the fact, that 
