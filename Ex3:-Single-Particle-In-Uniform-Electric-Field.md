@@ -48,6 +48,9 @@ The results are
 
 <img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex3_single_particle_in_electric_field/potential_along_z.png" width="500"/>
 
+Electric field is directed perpendicular to equipotential surfaces. It can be seen, that it 
+the middle of computational region electric field is directed along Z. 
+
 Trajectories are plotted similarly to previous examples.
 Magnitude of electric field equals potential difference divided by distance between plates:
 [E_0 = - delta phi / d ][eqn]
