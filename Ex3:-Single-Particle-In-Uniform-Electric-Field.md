@@ -42,18 +42,21 @@ Initial position of the particle had to be adjusted:
 After the simulation, it is useful to glance over potential distribution in the volume.
 3d figure is not very informative. 
 Use 2d colormaps at XY and XZ planes at nodes near particle initial position.
-Relevant part of the plotting script is
-[code]
+Relevant plotting script is [link].
 
 The results are
-[figs]
+
+<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex3_single_particle_in_electric_field/potential_along_z.png" width="500"/>
 
 Trajectories are plotted similarly to previous examples.
 Magnitude of electric field equals potential difference divided by distance between plates:
 [E_0 = - delta phi / d ][eqn]
 
-Figures of trajectories:
-[figs]
+Figures of trajectories: (todo: something wrong with kin. energy.)
+
+<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex3_single_particle_in_electric_field/3d.png" width="500"/>
+<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex3_single_particle_in_electric_field/2d.png" width="500"/>
+<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex3_single_particle_in_electric_field/kin_en.png" width="500"/>
 
 Degree of field uniformity can be estimated by evaluating difference
 of field components near initial and final points of particle trajectory:
