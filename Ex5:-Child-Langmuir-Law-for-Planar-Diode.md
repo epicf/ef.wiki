@@ -1,8 +1,8 @@
 In this example, we are going to check Child-Langmuir Law.
-Which states that in planar diode for steady flow of electrons current and voltage 
-are related as follows:
+It states that in planar diode for steady flow of electrons current density and voltage 
+are related as:
 
-    [eqn: J ~ V^3/2]
+   ![](http://mathurl.com/jzo7z4p.png) 
 
 We'll check this dependence, by defining planar diode configuration, 
 varying voltage and measuring current. 
