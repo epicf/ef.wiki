@@ -2,7 +2,7 @@ In this example, we are going to check Child-Langmuir Law.
 It states that in planar diode for steady flow of electrons current density and voltage 
 are related as:
 
-   ![](http://mathurl.com/jzo7z4p.png) 
+   ![](http://mathurl.com/jzo7z4p.png)
 
 We'll check this dependence, by defining planar diode configuration, 
 varying voltage and measuring current. 
@@ -18,15 +18,15 @@ connection between voltage and current
     [eqns]
 
 To check it in simulation, we need to measure current for different voltages.
-Current density, by definition, is 
+Current density, by definition, is
 
-    ![](http://mathurl.com/htugvbd.png)
+   ![](http://mathurl.com/htugvbd.png)
 
 Each inner region tracks total charge it absorbed. 
 Therefore, to obtain current, we need to compute difference between total absorbed charge 
 at two time steps and divide it by time step difference:
 
-    [eqn] J_num = (Q_abs_n - Q_abs_n-1) / (t_n - t_n-1).
+   ![](http://mathurl.com/jyqz937.png)
 
 As of voltage, it is not possible to change voltage during the simulation.
 The only way is to run several simulations for several values of voltage.
