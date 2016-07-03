@@ -38,6 +38,8 @@ config files with different voltages.
 Template config can be found [here](https://github.com/epicf/epicf/blob/dev/examples/diode_childs_law/diode_childs_law.conf).
 It defines planar diode modeled by two box-shaped inner regions and a source located near anode.
 
+    ...
+
     [Inner_region_box.cathode]
     potential = -0.0
     box_x_left = 5.99
@@ -72,6 +74,8 @@ It defines planar diode modeled by two box-shaped inner regions and a source loc
     box_y_top = 5.99
     box_z_near = 0.9
     box_z_far = 0.98
+    
+    ...
 
 Particle number is relatively large to reduce statistical deffects. 
 We also have to take some precaution, so that particles do not escape thru side 
@@ -101,6 +105,8 @@ For each voltage, we need to extract the current.
 We'll need a pair of out files, corresponding to two last time steps of simulation.
 This would allow to calculate current according to previously stated equation:
 
+    ...
+
     os.chdir("./")
     # todo: remove hardcoding
     prev_step_filename = "V*_*957.h5"
@@ -122,6 +128,7 @@ This would allow to calculate current according to previously stated equation:
         current.append( abs( ( q2 - q1 ) ) / ( t2 - t1 ) )
         voltage.append( V1 )
 
+    ...
 Other part of the [script](https://github.com/epicf/epicf/blob/dev/examples/diode_childs_law/plot.py) 
 is rather technical: it finds necessary out files and reads various parts of it. 
 
