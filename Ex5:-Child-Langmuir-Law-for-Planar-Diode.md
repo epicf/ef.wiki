@@ -13,9 +13,9 @@ System of equation, describing stable current is:
     [eqns and comment: potential, continuity, law of motion]
 
 After solution, it is possible to obtain equation for potential between planes, as well as 
-connection between voltage and current
+connection between voltage and current (todo: correct SI to CGS conversion )
 
-    [eqns]
+   ![](http://mathurl.com/hrhsmnd.png)
 
 To check it in simulation, we need to measure current for different voltages.
 Current density, by definition, is
