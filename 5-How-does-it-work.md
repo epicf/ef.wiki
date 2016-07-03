@@ -6,8 +6,9 @@
 3. Update particles' position and momentum according to acting forces.
 4. Remove particles that flew out of computation domain or hit objects inside domain. 
 
-Time: simple integration scheme is used.
-[eqns].
+Time: [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog_integration) is used:
+
+   ![](http://mathurl.com/ztqenbq.png)
 
 Forces acting on particles are composed of external fields and particle self-interaction.
 External fields can be obtained by solving Maxwell's equations. 
