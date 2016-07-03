@@ -8,9 +8,9 @@ We'll check this dependence, by defining planar diode configuration,
 varying voltage and measuring current. 
 
 Strictly speaking, Child-Langmuir in the form above is valid only in 1d case. 
-System of equation, describing stable current is:
+System of equation, describing stable current is (Poisson's equation, continuity, energy conservation):
 
-    [eqns and comment: potential, continuity, law of motion]
+   ![](http://mathurl.com/hsrdt9o.png)
 
 After solution, it is possible to obtain equation for potential between planes, as well as 
 connection between voltage and current (todo: correct SI to CGS conversion )
