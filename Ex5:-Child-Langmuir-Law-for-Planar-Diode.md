@@ -18,9 +18,9 @@ connection between voltage and current
     [eqns]
 
 To check it in simulation, we need to measure current for different voltages.
-Current, by definition, is 
+Current density, by definition, is 
 
-    [eqn: J = DQ / Dt]
+    ![](http://mathurl.com/htugvbd.png)
 
 Each inner region tracks total charge it absorbed. 
 Therefore, to obtain current, we need to compute difference between total absorbed charge 
