@@ -1,9 +1,11 @@
-### Simulation algorithm
+### Overview of Simulation Algorithm
 
+Ef is a particle dynamics simulation software. 
+For each time step, the program performs the following actions:
 
-1. Generate particles
+1. Place new particles in simulation domain.
 2. Evaluate forces on particles
-3. Update particles' position and momentum according to acting forces.
+3. Update particles' position and momentum according to computed forces.
 4. Remove particles that flew out of computation domain or hit objects inside domain. 
 
 Generation of particles means [todo ...]
