@@ -8,4 +8,5 @@ List of examples:
 
 Ideas:
 * Single particle in radial electric field
+* Circular beam envelope for laminar beam in free space with self-fields ignored [M. Reiser, eq. 3.162].
 * Laminar beam with uniform circular particle density propagating in free space, with action of self-fields included [M. Reiser, sec 4.2]. Possible to check radial potential distribution (eq. 4.13), laminar beam envelope (4.26 - 4.40), ... . 
