@@ -1,7 +1,7 @@
 ### Overview of Simulation Algorithm
 
 Ef is a particle dynamics simulation software.
-It models changes in particles position and momenta during a specified time interval. 
+It models changes in particles position and momenta during specified time interval. 
 Time evolution is divided in discrete time steps.
 For each time step, the program performs the following actions:
 
