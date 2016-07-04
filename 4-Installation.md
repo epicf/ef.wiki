@@ -17,21 +17,20 @@ On Debian GNU/Linux:
 ## Optional dependencies
 1) Hdftools and hdfview are helpfull in order to examine output files. 
 
-1) While there are many tools to work with hdf5 files, examples in the repositories
+2) While there are many tools to work with hdf5 files, examples in the repositories
 use python and 'h5py' library. You'll need python3, numpy and matplotlib.
 
-2) Epicf comes with FreeCAD module. FreeCAD is a parametric 3d-modelling software. 
+3) Epicf comes with FreeCAD module. FreeCAD is a parametric 3d-modelling software. 
 To use FreeCAD module, install FreeCAD and create a link from it's module directory
 (typically, ~/.FreeCAD/Mod, to 'freecad' folder in distribution.
 
     ln -s /your-epicf-dir/freecad/ ~/.FreeCAD/Mod/epicf
 
-3) Paraview.
-_Paraview module is work in progress. Hopefully, it would be finished in a near future._
-Paraview module is not a full-featured plugin, but just a macros. 
+4) Paraview.
+_Paraview module is work in progress._
 To perform complex visualization of large amount of data several excellent tools exist. 
-Two of the are 'Paraview' and 'Visit' [links]. Epicf comes with paraview 'plugin'.
-Create a link from Paraview macros directory to 'epcif_paraview_loader.py' script in 
+Two of them are [Paraview](http://www.paraview.org/) and [Visit](https://wci.llnl.gov/simulation/computer-codes/visit/). Epicf comes with paraview 'plugin'.
+Create a link from Paraview macros directory to 'paraview/epicf.py' script in 
 epicf distribution.
 
     ln -s /your-epicf-dir/paraview/epicf.py ~/.config/ParaView/Macros/epicf.py
