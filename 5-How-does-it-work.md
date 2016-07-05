@@ -32,7 +32,7 @@ In this case, we have to remove them from simulation.
 Basic workflow goes like this:
 
 1. Create a config file describing your experiment [screens?, code?].
-2. Feed it to 'epicf' to perform simulation.[screens?, command? ]
+2. Feed it to 'ef' to perform simulation.[screens?, command? ]
 3. Process output files.
 
 Config file is just a simple plain-text .ini file.
@@ -41,7 +41,7 @@ For more complex geometries, it can be generated with help of FreeCAD plugin.
 
 After config is prepared, starting the simulation is straightforward: issue the command like
 
-    ./epicf.out test.conf
+    ./ef.out test.conf
 
 In standard output stream some information about simulation progress will be displayed. 
 
