@@ -85,16 +85,16 @@ where `0001000` is a time step number.
     output_filename_prefix = single_particle_free_space_
     output_filename_suffix = .h5
 
-Feed this config to 'epicf' and wait until it finishes simulation.
+Feed this config to 'ef' and wait until it finishes simulation.
 
-    ../../epicf.out single_particle_in_free_space.conf
+    ../../ef.out single_particle_in_free_space.conf
 
 After the simulation, a bunch of *.h5 files will emerge in the directory.
 To open them and glance over the results, an 'hdfview' program is a convenient tool.
 In this simulation, two places are of interest: 'current time' and particle postition
 and velocity at this time moment
 
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex1_single_particle_free_space/hdfview_results.png" alt="hdfview" width="800"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/hdfview_results.png" alt="hdfview" width="800"/>
 
 If we were able to extract [t,pos,moment] from each file, we would obtain numerical trajectory, which could be compared with the analytical one. 
 Data extraction and comparison are accomplished with python script. 
@@ -160,6 +160,6 @@ Px, py, and pz momenta are also compared.
 
 This results in the following figures (todo: fix figures appearance):
 
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex1_single_particle_free_space/3d.png" width="500"/>
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex1_single_particle_free_space/2d.png" width="500"/>
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex1_single_particle_free_space/kin_en.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/3d.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/2d.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/kin_en.png" width="500"/>
