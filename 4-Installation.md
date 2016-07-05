@@ -7,11 +7,11 @@ On Debian GNU/Linux:
 
 3) Obtain the sources:
 
-    git clone https://github.com/epicf/epicf epicf-dir
+    git clone https://github.com/epicf/ef ef-dir
 
 4) Compile:
 
-    cd epicf-dir 
+    cd ef-dir 
     make 
 
 ## Optional dependencies
@@ -20,20 +20,20 @@ On Debian GNU/Linux:
 2) While there are many tools to work with hdf5 files, examples in the repositories
 use python and 'h5py' library. You'll need python3, numpy and matplotlib.
 
-3) Epicf comes with FreeCAD module. FreeCAD is a parametric 3d-modelling software. 
+3) Ef comes with FreeCAD module. FreeCAD is a parametric 3d-modelling software. 
 To use FreeCAD module, install FreeCAD and create a link from it's module directory
 (typically, ~/.FreeCAD/Mod, to 'freecad' folder in distribution.
 
-    ln -s /your-epicf-dir/freecad/ ~/.FreeCAD/Mod/epicf
+    ln -s /your-ef-dir/freecad/ ~/.FreeCAD/Mod/ef
 
 4) Paraview.
 _Paraview module is work in progress._
 To perform complex visualization of large amount of data several excellent tools exist. 
-Two of them are [Paraview](http://www.paraview.org/) and [Visit](https://wci.llnl.gov/simulation/computer-codes/visit/). Epicf comes with paraview 'plugin'.
-Create a link from Paraview macros directory to 'paraview/epicf.py' script in 
-epicf distribution.
+Two of them are [Paraview](http://www.paraview.org/) and [Visit](https://wci.llnl.gov/simulation/computer-codes/visit/). Ef comes with paraview 'plugin'.
+Create a link from Paraview macros directory to 'paraview/ef.py' script in 
+Ef distribution.
 
-    ln -s /your-epicf-dir/paraview/epicf.py ~/.config/ParaView/Macros/epicf.py
+    ln -s /your-ef-dir/paraview/ef.py ~/.config/ParaView/Macros/ef.py
 
 # Note on installation on HPC clusters:
 Some libraries might be missing in the system.
