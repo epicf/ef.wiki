@@ -1,4 +1,4 @@
-Rationale behind epicf development is lack of appropriate tool for tasks at hand. 
+Rationale behind Ef development is lack of appropriate tool for tasks at hand. 
 
 
 
