@@ -24,7 +24,7 @@ with ![](http://mathurl.com/h8pefc8.png) -- cyclotron frequency.
 
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
-to ['singe particle in free space'](https://github.com/epicf/epicf/wiki/Ex1:-Single-Particle-In-Free-Space) example, except this time we need
+to ['singe particle in free space'](https://github.com/epicf/ef/wiki/Ex1:-Single-Particle-In-Free-Space) example, except this time we need
 nonzero magnetic field:
 
     [External magnetic field]
@@ -40,12 +40,12 @@ All of this can be extracted from relevant sections of output *.h5 files.
 
 Trajectory plots: ( todo: fix figures appearance )
 
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/3d.png" width="500"/>
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/2d.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/3d.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/2d.png" width="500"/>
 
 
 Apart from trajectory, kinetic energy is also plotted. 
 In theory, particle should not gain or loss any energy by interacting with magnetic field. 
 However, [due to numerical errors](https://en.wikipedia.org/wiki/Energy_drift), this might not be the case in simulations.
 
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/kin_en.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/kin_en.png" width="500"/>
