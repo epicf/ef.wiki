@@ -5,9 +5,9 @@ In uniform electric field charged particle moves with uniform acceleration, dire
 ![](http://mathurl.com/h6brw5y.png)
 
 Part of a config file, regarding single particle, is similar to 
-['singe particle in free space'](https://github.com/epicf/epicf/wiki/Ex1:-Single-Particle-In-Free-Space). 
-As of uniform electric field, currently epicf can not use any analytical expressions for fields, nor load precomputed numerical fields. However, a good approximation for uniform field is field between two parallel charged plates. 
-The simplest way to model this in epicf is to specify appropriate boundary conditions. We need nonzero potential difference on two opposing sides of the computational volume. 
+['singe particle in free space'](https://github.com/epicf/ef/wiki/Ex1:-Single-Particle-In-Free-Space). 
+As of uniform electric field, currently ef can not use any analytical expressions for fields, nor load precomputed numerical fields. However, a good approximation for uniform field is field between two parallel charged plates. 
+The simplest way to model this in ef is to specify appropriate boundary conditions. We need nonzero potential difference on two opposing sides of the computational volume. 
 
     [Boundary conditions]
     boundary_phi_left = 0.0
@@ -46,7 +46,7 @@ Relevant plotting script is [link].
 
 The results are
 
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex3_single_particle_in_electric_field/potential_along_z.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex3_single_particle_in_electric_field/potential_along_z.png" width="500"/>
 
 Electric field is directed perpendicular to equipotential surfaces. It can be seen, that it 
 the middle of computational region electric field is directed along Z. 
@@ -57,9 +57,9 @@ Magnitude of electric field equals potential difference divided by distance betw
 
 Figures of trajectories: (todo: something wrong with kin. energy.)
 
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex3_single_particle_in_electric_field/3d.png" width="500"/>
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex3_single_particle_in_electric_field/2d.png" width="500"/>
-<img src="https://github.com/epicf/epicf/blob/dev/doc/figs/ex3_single_particle_in_electric_field/kin_en.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex3_single_particle_in_electric_field/3d.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex3_single_particle_in_electric_field/2d.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex3_single_particle_in_electric_field/kin_en.png" width="500"/>
 
 Degree of field uniformity can be estimated by evaluating difference
 of field components near initial and final points of particle trajectory:
