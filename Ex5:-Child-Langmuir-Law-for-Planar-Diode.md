@@ -35,7 +35,7 @@ This will require preparation of several almost identical config files that only
 A simple solution is to prepare template config and a script which will produce actual
 config files with different voltages. 
 
-Template config can be found [here](https://github.com/epicf/epicf/blob/dev/examples/diode_childs_law/diode_childs_law.conf).
+Template config can be found [here](https://github.com/epicf/ef/blob/dev/examples/diode_childs_law/diode_childs_law.conf).
 It defines planar diode modeled by two box-shaped inner regions and a source located near anode.
 
     ...
@@ -87,16 +87,16 @@ Time step has to be small to ensure uniform flow of electrons, without any slice
 
     [pics illustrating sufficiently and insufficienly small time steps]
 
-A [script](https://github.com/epicf/epicf/blob/dev/examples/diode_childs_law/gen_configs_with_diff_voltages.py) that generates actual configs from template is straightforward. 
+A [script](https://github.com/epicf/ef/blob/dev/examples/diode_childs_law/gen_configs_with_diff_voltages.py) that generates actual configs from template is straightforward. 
 It reads the whole template and replaces voltage line and output filename lines with
 necessary pregenerated values. Line numbers are hardcoded (which, of course, is not good).
 
 After this script is executed, we'll get a number of config files. 
-We have to [run](https://github.com/epicf/epicf/blob/dev/examples/diode_childs_law/run_for_diff_voltages.sh) a simulation for each config:
+We have to [run](https://github.com/epicf/ef/blob/dev/examples/diode_childs_law/run_for_diff_voltages.sh) a simulation for each config:
 
     for x in V*.conf
     do
-        ../../epicf.out $x
+        ../../ef.out $x
     done
 
 This will result in a number of output files, corresponding to different voltages 
@@ -129,7 +129,7 @@ This would allow to calculate current according to previously stated equation:
         voltage.append( V1 )
 
     ...
-Other part of the [script](https://github.com/epicf/epicf/blob/dev/examples/diode_childs_law/plot.py) 
+Other part of the [script](https://github.com/epicf/ef/blob/dev/examples/diode_childs_law/plot.py) 
 is rather technical: it finds necessary out files and reads various parts of it. 
 
 Finally, volt-ampere characteristic can be plotted to check the Child-Langmuir law:
