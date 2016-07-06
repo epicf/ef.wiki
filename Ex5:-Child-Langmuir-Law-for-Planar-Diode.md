@@ -145,4 +145,4 @@ allows to run least squares fit and obtain the value of coefficient A:
 
     [code]
 
-Agreement with theoretical value is [reasonable]. 
+_Agreement with theoretical value is reasonable._
