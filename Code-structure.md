@@ -33,4 +33,4 @@ Then fields in the domain produced only by inner regions and boundary potentials
         return;
     }
 
-todo: write minimal explanation about everything else
+_todo: write minimal explanation about rest of the code_
