@@ -13,3 +13,22 @@ In the `main` function, command line is parsed and config file is read. Then sim
         pic_simulation( conf );
     ...
     }
+
+Before time evolution is started, all necessary data structures are initiated (`Domain dom( conf );`).
+Then fields in the domain without any particles, produced only by inner regions and boundary potentials are 
+evaluated and written to disk. After that, particle simulation is started. 
+
+    void pic_simulation( Config &conf )
+    {
+        Domain dom( conf );
+            
+        // Echo inner_domains
+        // dom.inner_regions.print();
+        
+        // fields in domain without any particles
+        dom.eval_and_write_fields_without_particles( conf );
+        // run simulation
+        dom.run_pic( conf );
+        
+        return;
+    }
