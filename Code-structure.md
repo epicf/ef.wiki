@@ -15,8 +15,8 @@ In the `main` function, command line is parsed and config file is read. Then sim
     }
 
 Before time evolution is started, all necessary data structures are initiated (`Domain dom( conf );`).
-Then fields in the domain without any particles, produced only by inner regions and boundary potentials are 
-evaluated and written to disk. After that, particle simulation is started. 
+Then fields in the domain produced only by inner regions and boundary potentials 
+(without any particles) are evaluated and written to disk. After that, particle simulation is started. 
 
     void pic_simulation( Config &conf )
     {
