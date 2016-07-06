@@ -134,7 +134,7 @@ is rather technical: it finds necessary out files and reads various parts of it.
 
 Finally, volt-ampere characteristic can be plotted to check the Child-Langmuir law:
 
-    [pic]
+   <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/diode_VC.png" width="500"/>
 
 In 3d case we get different dependence that predicted by eqn 1, valid only for 1d. 
 Linearisation of equation 
