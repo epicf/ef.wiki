@@ -22,9 +22,6 @@ Then fields in the domain produced only by inner regions and boundary potentials
     {
         Domain dom( conf );
             
-        // Echo inner_domains
-        // dom.inner_regions.print();
-        
         // fields in domain without any particles
         dom.eval_and_write_fields_without_particles( conf );
         // run simulation
