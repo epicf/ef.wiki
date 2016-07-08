@@ -38,10 +38,11 @@ The central part of the program is time evolution procedure.
 It is defined in `Domain` class. 
 An idea behind `Domain` is to contain all information necessary for simulation.
 
+todo: describe `domain` contents.
 
 Time evolution loop is located in `run_pic` procedure: it is started after some preparations,
-and each iteration it prints writes some information to stdout, actually advances simulation
-one step forward and checks whether or not it is time save current results on disk:
+and each iteration it prints some information to stdout, actually advances simulation
+one step forward and checks whether or not it is necessary to save current results on disk:
 
     void Domain::run_pic( Config &conf )
     {
@@ -59,3 +60,20 @@ one step forward and checks whether or not it is time save current results on di
     }
 
 
+`Advance_one_step_forward` procedure has the following code:
+
+    void Domain::advance_one_time_step()
+    {    
+        if ( particle_interaction_model.noninteracting ){
+            push_particles();
+            apply_domain_constrains();
+            update_time_grid();
+        } else if ( particle_interaction_model.pic ){
+            push_particles();
+            apply_domain_constrains();
+            eval_charge_density();
+            eval_potential_and_fields();
+            update_time_grid();
+        }
+        return;
+    }
