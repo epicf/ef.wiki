@@ -1,3 +1,4 @@
+### The Main Function
 In the `main` function, command line is parsed and config file is read. Then simulation is started: 
 
     int main( int argc, char *argv[] )
@@ -31,3 +32,8 @@ Then fields in the domain produced only by inner regions and boundary potentials
     }
 
 _todo: write minimal explanation about rest of the code_
+
+### Time Evolution Algorithm
+The central part of the program is time evolution procedure.
+It is defined in `Domain` class. 
+An idea behind `Domain` is to contain all information necessary for simulation.
