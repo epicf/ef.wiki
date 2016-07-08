@@ -37,3 +37,25 @@ _todo: write minimal explanation about rest of the code_
 The central part of the program is time evolution procedure.
 It is defined in `Domain` class. 
 An idea behind `Domain` is to contain all information necessary for simulation.
+
+
+Time evolution loop is located in `run_pic` procedure: it is started after some preparations,
+and each iteration it prints writes some information to stdout, actually advances simulation
+one step forward and checks whether or not it is time save current results on disk:
+
+    void Domain::run_pic( Config &conf )
+    {
+        ...
+        for ( int i = current_node; i < total_time_iterations; i++ ){
+	    if ( mpi_process_rank == 0 ){
+	        std::cout << "Time step from " << i << " to " << i+1
+	    	      << " of " << total_time_iterations << std::endl;
+	    }
+            advance_one_time_step();
+    	    write_step_to_save( conf );
+        }
+    
+        return;
+    }
+
+
