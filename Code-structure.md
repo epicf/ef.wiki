@@ -31,8 +31,6 @@ Then fields in the domain produced only by inner regions and boundary potentials
         return;
     }
 
-_todo: write minimal explanation about rest of the code_
-
 ### Time Evolution Algorithm
 The central part of the program is time evolution procedure.
 It is defined in `Domain` class. 
@@ -81,3 +79,5 @@ _If particles do not interact, only external fields act on particles. It is suff
         }
         return;
     }
+
+_todo: write minimal explanation about rest of the code_
