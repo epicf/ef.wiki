@@ -1,5 +1,6 @@
 ### The Main Function
-In the `main` function, command line is parsed and config file is read. Then simulation is started: 
+Execution of the program begins from the `main` function. 
+It parses command line and reads config file, then it starts a simulation: 
 
     int main( int argc, char *argv[] )
     { 
