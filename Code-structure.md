@@ -63,9 +63,10 @@ Inside Domain object, there several objects of other classes:
 * `External_magnetic_field`: allows to specify uniform magnetic field in the simulation region
 * `Particle_interaction_model`: whether to take into account or omit particle's self-interaction.
 
-Time evolution loop is located in `run_pic` procedure: it is started after some preparations,
-and each iteration it prints some information to stdout, actually advances simulation
-one step forward and checks whether or not it is necessary to save current results on disk:
+Time evolution loop is located in `run_pic` procedure: it starts after some preparations,
+and each iteration it actually advances simulation one step forward and 
+checks whether or not it is necessary to save current results on disk.
+Besides, it prints some information on current progress to stdout, 
 
     void Domain::run_pic( Config &conf )
     {
