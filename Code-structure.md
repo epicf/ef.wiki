@@ -107,3 +107,13 @@ _If particles do not interact, only external fields act on particles. It is suff
     }
 
 _todo: write minimal explanation about rest of the code_
+
+## Spatial mesh
+
+## Field-solver
+
+## Particle sources
+
+## Inner regions
+
+## Parallelization
