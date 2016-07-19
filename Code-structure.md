@@ -1,4 +1,4 @@
-_rewrite this page to be readable_
+_rewrite this page into readable form_
 
 ## The `Domain` Class
 A central class in the program is `Domain`: it is supposed to hold all information necessary for simulation.
