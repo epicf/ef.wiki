@@ -205,5 +205,23 @@ _todo: write about dynamic_cast in constructor. Geometric shape is not known in 
 There can be more than one source in the region. Container class for them is 'Particle_source_manager' defined in 'particle_source.h' header file. 
 
 ## Inner regions
+Code organization is mostly similar to `particle_sources`. 
+Can be of different shapes (handled by inheritance). 
+The only method required is to test whether or not certain point is inside this object. 
+It is used to identify nodes occupied by this object and particles that hit it. 
 
 ## Parallelization
+Parallelization is done with MPI.
+Each process has a full copy of domain object. 
+They are identical except for particles. 
+
+Particle generation is parallelized. 
+Number of particles to generate each step is distributed evenly between processes.
+Particle belongs to the process where it was generated and never changes this process during simulation.
+Such approach results in ... . For example, when charge on the nodes is calculated, it has to be summed between processes. 
+When it is necessary to advance particle's position and momenta each process simply works with particles that belong to it. 
+
+Solution of Poisson equation is parallelized by PETSc. 
+Each process is responsible for it's own part of solution. 
+
+Writing to file is parallelized by HDF5 library. 
