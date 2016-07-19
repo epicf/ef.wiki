@@ -73,10 +73,10 @@ prints some information on current progress to stdout:
     {
         ...
         for ( int i = current_node; i < total_time_iterations; i++ ){
-	    if ( mpi_process_rank == 0 ){
-	        std::cout << "Time step from " << i << " to " << i+1
-	    	      << " of " << total_time_iterations << std::endl;
-	    }
+            if ( mpi_process_rank == 0 ){
+                std::cout << "Time step from " << i << " to " << i+1
+                    << " of " << total_time_iterations << std::endl;
+            }
             advance_one_time_step();
     	    write_step_to_save( conf );
         }
