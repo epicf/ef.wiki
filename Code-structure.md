@@ -192,6 +192,14 @@ After potential are obtained, fields are calculated. This is simple 2-point diff
 Fields are also placed in the appropriate array in `spat_mesh`. 
 
 ## Particle sources
+Particle sources place new particles into domain.
+Since particle is characterized by charge, mass, position and momentum, particle source should
+contain such information for particles it generates.
+Charge and mass are fixed in config. 
+Momentum distribution is Maxwellian with same temperature for each of x,y,z momentum component. 
+Position distribution: particle source have certain shape and particles are distributed uniformly inside it. 
+
+There can be more than one source in the region. Container class for them is 'Particle_source_manager' defined in 'particle_source.h' header file. 
 
 ## Inner regions
 
