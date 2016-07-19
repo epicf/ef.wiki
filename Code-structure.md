@@ -131,11 +131,59 @@ Values of charge and potential and electric field on nodes are stored in appropr
 Interpolation of particles' charge to nodes is done in function `weight_particles_charge_to_mesh`, defined
 in `Particle_to_mesh_map` class. 
 After interpolation is performed, it is possible to solve Poisson equation on the mesh.
-This is done by `Field_solver` class (see below).
-Result of the solution is array 'potential' filled with numerically obtained potential values in the domain.
+This is done by `eval_potential` function from `Field_solver` class (see below).
+Result of the solution is array 'potential' in `Spat_mesh` filled with numerically obtained potential values in the domain.
 Electric field is a gradient of potential. It is calculated by `eval_fields_from_potential` function also located in `Field_solver` class.
 
 ## Field-solver
+Field solver is responsible for solution of Poisson equation. In time evolution loop in domain class, Poisson equation solution is invoked in the form
+
+    void Domain::eval_potential_and_fields()
+    {
+        field_solver.eval_potential( spat_mesh, inner_regions );
+        field_solver.eval_fields_from_potential( spat_mesh );
+        return;
+    }
+
+`Eval_potential` function has access to all information about spatial mesh: number of nodes, charge on each node, node coordinates etc. Given that information it's purpose is to obtain numerical solution for Poisson equation and fill `potential` array in `spat_mesh` object. 
+
+Solution for Poisson equation is done with PETSc library. 
+7-diagonal matrix is built in the function `construct_equation_matrix_in_full_domain`:
+
+    void Field_solver::construct_equation_matrix_in_full_domain( Mat *A, ... )
+    {
+        ...
+        PetscInt nonzero_per_row = 7; // approx
+        //
+        construct_d2dx2_in_3d( A, nx, ny, nz, rstart, rend );
+        ierr = MatScale( *A, dy * dy * dz * dz ); CHKERRXX( ierr );
+        //
+        alloc_petsc_matrix( &d2dy2, nlocal, nlocal, nrow, ncol, nonzero_per_row );
+        construct_d2dy2_in_3d( &d2dy2, nx, ny, nz, rstart, rend );
+        ierr = MatAXPY( *A, dx * dx * dz * dz, d2dy2, DIFFERENT_NONZERO_PATTERN ); CHKERRXX( ierr );
+        ierr = MatDestroy( &d2dy2 ); CHKERRXX( ierr );
+        //
+        alloc_petsc_matrix( &d2dz2, nlocal, nlocal, nrow, ncol, nonzero_per_row );
+        construct_d2dz2_in_3d( &d2dz2, nx, ny, nz, rstart, rend );
+        ierr = MatAXPY( *A, dx * dx * dy * dy, d2dz2, DIFFERENT_NONZERO_PATTERN ); CHKERRXX( ierr );
+        ierr = MatDestroy( &d2dz2 ); CHKERRXX( ierr );
+        //
+        return;
+    }
+
+_Actually, inner objects act not only as obstacles for particles, but also as conducting objects under fixed_
+_potential. I.e. they fix potential values on nodes they occupy and boundary conditions near them had to be changed accordingly. This results in changes in 7-diagonal matrix ( see function `construct_equation_matrix` )_
+
+    void Field_solver::construct_equation_matrix( Mat *A, ... )
+    {
+        ...
+        construct_equation_matrix_in_full_domain( A, nx, ny, nz, dx, dy, dz, nlocal, rstart, rend );
+        cross_out_nodes_occupied_by_objects( A, nx, ny, nz, inner_regions );
+        modify_equation_near_object_boundaries( A, nx, ny, nz, dx, dy, dz, inner_regions );
+    }
+
+_Such approach complicates solution algorithm and probably should be changed somehow._
+
 
 ## Particle sources
 
