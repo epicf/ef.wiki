@@ -47,7 +47,7 @@ It parses command line and reads config file, then it starts a simulation:
     ...
     }
 
-Before time evolution is started, all necessary data structures are initiated (`Domain dom( conf );`).
+Before time evolution is started, all necessary data structures are initiated according to values read from config file (`Domain dom( conf );`).
 Then fields in the domain produced only by inner regions and boundary potentials 
 (without any particles) are evaluated and written to disk. After that, particle simulation is started. 
 
