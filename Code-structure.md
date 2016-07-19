@@ -31,7 +31,7 @@ Inside Domain object, there several objects of other classes:
 
 ### The Main Function
 Execution of the program begins from the `main` function. 
-It parses command line and reads config file, then it starts a simulation: 
+It parses command line and reads config file, then initiates the simulation: 
 
     int main( int argc, char *argv[] )
     { 
@@ -47,14 +47,13 @@ It parses command line and reads config file, then it starts a simulation:
     ...
     }
 
-Before time evolution is started, all necessary data structures are initiated according to values read from config file (`Domain dom( conf );`).
+Before time evolution is started, all necessary data structures are initiated with values read from config file (`Domain dom( conf );`).
 Then fields in the domain produced only by inner regions and boundary potentials 
 (without any particles) are evaluated and written to disk. After that, particle simulation is started. 
 
     void pic_simulation( Config &conf )
     {
-        Domain dom( conf );
-            
+        Domain dom( conf );          
         // fields in domain without any particles
         dom.eval_and_write_fields_without_particles( conf );
         // run simulation
@@ -65,10 +64,10 @@ Then fields in the domain produced only by inner regions and boundary potentials
 
 ### Time Evolution Algorithm
 The central part of the program is time evolution procedure.
-It is defined in `Domain` class in `run_pic` procedure: it starts after some preparations,
-and each iteration it actually advances simulation one step forward and 
-checks whether or not it is necessary to save current results on disk.
-Besides, it prints some information on current progress to stdout, 
+It is defined in `Domain` class in `run_pic` procedure. Time loop starts after some preparations;
+each iteration it advances simulation one step forward. Besides, it
+checks whether or not it is necessary to save current results on disk and
+prints some information on current progress to stdout:
 
     void Domain::run_pic( Config &conf )
     {
