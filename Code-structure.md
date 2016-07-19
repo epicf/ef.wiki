@@ -1,4 +1,4 @@
-### The `Domain` Class
+## The `Domain` Class
 A central class in the program is `Domain`: it is supposed to hold all information necessary for simulation.
 
 Inside Domain object, there several objects of other classes:
@@ -29,7 +29,7 @@ Inside Domain object, there several objects of other classes:
 
 
 
-### The Main Function
+## The Main Function
 Execution of the program begins from the `main` function. 
 It parses command line and reads config file, then initiates the simulation: 
 
@@ -62,7 +62,7 @@ Then fields in the domain produced only by inner regions and boundary potentials
         return;
     }
 
-### Time Evolution Algorithm
+## Time Evolution Algorithm
 The central part of the program is time evolution procedure.
 It is defined in `Domain` class in `run_pic` procedure. Time loop starts after some preparations;
 each iteration it advances simulation one step forward. Besides, it
@@ -109,7 +109,31 @@ _If particles do not interact, only external fields act on particles. It is suff
 
 _todo: write minimal explanation about rest of the code_
 
-## Spatial mesh
+## Spatial_mesh and Particle_to_mesh_map
+To evaluate forces acting on particles it is necessary to solve Poisson' equation. 
+Poisson equation is solved numerically on rectangular grid. 
+Parameters of the grid are defined in `Spatial_mesh` class:
+
+    class Spatial_mesh {
+      public:
+        double x_volume_size, y_volume_size, z_volume_size;
+        double x_cell_size, y_cell_size, z_cell_size;
+        int x_n_nodes, y_n_nodes, z_n_nodes;
+        boost::multi_array<Vec3d, 3> node_coordinates;
+        boost::multi_array<double, 3> charge_density;
+        boost::multi_array<double, 3> potential;
+        boost::multi_array<Vec3d, 3> electric_field;
+        ...
+
+`{x,y,z}_n_nodes` is number of nodes in the grid along {X,Y,Z} axis, `{x,y,z}_cell_size` is step between nodes. 
+Values of charge and potential and electric field on nodes are stored in appropriate 3d arrays. 
+
+Interpolation of particles' charge to nodes is done in function `weight_particles_charge_to_mesh`, defined
+in `Particle_to_mesh_map` class. 
+After interpolation is performed, it is possible to solve Poisson equation on the mesh.
+This is done by `Field_solver` class (see below).
+Result of the solution is array 'potential' filled with numerically obtained potential values in the domain.
+Electric field is a gradient of potential. It is calculated by `eval_fields_from_potential` function also located in `Field_solver` class.
 
 ## Field-solver
 
