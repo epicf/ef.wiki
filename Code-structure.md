@@ -184,10 +184,10 @@ _potential. I.e. they fix potential values on nodes they occupy and boundary con
 
 _Such approach complicates solution algorithm and probably should be changed somehow._
 
-Solution is take out by PETSc: `ierr = KSPSolve( ksp, rhs, phi_vec); CHKERRXX( ierr );` line in `solve_poisson_eqn` function. Then results are placed in appropriate array in the `spat_mesh` object ( `transfer_solution_to_spat_mesh( spat_mesh )` call ).
+Solution is done by PETSc: `ierr = KSPSolve( ksp, rhs, phi_vec); CHKERRXX( ierr );` line in `solve_poisson_eqn` function. Then results are placed in appropriate array in the `spat_mesh` object ( `transfer_solution_to_spat_mesh( spat_mesh )` call ).
 
-
-
+After potential are obtained, fields are calculated. This is simple 2-point difference (see `eval_fields_from_potential` in `Field_solver` ). 
+Fields are also placed in the appropriate array in `spat_mesh`. 
 
 ## Particle sources
 
