@@ -200,7 +200,7 @@ Momentum distribution is Maxwellian with same temperature for each of x,y,z mome
 
 Position distribution: particle source have certain shape and particles are distributed uniformly inside it. 
 Various shapes are supported with inheritance. 
-_todo: write about dynamic_cast in constructor. _
+_todo: write about dynamic_cast in constructor. Geometric shape is not known in advance_
 
 There can be more than one source in the region. Container class for them is 'Particle_source_manager' defined in 'particle_source.h' header file. 
 
