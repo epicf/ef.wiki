@@ -3,7 +3,7 @@
 * [Alternatives](https://github.com/epicf/ef/wiki/2-Alternatives)
 * [Feature Matrix and Development Roadmap](https://github.com/epicf/ef/wiki/3-Feature-Matrix-and-Development-Roadmap)
 * [Installation](https://github.com/epicf/ef/wiki/4-Installation)
-* [How does it work](https://github.com/epicf/ef/wiki/5-How-does-it-work)
+* [How it works](https://github.com/epicf/ef/wiki/5-How-it-works)
 * [Examples](https://github.com/epicf/ef/wiki/Examples)
     * [Single Particle In Free Space](https://github.com/epicf/ef/wiki/Ex1:-Single-Particle-In-Free-Space)
     * [Single Particle In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Ex2:-Single-Particle-In-Uniform-Magnetic-Field)
