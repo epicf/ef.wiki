@@ -1,4 +1,4 @@
-## FreeCAD
+### FreeCAD
 FreeCAD module allows to visualize placement of particle sources and inner regions inside computation domain.
 Ultimately, it generates config file, which can be used by Ef. 
 
@@ -18,7 +18,7 @@ To use it:
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex_freecad_and_paraview/freecad_1.png" width="700"/>
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex_freecad_and_paraview/freecad_2.png" width="700"/>
 
-## ParaView
+### ParaView
 Paraview can be used to visualize results of simulation.
 Install the plugin by command
 
@@ -27,6 +27,7 @@ Install the plugin by command
 (striktly speaking, it is not a plugin, but a macros).
 
 To use it:
+
 1) Press 'ef' macro-command button. Select and load file to visualize. 
 2) Change particles representation ( color by px/py/pz value, etc ... )
 3) Hide them, when they are no longer necessary.
