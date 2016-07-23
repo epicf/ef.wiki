@@ -37,7 +37,7 @@ To use it:
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex_freecad_and_paraview/paraview_1.png" width="700"/>
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex_freecad_and_paraview/paraview_2.png" width="700"/>
 
-ParaView is a very powerful visualization tool. It is capable to perform various postprocessing of data. 
+ParaView is a very powerful visualization tool. It is capable to perform postprocessing of data. 
 For example, it is possible to visualize a potential on a given plane ('slice' filter, see figure below), show only particle with energies above certain value ('threshold' filter), etc. Consult ParaView tutorial for various possibilities.
 
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex_freecad_and_paraview/paraview_3.png" width="700"/>
