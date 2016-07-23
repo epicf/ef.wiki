@@ -28,11 +28,11 @@ Install the plugin by command
 
 To use it:
 
-1) Press 'ef' macro-command button. Select and load file to visualize. 
-2) Change particles representation ( color by px/py/pz value, etc ... )
-3) Hide them, when they are no longer necessary.
-4) To visualize values on the grid, select `spat_mesh_grid` object from the pipeline. Change it's representation to `volume`.
-5) Select quality to visualize (potential/charge density/E_x etc).
+1. Press 'ef' macro-command button. Select and load file to visualize. 
+2. Change particles representation ( color by px/py/pz value, etc ... )
+3. Hide them, when they are no longer necessary.
+4. To visualize values on the grid, select `spat_mesh_grid` object from the pipeline. Change it's representation to `volume`.
+5. Select quality to visualize (potential/charge density/E_x etc).
 
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex_freecad_and_paraview/paraview_1.png" width="700"/>
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex_freecad_and_paraview/paraview_2.png" width="700"/>
@@ -40,4 +40,4 @@ To use it:
 ParaView is a very powerful visualization tool. It is capable to perform various postprocessing of data. 
 For example, it is possible to visualize a potential on a given plane ('slice' filter, see figure below), show only particle with energies above certain value ('threshold' filter), etc. Consult ParaView tutorial for various possibilities.
 
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex_freecad_and_paraview/paravew_3.png" width="700"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex_freecad_and_paraview/paraview_3.png" width="700"/>
