@@ -7,8 +7,6 @@ Such problem is computationally demanding and requires fine control on details o
 Parallelization is mandatory to accomplish simulation in reasonable amount of time. 
 Integration with CAD systems is highly desirable to simplify geometry specification. 
 
-It has influenced general design goals. 
-General development goals are
 Those requirements have influenced general design goals of the program:
 
 1. Detailed control over simulation algorithm. This is essential for choosing right balance between accuracy and speed of modeling.
