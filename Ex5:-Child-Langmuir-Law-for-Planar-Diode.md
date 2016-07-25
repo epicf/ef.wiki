@@ -139,7 +139,9 @@ Finally, volt-ampere characteristic can be plotted to check the Child-Langmuir l
 In 3d case we get different dependence that predicted by eqn 1, valid only for 1d. 
 Linearisation of equation
 
-    [eqn] J = a * U^(b) => ln(J) = ln(a) + b ln(U)
+    [eqn]
+    J = a * U^(b) 
+    ln(J) = ln(a) + b ln(U)
 
 allows to run least squares fit and obtain the value of coefficients a and b:
 
