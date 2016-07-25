@@ -4,7 +4,7 @@ todo: make a table with common functionality present in particle dynamics softwa
 
 1. Ability to specify several sources of particles with various properties, such as charge, mass, mean momentum, etc.
 2. Choose between particle interaction model: noninteracting and PIC.
-3. Ability to specify inner regions, which act as conductors under fixed potential. Box, cyllinder and tube shapes are supported. 
+3. Ability to specify inner regions, which absorb particles on collision and act as conductors under fixed potential. Box, cyllinder and tube shapes are supported. 
 4. Support for uniform external magnetic field.
 5. Parallelization: field solver, particle pusher and results output are parallelized using MPI. 
 
