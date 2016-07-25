@@ -2,9 +2,10 @@ In this example, we compare exact analytical trajectory of a charged particle
 moving in a uniform magnetic field with results of numerical simulation. 
 
 It is well know, that a charged particle moves in uniform magnetic field 
-in spiral trajectory. This is called Larmor precession [wiki].
-_A radius is given by the following equation, which is known as Larmor radius_
-_[eqn]._
+in spiral trajectory. A radius is given by the following equation, 
+which is known as [Larmor radius](https://en.wikipedia.org/wiki/Gyroradius)
+
+    [eqn].
 
 An exact expressions for the trajectory can be obtained by solving Newton equation:
 
