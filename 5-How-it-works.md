@@ -35,7 +35,7 @@ Basic workflow goes like this:
 2. Feed it to 'ef' to perform simulation.[screens?, command? ]
 3. Process output files.
 
-Config file is just a simple plain-text .ini file.
+Config file is just a plain-text .ini file.
 In simple cases it can be created with any text editor.
 For more complex geometries, it can be generated with help of FreeCAD plugin.
 
