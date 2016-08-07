@@ -7,7 +7,7 @@ List of examples:
 * [Child-Langmuir Law for Planar Diode](https://github.com/epicf/ef/wiki/Ex5:-Child-Langmuir-Law-for-Planar-Diode)
 * [FreeCAD and ParaView](https://github.com/epicf/ef/wiki/Freecad-and-Paraview)
 
-Ideas:
+Ideas for other examples:
 * Single particle in radial electric field
 * Elliptical beam evolution. (Essential!!!).
 * Circular beam envelope for laminar beam in free space with self-fields ignored [Reiser, eq. 3.162].
