@@ -153,7 +153,7 @@ _The general view of what is going on:_
 
    <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/particles_110V_zoomed.jpg" width="500"/>
 
-_Note how the beam radius decreases as voltage between plates is icreased:_
+_Note how the beam radius decreases as voltage between plates is icreased (310V, 510V, 1010V):_
 
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/particles_310V.jpg" width="500"/>
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/particles_510V.jpg" width="500"/>
