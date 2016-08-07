@@ -134,7 +134,7 @@ is rather technical: it finds necessary out files and reads various parts of it.
 
 Finally, volt-ampere characteristic can be plotted to check the Child-Langmuir law:
 
-   <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/diode_VC.png" width="500"/>
+   <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/particles_110V_zoomed.jpg" width="500"/>
 
 In 3d case we get different dependence that predicted by eqn 1, valid only for 1d. 
 Linearisation of equation
@@ -148,3 +148,8 @@ allows to run least squares fit and obtain the value of coefficients a and b:
     [code]
 
 _Agreement with theoretical value is reasonable._
+
+_The general view of what is going on:_
+   <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/diode_VC.png" width="500"/>
+
+_Note how the beam radius decreases as voltage between plates is icreased:_
