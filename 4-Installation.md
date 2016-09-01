@@ -55,5 +55,6 @@ Example Makefile is [attached](https://github.com/noooway/epicf/blob/hydra-versi
 
 Before running the program, you have to ensure that libraries you installed are seen in LD_LIBRARIES_PATH.
 This would require exporting them each time you log in into system:
+    
     export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:${HOME}/petsc/opt/lib/
 
