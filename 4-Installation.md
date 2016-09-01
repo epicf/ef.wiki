@@ -48,9 +48,12 @@ Ef distribution.
 
 # Note on installation on HPC clusters:
 Some libraries might be missing in the system.
-You'll have to either contact system administrator to install all missing libraries system-wide, or to install them locally (which is more likely). The following script might be usefull [link-to-install-script].
+You'll have to either contact system administrator to install all missing libraries system-wide, or to install them locally (which is more likely). The [following script](https://github.com/noooway/epicf/blob/hydra-version/hydra_install_deps.sh), used on Scientific Linux, might be usefull.
 
 Before compilation, you'll have to specify pathes to these libraries in Makefile.
-Example Makefile is attached [link to Makefile].
+Example Makefile is [attached](https://github.com/noooway/epicf/blob/hydra-version/Makefile).
 
-Before running the program, you have to ensure that libraries you installed are seen in LD_LIBRARIES_PATH:
+Before running the program, you have to ensure that libraries you installed are seen in LD_LIBRARIES_PATH.
+This would require exporting them each time you log in into system:
+    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:${HOME}/petsc/opt/lib/
+
