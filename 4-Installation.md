@@ -1,6 +1,6 @@
 # Local installation
 
-1) Install the development tools ( compilers, make, git, etc... )
+1) Install git and development tools ( compilers, make, etc... )
 On Debian GNU/Linux:
 
     sudo apt-get install build-essential
