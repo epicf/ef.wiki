@@ -25,7 +25,7 @@ On Debian GNU/Linux:
     sudo apt-get install hdf5-tools hdfview
 
 2) While there are many tools to work with hdf5 files, examples in the repositories
-use python and 'h5py' library. Apart from it, you'll need python3, numpy and matplotlib.
+use python and [h5py](http://www.h5py.org/) library. Apart from it, you'll need python3, numpy and matplotlib.
 
     sudo apt-get install python3 python3-h5py python3-numpy python3-matplotlib
 
