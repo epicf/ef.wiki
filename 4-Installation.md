@@ -1,9 +1,14 @@
 # Local installation
 
-1) Install the development tools ( compilers, git, etc... )
+1) Install the development tools ( compilers, make, git, etc... )
 On Debian GNU/Linux:
 
+    sudo apt-get install build-essential
+    sudo apt-get install git-core
+
 2) Install necessary libraries( boost, petsc, hdf5 ):
+
+    sudo apt-get install libboost-all-dev petsc-dev libhdf5-dev
 
 3) Obtain the sources:
 
@@ -15,7 +20,9 @@ On Debian GNU/Linux:
     make 
 
 ## Optional dependencies
-1) Hdftools and hdfview are helpfull in order to examine output files. 
+1) [Hdftools](https://www.hdfgroup.org/HDF5/Tutor/cmdtools.html) and [hdfview](https://www.hdfgroup.org/HDF5/Tutor/hdfview.html) are helpfull in order to examine output files. Hdftools are console, hdfview is graphical.
+
+    sudo apt-get install hdf5-tools hdfview
 
 2) While there are many tools to work with hdf5 files, examples in the repositories
 use python and 'h5py' library. You'll need python3, numpy and matplotlib.
