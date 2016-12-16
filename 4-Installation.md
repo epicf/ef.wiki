@@ -6,7 +6,7 @@ On Debian GNU/Linux:
     sudo apt-get install build-essential
     sudo apt-get install git-core
 
-2) Install dependencies( boost, petsc, hdf5 ). Make sure to installing *-dev packages, since they contain header files necessary for compilation:
+2) Install dependencies( boost, petsc, hdf5 ). Make sure to install *-dev packages, since they contain header files necessary for compilation:
 
     sudo apt-get install libboost-all-dev petsc-dev libhdf5-dev
 
