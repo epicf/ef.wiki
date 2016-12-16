@@ -31,7 +31,7 @@ use python and [h5py](http://www.h5py.org/) library. Apart from it, you'll need 
 
 3) Ef comes with FreeCAD module. FreeCAD is a parametric 3d-modelling software. 
 To use FreeCAD module, install FreeCAD and create a link from it's module directory
-(typically, ~/.FreeCAD/Mod, to 'freecad' folder in distribution.
+(typically, ~/.FreeCAD/Mod, to `freecad` folder in the distribution.
 
     sudo apt-get install freecad
     ln -s /your-ef-dir/freecad/ ~/.FreeCAD/Mod/ef
