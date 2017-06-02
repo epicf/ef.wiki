@@ -1,2 +1,2 @@
-![](https://yadi.sk/i/CbMePjoN3JkmbG)
-![](https://yadi.sk/i/EDeC3M7W3Jkmes)
+![](https://3.downloader.disk.yandex.ru/disk/c5bc25a3871dc0b3dca2a06396101da5083f44f272f624a726e085c8101575be/59315ec6/5Jt07H6uYp86WNviRbC41pe-q52LR0NXbrznPrT90NHPn3auNHqbfL41gtPV-2Q5mlQBnEw-ENXzS6YTfZqvxQ%3D%3D?uid=0&filename=Screenshot%20from%202017-06-02%2011-45-57.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=28700&hid=29475796d506703da0d9283e301dcd61&media_type=image&tknv=v2&etag=fd9f6c987e6fcaca8387146789ee24fa)
+![](https://1.downloader.disk.yandex.ru/disk/36c030ec4f76cd901c80b7c153f6a304e3bce9f9a477bedb6027b946139f4aa2/59315efb/5Jt07H6uYp86WNviRbC41hZbfGvRt1GgKnYVPuhRx0kuPTIUW8P2rdp63YmRI1l-cSSeui65Tdc2ejz0AoOTmg%3D%3D?uid=0&filename=Screenshot%20from%202017-06-02%2011-45-57%20%28copy%29.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=42841&hid=209722c9ca3766585cc9b004db5fa06e&media_type=image&tknv=v2&etag=3d4ac217811a222fc80fb950f8afd17c)
