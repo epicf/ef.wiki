@@ -1,23 +1,22 @@
-In this example, we are going to check the [Child-Langmuir Law](https://en.wikipedia.org/wiki/Space_charge#Child.27s_Law).
-It states, that in a planar diode a current density and a voltage for a steady flow of electrons
-are related as:
+In this example, we are going to check the [Child-Langmuir Law](https://en.wikipedia.org/wiki/Space_charge#Child.27s_Law) for a planar diode.
+It states, that for a steady flow of electrons between the plates serving as cathode and anode, a current density is related to a voltage on the plates as:
 
    ![](http://mathurl.com/jzo7z4p.png)
 
 We'll check this relation by defining a planar diode configuration and 
-measuring a current for a varying voltage. 
+measuring a current for several different voltage values. 
 
 Strictly speaking, Child-Langmuir in the form above is valid only for 1d case. 
 A system of equations, describing a stable current is (Poisson's equation, continuity, energy conservation):
 
    ![](http://mathurl.com/hsrdt9o.png)
 
-After solution, it is possible to obtain equation for potential between planes, as well as 
-connection between voltage and current (todo: correct SI to CGS conversion )
+After solving the system, it is possible to obtain an equation for a potential between the plates, as well as 
+a relation between the voltage and the current (todo: correct SI to CGS conversion )
 
    ![](http://mathurl.com/hrhsmnd.png)
 
-To check it in simulation, we need to measure current for different voltages.
+To check this in simulation, we need to measure current for different voltages.
 Current density, by definition, is
 
    ![](http://mathurl.com/htugvbd.png)
@@ -35,8 +34,8 @@ This will require preparation of several almost identical config files that only
 A simple solution is to prepare template config and a script which will produce actual
 config files with different voltages. 
 
-Template config can be found [here](https://github.com/epicf/ef/blob/dev/examples/diode_childs_law/diode_childs_law.conf).
-It defines planar diode modeled by two box-shaped inner regions and a source located near anode.
+The template config can be found [here](https://github.com/epicf/ef/blob/dev/examples/diode_childs_law/diode_childs_law.conf).
+It defines a planar diode modeled by two box-shaped inner regions and a source located near the anode.
 
     ...
 
@@ -77,13 +76,12 @@ It defines planar diode modeled by two box-shaped inner regions and a source loc
     
     ...
 
-Particle number is relatively large to reduce statistical deffects. 
-We also have to take some precaution, so that particles do not escape thru side 
-borders of the computation volume. 
+The amount of particles is relatively large to reduce statistical defects. 
+We also have to take some precaution to prevent particles escape through side borders of the computation volume. 
 
 Boundary conditions are zero, magnetic field is off, particle interaction is enabled. 
 
-Time step has to be small to ensure uniform flow of electrons, without any slices. 
+Time step has to be small to ensure the uniform flow of electrons, without any slices. 
 
     [pics illustrating sufficiently and insufficienly small time steps]
 
