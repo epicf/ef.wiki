@@ -17,13 +17,13 @@ On Debian GNU/Linux:
 3) Obtain the sources:
 
 ```bash
-    git clone https://github.com/epicf/ef ef-dir
+    git clone https://github.com/epicf/ef your-ef-dir
 ```
 
 4) Compile:
 
 ```bash
-    cd ef-dir 
+    cd your-ef-dir 
     make 
 ```
 
