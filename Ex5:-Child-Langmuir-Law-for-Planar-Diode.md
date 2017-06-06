@@ -1,14 +1,14 @@
-In this example, we are going to check the Child-Langmuir Law.
+In this example, we are going to check the [Child-Langmuir Law](https://en.wikipedia.org/wiki/Space_charge#Child.27s_Law).
 It states, that in a planar diode a current density and a voltage for a steady flow of electrons
 are related as:
 
    ![](http://mathurl.com/jzo7z4p.png)
 
-We'll check this dependence, by defining planar diode configuration, 
-varying voltage and measuring current. 
+We'll check this relation by defining a planar diode configuration and 
+measuring a current for a varying voltage. 
 
-Strictly speaking, Child-Langmuir in the form above is valid only in 1d case. 
-System of equation, describing stable current is (Poisson's equation, continuity, energy conservation):
+Strictly speaking, Child-Langmuir in the form above is valid only for 1d case. 
+A system of equations, describing a stable current is (Poisson's equation, continuity, energy conservation):
 
    ![](http://mathurl.com/hsrdt9o.png)
 
