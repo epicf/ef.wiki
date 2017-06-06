@@ -15,5 +15,6 @@
     * [Conducting Sphere Potential](https://github.com/epicf/ef/wiki/Ex4:-Conducting-Sphere-Potential)
     * [Child-Langmuir Law for Planar Diode](https://github.com/epicf/ef/wiki/Ex5:-Child-Langmuir-Law-for-Planar-Diode)
     * [Contour of Ribbon Beam](https://github.com/epicf/ef/wiki/Ex6:-Contour-of-ribbon-beam)
+    * [Axially Symmetric Beam Contour](https://github.com/epicf/ef/wiki/Ex7:-Axially-Symmetric-Beam-Contour)
     * [FreeCAD and ParaView](https://github.com/epicf/ef/wiki/Freecad-and-Paraview)
 * [Code structure](https://github.com/epicf/ef/wiki/Code-structure)
