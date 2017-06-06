@@ -3,38 +3,52 @@
 1) Install git and development tools ( compilers, make, etc... )
 On Debian GNU/Linux:
 
+```bash
     sudo apt-get install build-essential
     sudo apt-get install git-core
+```
 
 2) Install dependencies( boost, petsc, hdf5 ). Make sure to install *-dev packages, since they contain header files necessary for compilation:
 
+```bash
     sudo apt-get install libboost-all-dev petsc-dev libhdf5-dev
+```
 
 3) Obtain the sources:
 
+```bash
     git clone https://github.com/epicf/ef ef-dir
+```
 
 4) Compile:
 
+```bash
     cd ef-dir 
     make 
+```
 
 ## Optional dependencies
 1) [Hdftools](https://www.hdfgroup.org/HDF5/Tutor/cmdtools.html) and [hdfview](https://www.hdfgroup.org/HDF5/Tutor/hdfview.html) are helpfull in order to examine output *.h5 files. Hdftools are console, hdfview is graphical.
 
+```bash
     sudo apt-get install hdf5-tools hdfview
+```
 
 2) While there are many tools to work with hdf5 files, examples in the repositories
 use python and [h5py](http://www.h5py.org/) library. Apart from it, you'll need python3, numpy and matplotlib.
 
+```bash
     sudo apt-get install python3 python3-h5py python3-numpy python3-matplotlib
+```
 
 3) Ef comes with FreeCAD module. FreeCAD is a parametric 3d-modelling software. 
 To use FreeCAD module, install FreeCAD and create a link from it's module directory
 (typically, ~/.FreeCAD/Mod, to `freecad` folder in the distribution.
 
+```bash
     sudo apt-get install freecad
     ln -s /your-ef-dir/freecad/ ~/.FreeCAD/Mod/ef
+```
 
 4) Paraview.
 _Paraview module is work in progress._
@@ -43,8 +57,10 @@ Two of them are [Paraview](http://www.paraview.org/) and [Visit](https://wci.lln
 Install Paraview and create a link from Paraview macros directory to 'paraview/ef.py' script in 
 Ef distribution.
 
+```bash
     sudo apt-get install paraview
     ln -s /your-ef-dir/paraview/ef.py ~/.config/ParaView/Macros/ef.py
+```
 
 # Note on installation on HPC clusters:
 Some libraries might be missing in the system.
@@ -55,6 +71,7 @@ Example Makefile is [attached](https://github.com/noooway/epicf/blob/hydra-versi
 
 Before running the program, you have to ensure that libraries you installed are seen in LD_LIBRARIES_PATH.
 This would require exporting them each time you log in into system:
-    
-    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:${HOME}/petsc/opt/lib/
 
+```bash    
+    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:${HOME}/petsc/opt/lib/
+```
