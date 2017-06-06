@@ -1,5 +1,5 @@
-In this example, we are going to check Child-Langmuir Law.
-It states that in planar diode for steady flow of electrons current density and voltage 
+In this example, we are going to check the Child-Langmuir Law.
+It states, that in a planar diode a current density and a voltage for a steady flow of electrons
 are related as:
 
    ![](http://mathurl.com/jzo7z4p.png)
