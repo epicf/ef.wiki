@@ -17,3 +17,4 @@ Ideas for other examples:
 
 References:
 * [Reiser]: M. Reiser, Theory and Design of Charged Particle Beams, 2nd ed. 
+* [Alyamovsky]: И.В. Алямовский, Электронные пучки и электронные пушки.
