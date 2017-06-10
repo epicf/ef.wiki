@@ -71,6 +71,7 @@ Radial electric field can be found from Gauss theorem:
   \end{cases}      
 \end{gather*}
 -->
+where charge density `rho_0(r)` is approximated by a constant `rho_0`.
 
 Rewriting this expression in terms of electric current:
 
