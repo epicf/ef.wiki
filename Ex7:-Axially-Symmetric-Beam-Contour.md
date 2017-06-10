@@ -24,8 +24,9 @@ where `u` is a parameter, `v` is a speed of the particles along the `z` axis,
 `r(0)` is an initial radius and `I` is a full current of the beam.
 Derivation of these relations can be found below. 
 
+To model it, the following config is prepared ...
 
-**Trajectory equations**
+### Trajectory equations
 
 In cylindrical coordinates components of the acceleration vector are given by
 
@@ -160,4 +161,5 @@ Substituting `t = e^{u^2}`:
 \end{gather*}
 -->
 
+### References:
 [Alyamovskiy, eq. 2.34, p. 40]. 
