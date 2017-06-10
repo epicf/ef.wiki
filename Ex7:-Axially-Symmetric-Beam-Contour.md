@@ -163,4 +163,4 @@ Substituting `t = e^{u^2}`:
 -->
 
 ### References:
-[Alyamovsky, paragraph 2.2;  for trajectory equation: p. 40, eq. 2.34]. 
+[Alyamovsky], paragraph 2.2;  for trajectory equation: p. 40, eq. 2.34. 
