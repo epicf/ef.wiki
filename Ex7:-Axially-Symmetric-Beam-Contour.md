@@ -39,7 +39,37 @@ particles to pass this distance as
 \end{gather*}
 -->
 
-To model it, the following config is prepared ...
+Let's substitute some numerical values.
+Suppose there is an electron beam (`q = 4.8e-10, m = 9.1e-28`) with full current `I = ...`
+and initial radius `r(0) = ...`. It's energy equals to 1 keV, so that speed is `v = ...`.
+For this beam to get `2.71` times wider (from `num(r(0))` to `2.71 * num(r(0))`), it will need `t = ...` seconds.
+This will happen over a distance of `z = ...`.
+
+Let's use these estimates as a basis for config file parameters.
+Full simulation time is set to `...`. There is 100 time steps, with each 10th step written to file.
+```
+time-config
+``` 
+
+The simulation domain is defined as 
+```
+sizes
+```
+with `z` size two times the estimated with 100 nodes in that direction and `x` and `y` sizes are 5 times the radius
+with 30 nodes in each direction.
+
+The source is centered along `x` and `y` axes and is close to origin along the `z`. 
+For a time step `dt = ...`, to provide a current `I = ...` it has to generate `n = I * dt / q = ...` particles
+each time step. 
+```
+source-part
+```
+
+Boundary conditions are zero on each side of the domain.
+```
+boundaries
+```
+
 
 ### Trajectory equations
 
