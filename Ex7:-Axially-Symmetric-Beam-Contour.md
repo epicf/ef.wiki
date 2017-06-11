@@ -86,9 +86,9 @@ In cylindrical coordinates components of the acceleration vector are given by
 \end{gather*}
 -->
 
-In paraxial approximation, for a beam of charged particles 
+For a beam of charged particles 
 in free space `\dot{\theta} = 0` due to cylindrical symmetry. 
-Besides, `E_z = 0` and `v_z \equiv v = const`. 
+Besides, in paraxial approximation, `E_z = 0` and `v_z \equiv v = const`. 
 Therefore, equations of motion can be written as
 
 ![](http://mathurl.com/y79y4t2b.png)
