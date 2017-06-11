@@ -95,7 +95,7 @@ charge = -1.799e-6
 mass = 3.672e-24
 ```
 
-Boundary conditions are zero on each side of the domain.
+Potential is zero on each boundary of the domain.
 ```ini
 [Boundary conditions]
 boundary_phi_left = 0.0
