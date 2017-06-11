@@ -60,7 +60,9 @@ with 30 nodes in each direction.
 
 The source is centered along `x` and `y` axes and is close to origin along the `z`. 
 For a time step `dt = ...`, to provide a current `I = ...` it has to generate `n = I * dt / q = ...` particles
-each time step. 
+each time step. This is not computationally feasible, so instead let's fix an amount of generated particles to 5000 at each step. The charge of macroparticle will be `Q = I * dt / n = ...` To preserve charge-to-mass ratio, mass of the macroparticles should be set to `M = Q / q_e * m_e = ...`. To have the same initial velocity as electrons, mean
+momentum should be set to `p = M * v = ...`. 
+
 ```
 source-part
 ```
