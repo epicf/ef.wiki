@@ -8,7 +8,7 @@ in free space.
 Under paraxial approximation, trajectory of a particle on the edge 
 of the beam is given by the following expressions:
 
-![](http://mathurl.com/ycv2edj4.png)
+![](http://mathurl.com/y7dt7wdq.png)
 <!---
 \begin{gather*}
   r = r(0) e^{u^2}
@@ -16,7 +16,7 @@ of the beam is given by the following expressions:
   z = 
   2 \left( \dfrac{m v^3}{4 q I} \right)^{1/2}
   r(0)
-  \int_{0}^{\sqrt{ \ln u }} e^{u^2} du
+  \int_{0}^{u} e^{u^2} du
 \end{gather*}
 -->
 
@@ -150,7 +150,7 @@ For `r'(0) = 0`:
 -->
 Substituting `t = e^{u^2}`:
 
-![](http://mathurl.com/y7f65uam.png)
+![](http://mathurl.com/y7dt7wdq.png)
 <!---
 \begin{gather*}
   r = r(0) e^{u^2}
@@ -158,7 +158,7 @@ Substituting `t = e^{u^2}`:
   z = 
   2 \left( \dfrac{m v^3}{4 q I} \right)^{1/2}
   r(0)
-  \int_{0}^{\sqrt{ \ln u }} e^{u^2} du
+  \int_{0}^{u} e^{u^2} du
 \end{gather*}
 -->
 
