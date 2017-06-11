@@ -24,6 +24,21 @@ where `u` is a parameter, `v` is a speed of the particles along the `z` axis,
 `r(0)` is an initial radius and `I` is a full current of the beam.
 Derivation of these relations can be found below. 
 
+The beam will become `e = 2.71` times larger than the initial at `u = 1`.
+For this value of the parameter, the integral in the `z` equation 
+[approximately equals to](https://www.wolframalpha.com/input/?i=integrate%28+e^u^2,+u,+0,+1+%29) `1.46`. 
+Since the speed in the `z`-direction is assumed constant, it is possible to estimate the time needed for  
+particles to pass this distance as
+
+![](http://mathurl.com/yaaqzzhs.png)
+<!---
+\begin{gather*}
+  t \approx 
+  1.5 \left( \dfrac{m v}{q I} \right)^{1/2}
+  r(0)
+\end{gather*}
+-->
+
 To model it, the following config is prepared ...
 
 ### Trajectory equations
