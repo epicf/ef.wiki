@@ -106,6 +106,11 @@ boundary_phi_near = 0.0
 boundary_phi_far = 0.0
 ```
 
+The results of the simulation are following:
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/axially_symmetric_beam_contour/beam_contour.png" width="500"/>
+
+It can be seen, that divergence between the analytical contour and numerical simulation is more significant near the front of the beam (right side of the figure), than in it's body (the left side). This can be attributed to the fact, that the analytical expression was derived in assumption of zero electric field along the z axis `E_z = 0`. This assumption does not hold for particles on the front of the beam, which experience accelerating field from the particles behind them. Therefore, they can travel farther before radial field widens their profile. 
+
 
 ### Trajectory equations
 
