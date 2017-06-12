@@ -22,7 +22,13 @@ of the beam is given by the following expressions:
 
 where `u` is a parameter, `v` is a speed of the particles along the `z` axis,
 `r(0)` is an initial radius and `I` is a full current of the beam.
-Derivation of these relations can be found below. 
+Derivation of these relations can be found below.
+
+These equations define a contour of the beam `r(z)`. It is possible to perform 
+a numerical simulation of a beam propagating in free space and 
+plot projections of particles on the X-Z or Y-Z plane at the end of the simulation. 
+This will allow to compare the numerical profile
+with the analytical expression. 
 
 The beam will become `e = 2.71` times larger than the initial at `u = 1`.
 For this value of the parameter, the integral in the `z` equation 
