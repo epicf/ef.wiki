@@ -113,9 +113,12 @@ boundary_phi_far = 0.0
 ```
 
 The results of the simulation are following:
+
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/axially_symmetric_beam_contour/beam_contour.png" width="500"/>
 
 It can be seen, that divergence between the analytical contour and numerical simulation is more significant near the front of the beam (right side of the figure), than in it's body (the left side). This can be attributed to the fact, that the analytical expression was derived in assumption of zero electric field along the z axis `E_z = 0`. This assumption does not hold for particles on the front of the beam, which experience accelerating field from the particles behind them. Therefore, they move faster than the body of the beam and can travel longer distance before radial electric field widens their profile significantly. 
+
+_[todo: check correctness]_ Another possible source of discrepancy lies in the assumption of constant charge density `rho_0` made in the derivation of the analytical model. In practice, charge density is maximal near the center and decreases towards the edges. Therefore, the radial electric field experienced by the particles near the edges is not as strong as predicted by this assumption overestimating broadening of the beam.
 
 
 ### Trajectory equations
