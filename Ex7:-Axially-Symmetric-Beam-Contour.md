@@ -45,7 +45,7 @@ particles to pass this distance as
 \end{gather*}
 -->
 
-Let's substitute some numerical values (see `estimates.py`[link]).
+Let's substitute some numerical values (see [`estimates.py`](https://github.com/epicf/ef/blob/dev/examples/axially_symmetric_beam_contour/estimates.py)).
 Suppose there is an electron beam (`q = 4.8e-10 [cgs], m = 9.1e-28 [g]`) with full 
 current `I = 0.1 [A] = 2.998e+08 [cgs]` and initial radius `r(0) = 0.5 [cm]`. 
 Energy of it's particles equals to 1 keV, so that speed is `v = 1.808e+09 [cm/s]`.
