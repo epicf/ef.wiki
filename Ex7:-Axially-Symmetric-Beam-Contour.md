@@ -26,7 +26,7 @@ Derivation of these relations can be found below.
 
 These equations define a contour of the beam `r(z)`. It is possible to perform 
 a numerical simulation of a beam propagating in free space and 
-plot projections of particles on the X-Z or Y-Z plane at the end of the simulation. 
+plot particles coordinates on the X-Z or Y-Z plane. 
 This will allow to compare the numerical profile
 with the analytical expression. 
 
