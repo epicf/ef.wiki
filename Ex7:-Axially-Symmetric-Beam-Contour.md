@@ -30,7 +30,7 @@ plot particles coordinates on the X-Z or Y-Z plane.
 This will allow to compare the numerical profile
 with the analytical expression. 
 
-The beam will become `e = 2.71` times larger than the initial at `u = 1`.
+The beam will become `e = 2.71` times wider than the initial at `u = 1`.
 For this value of the parameter, the integral in the `z` equation 
 [approximately equals to](https://www.wolframalpha.com/input/?i=integrate%28+e^u^2,+u,+0,+1+%29) `1.46`. 
 Since the speed in the `z`-direction is assumed constant, it is possible to estimate the time needed for  
