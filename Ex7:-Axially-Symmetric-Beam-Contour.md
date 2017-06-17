@@ -1,7 +1,9 @@
 In this example, an equation for a contour of an axially symmetric
 beam propagating in free space is checked. 
 
-[insert some figure; Paraview or Freecad screenshot]
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/axially_symmetric_beam_contour/beam_3d.png" width="500"/>
+</p>
 
 Suppose there is an axially symmetric charged particles beam propagating
 in free space.
@@ -114,7 +116,9 @@ boundary_phi_far = 0.0
 
 The results of the simulation are following:
 
+<p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/axially_symmetric_beam_contour/beam_contour.png" width="500"/>
+</p>
 
 It can be seen, that divergence between the analytical contour and numerical simulation is more significant near the front of the beam (right side of the figure), than in it's body (the left side). This can be attributed to the fact, that the analytical expression was derived in assumption of zero electric field along the z axis `E_z = 0`. This assumption does not hold for particles on the front of the beam, which experience accelerating field from the particles behind them. Therefore, they move faster than the body of the beam and can travel longer distance before radial electric field widens their profile significantly. 
 
