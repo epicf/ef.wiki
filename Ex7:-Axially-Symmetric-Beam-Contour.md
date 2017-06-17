@@ -114,6 +114,38 @@ boundary_phi_near = 0.0
 boundary_phi_far = 0.0
 ```
 
+After the simulation, X-Z coordinates of the particles are plotted.
+Numerical results
+```python
+.....
+r_num = h5file["/Particle_sources/cathode_emitter/position_x"]
+z_num = h5file["/Particle_sources/cathode_emitter/position_z"]
+.....
+plt.plot( z_num, r_num, '.', label = "num" )
+```
+are compared with the analytical
+```python
+def beam_radius( u, r_0 ):
+    return r_0 * np.exp( u ** 2 )
+
+def beam_z( u, m, v, q, I, r_0 ):
+    coeff = np.sqrt( m * v**3 / q / I ) * r_0
+    # erfi = -i * erf( i * z )
+    # erf = 2 / sqrt(pi) * integral( exp(-t**2), t=0..z )
+    # https://docs.scipy.org/doc/scipy-0.19.0/reference/generated/scipy.special.erfi.html
+    integral = special.erfi( u ) * np.sqrt( np.pi ) / 2
+    return coeff * integral
+
+.....
+
+u_min = 0; u_max = 2; num_u_points = 100  # for u = 1, r = r(0) * 2.71812
+u = np.linspace( u_min, u_max, num_u_points )
+r_an = [ beam_radius( x, r_0 ) for x in u ]
+r_an_upper = r_an + beam_axis_x_pos
+r_an_lower = beam_axis_x_pos - r_an 
+z_an = [ beam_z( x, m = m, v = v, q = q, I = I, r_0 = r_0 ) for x in u ]
+z_an = z_an + emitter_z_pos
+```
 The results of the simulation are following:
 
 <p align="center">
