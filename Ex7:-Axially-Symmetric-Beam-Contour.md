@@ -123,18 +123,18 @@ z_num = h5file["/Particle_sources/cathode_emitter/position_z"]
 .....
 plt.plot( z_num, r_num, '.', label = "num" )
 ```
-are compared with the analytical
+are compared with the analytical predictions
 ```python
 def beam_radius( u, r_0 ):
     return r_0 * np.exp( u ** 2 )
 
 def beam_z( u, m, v, q, I, r_0 ):
     coeff = np.sqrt( m * v**3 / q / I ) * r_0
-    # erfi = -i * erf( i * z )
-    # erf = 2 / sqrt(pi) * integral( exp(-t**2), t=0..z )
-    # https://docs.scipy.org/doc/scipy-0.19.0/reference/generated/scipy.special.erfi.html
-    integral = special.erfi( u ) * np.sqrt( np.pi ) / 2
-    return coeff * integral
+    subint = lambda t: np.exp( t * t )
+    low_lim = 0
+    up_lim = u
+    integral_value = scipy.integrate.quad( subint, low_lim, up_lim )[0]  # (*1)
+    return coeff * integral_value
 
 .....
 
@@ -146,6 +146,8 @@ r_an_lower = beam_axis_x_pos - r_an
 z_an = [ beam_z( x, m = m, v = v, q = q, I = I, r_0 = r_0 ) for x in u ]
 z_an = z_an + emitter_z_pos
 ```
+(\*1): Instead of integration, [`scipy.special.erf`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.erf.html#scipy.special.erf) or [`scipy.special.erfi`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.erfi.html#scipy.special.erfi) functions can be used.
+
 The results of the simulation are following:
 
 <p align="center">
