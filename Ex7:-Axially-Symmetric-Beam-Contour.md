@@ -145,6 +145,9 @@ r_an_upper = r_an + beam_axis_x_pos
 r_an_lower = beam_axis_x_pos - r_an 
 z_an = [ beam_z( x, m = m, v = v, q = q, I = I, r_0 = r_0 ) for x in u ]
 z_an = z_an + emitter_z_pos
+.....
+plt.plot( z_an, r_an_upper, label = "theory", color = "g" )
+plt.plot( z_an, r_an_lower, color = "g" )
 ```
 (\*1): Instead of integration, [`scipy.special.erf`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.erf.html#scipy.special.erf) or [`scipy.special.erfi`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.erfi.html#scipy.special.erfi) functions can be used.
 
