@@ -1,10 +1,3 @@
-![](https://3.downloader.disk.yandex.ru/disk/c5bc25a3871dc0b3dca2a06396101da5083f44f272f624a726e085c8101575be/59315ec6/5Jt07H6uYp86WNviRbC41pe-q52LR0NXbrznPrT90NHPn3auNHqbfL41gtPV-2Q5mlQBnEw-ENXzS6YTfZqvxQ%3D%3D?uid=0&filename=Screenshot%20from%202017-06-02%2011-45-57.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=28700&hid=29475796d506703da0d9283e301dcd61&media_type=image&tknv=v2&etag=fd9f6c987e6fcaca8387146789ee24fa)
+[]https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d.png?raw=true
 
-![](https://1.downloader.disk.yandex.ru/disk/36c030ec4f76cd901c80b7c153f6a304e3bce9f9a477bedb6027b946139f4aa2/59315efb/5Jt07H6uYp86WNviRbC41hZbfGvRt1GgKnYVPuhRx0kuPTIUW8P2rdp63YmRI1l-cSSeui65Tdc2ejz0AoOTmg%3D%3D?uid=0&filename=Screenshot%20from%202017-06-02%2011-45-57%20%28copy%29.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=42841&hid=209722c9ca3766585cc9b004db5fa06e&media_type=image&tknv=v2&etag=3d4ac217811a222fc80fb950f8afd17c)
-
-![](https://4.downloader.disk.yandex.ru/disk/728f2ac9dd016de8f08be7b0638282a0d9788a6da106491046f295aaa62adeb6/59316192/5Jt07H6uYp86WNviRbC41h5RwX_x0y8INdJWdXAoLoO1OUuBQnXdzb_zD8Z3Q7Q_vfhC_Qb23-sLiB3JNAI0tQ%3D%3D?uid=0&filename=Screenshot%20from%202017-06-02%2011-57-23.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=4340&hid=8f1450231b384702b3bb9bdfa1c56c55&media_type=image&tknv=v2&etag=1b4a3c2cfa218f852aad39a4edc3b0ec)
-
-![](https://1.downloader.disk.yandex.ru/disk/dbe85101f1e05ad27e299b6087e3dd1869582b6aaed3885233724a597b79ca9c/593161e4/5Jt07H6uYp86WNviRbC41gWFho-_3BTV_lkZz3ouUTg4QWKMZaHp29Rzo7MnsJLyYIAkG62rRfT24jD3qGyjbg%3D%3D?uid=0&filename=Screenshot%20from%202017-06-02%2011-57-23%20%283rd%20copy%29.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=5144&hid=9921e7206501a693395f43d0eba6d5dc&media_type=image&tknv=v2&etag=2a9e6538bf0be164d8884f5be3f27f05)
-
-![](https://2.downloader.disk.yandex.ru/disk/f8b7d40e4439054d80ed2445152747c9ec0dd751400ea6bf9d2e94f02522bc52/593161c4/5Jt07H6uYp86WNviRbC41k0ov2XMVerRBQyGBAwLOqWPbPEJYs8RtV16hQPa_wNBFBhk4qKStF7q9dXTi00RJw%3D%3D?uid=0&filename=Screenshot%20from%202017-06-02%2011-57-23%20%284th%20copy%29.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=4560&hid=4a290e0bba8579f8dd18e4b122bcdcb0&media_type=image&tknv=v2&etag=34a76fc778e6ceb754d404a28ee662dd)
-
+[]https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/countour_beam.png?raw=true
