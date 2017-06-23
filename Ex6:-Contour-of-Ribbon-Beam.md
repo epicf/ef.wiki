@@ -4,6 +4,6 @@ In this example we consider diverge of ribbon beam. Z axis is along beam. Thickn
 
 Trajectory of contour such kind of beam is describe by follow equation:
 
-![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/CodeCogsEqn.gif?raw=true) , where X(0) is half thickness of beam in X direction, /gamma _0 is beam convergence angle, ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/p_const.gif?raw=true)
+![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/CodeCogsEqn.gif?raw=true) , where ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/X(0).gif?raw=true) is half thickness of beam in X direction, ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/gamma_0.gif?raw=true) is beam convergence angle, ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/p_const.gif?raw=true)
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/countour_beam.png?raw=true)
