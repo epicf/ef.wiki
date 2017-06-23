@@ -6,6 +6,6 @@ Trajectory of contour such kind of beam is describe by follow equation:
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/CodeCogsEqn.gif?raw=true) , where ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/X(0).gif?raw=true) is half thickness of beam in X direction, ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/gamma_0.gif?raw=true) is beam convergence angle; 
 
-![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/p_const.gif?raw=true), where I is linear current density of beam, U is accelerating voltage before, which determines initial velocity of the particles   
+![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/p_const.gif?raw=true), where I is linear current density of beam, U is accelerating voltage, which determines initial velocity of the particles   
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/countour_beam.png?raw=true)
