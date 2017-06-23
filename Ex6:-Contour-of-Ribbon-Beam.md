@@ -10,4 +10,4 @@ Trajectory of contour such kind of beam is describe by follow equation:
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/countour_beam.png?raw=true)
 
-$$c = \sqrt{a^2 + b^2}$$
+'$$c = \sqrt{a^2 + b^2}$$'
