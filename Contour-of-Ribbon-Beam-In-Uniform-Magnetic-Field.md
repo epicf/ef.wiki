@@ -119,7 +119,7 @@ With
 \end{gather*}
 -->
 
-where `\omega_g` is the gyrofrequency, solution can be written as:
+where `\omega_g` is the [gyrofrequency](https://en.wikipedia.org/wiki/Gyroradius#Variants), solution can be written as:
 
 ![](http://mathurl.com/ybtdhgct.png)
 <!---
