@@ -1,6 +1,15 @@
 In this example, dynamics of a ribbon beam in uniform magnetic field is analyzed and 
 analytical prediction for it's envelope is compared with numerical simulations.
 
+_[intro figure]_
+
+In uniform magnetic field 
+
+For config parameters ...
+
+The beam envelope behavior for several values of the magnetic field can be seen on the following figures... 
+
+_[figures]_
 
 **Derivation of the trajectory equation**
 
