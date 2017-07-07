@@ -88,7 +88,7 @@ Equation has a form
 \end{gather*}
 -->
 
-with general solution
+with [general solution](https://www.wolframalpha.com/input/?i=x%27%27+%2B+a*x+%2B+b+%3D+0)
 
 ![](http://mathurl.com/yaqqt9n4.png)
 <!---
