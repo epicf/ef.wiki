@@ -131,3 +131,6 @@ where `\omega_g` is the gyrofrequency, solution can be written as:
   c = \frac{ 2 \pi I_0 m c^2}{q v B^2}
 \end{gather*}
 -->
+
+## References:
+[Alyamovsky], paragraph 3.1; for trajectory equations: p. 50.
