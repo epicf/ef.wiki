@@ -132,5 +132,5 @@ where `\omega_g` is the [gyrofrequency](https://en.wikipedia.org/wiki/Gyroradius
 \end{gather*}
 -->
 
-## References:
+### References:
 [Alyamovsky], paragraph 3.1; for trajectory equations: p. 50.
