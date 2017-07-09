@@ -13,6 +13,8 @@ _[figures]_
 
 **Derivation of the trajectory equation**
 
+(see also [jupyter notebook](https://github.com/epicf/ef/blob/ribbon_beam_in_uniform_mgn_field/examples/ribbon_beam_in_magnetic_field_contour/Ribbon%20Beam%20Contour%20in%20Uniform%20Magnetic%20Field.ipynb) )
+
 Equations of motion:
 
 ![](http://mathurl.com/y9bz5cbt.png)
