@@ -8,13 +8,17 @@
     * [Particle-in-Cell](https://github.com/epicf/ef/wiki/5-How-it-works#particle-in-cell-method)
     * [Workflow](https://github.com/epicf/ef/wiki/5-How-it-works#workflow)
     * [Details](https://github.com/epicf/ef/wiki/5-How-it-works#details)
-* [Examples](https://github.com/epicf/ef/wiki/Examples)
+* [Examples](https://github.com/epicf/ef/wiki/Examples)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Single Particle  
     * [Single Particle In Free Space](https://github.com/epicf/ef/wiki/Ex1:-Single-Particle-In-Free-Space)
     * [Single Particle In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Ex2:-Single-Particle-In-Uniform-Magnetic-Field)
-    * [Single Particle In Uniform Electric Field](https://github.com/epicf/ef/wiki/Ex3:-Single-Particle-In-Uniform-Electric-Field)
+    * [Single Particle In Uniform Electric Field](https://github.com/epicf/ef/wiki/Ex3:-Single-Particle-In-Uniform-Electric-Field)  
+Ribbon Beam  
     * [Contour of Ribbon Beam](https://github.com/epicf/ef/wiki/Ex6:-Contour-of-ribbon-beam)
-    * [Contour of Ribbon Beam In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field)
-    * [Axially Symmetric Beam Contour](https://github.com/epicf/ef/wiki/Ex7:-Axially-Symmetric-Beam-Contour)
+    * [Contour of Ribbon Beam In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field)  
+Axially Symmetric Beam
+    * [Axially Symmetric Beam Contour](https://github.com/epicf/ef/wiki/Ex7:-Axially-Symmetric-Beam-Contour)  
+Other
     * [Conducting Sphere Potential](https://github.com/epicf/ef/wiki/Ex4:-Conducting-Sphere-Potential)
     * [Child-Langmuir Law for Planar Diode](https://github.com/epicf/ef/wiki/Ex5:-Child-Langmuir-Law-for-Planar-Diode)
     * [FreeCAD and ParaView](https://github.com/epicf/ef/wiki/Freecad-and-Paraview)
