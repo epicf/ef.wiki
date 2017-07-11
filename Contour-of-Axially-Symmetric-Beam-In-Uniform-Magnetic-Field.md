@@ -12,3 +12,7 @@ Contour of axially symmetric beam in uniform magnetic field:
   \right]^{1/2} }
 \end{gather*}
 -->
+This is probably not correct. 
+The denominator becomes negative and sqrt is complex. 
+
+Hasn't been able to express in terms of field-free result to analyze oscillations. 
