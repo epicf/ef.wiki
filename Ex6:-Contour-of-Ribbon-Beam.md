@@ -1,10 +1,22 @@
-In this example we consider diverge of ribbon beam. Z axis is along beam. Thickness of beam much less then length and width. Beam flies in free space and diverge by space charge. 
+In this example we consider a divergence of a beam with a rectangular cross section propagating in free space. 
+Such beams are sometimes called ribbon beams.
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d.png?raw=true)
 
+Let's assume that the beam propagates along the Z-axis. 
+It's "height" (dimension along the Y-axis) is much greater than it's width (dimension along the X-axis).
+
+Suppose that the beam propagates in free space; it widens due to particle-particle repulsion.
+
+Under certain approximations it is possible to obtain a trajectory of the electron on the edge of the beam.
+First of all, for sufficiently "high" beam it is possible to assume that `E_y = 0` for an electron in the middle of the beam. If the beam has been propagating long enough time, the away from it's front and the source it is possible to approximate `E_z = 0`.
+
+
 Trajectory of contour such kind of beam is describe by follow equation:
 
-![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/CodeCogsEqn.gif?raw=true) , where ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/X(0).gif?raw=true) is half thickness of beam in X direction, ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/gamma_0.gif?raw=true) is beam convergence angle; 
+![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/CodeCogsEqn.gif?raw=true) , 
+
+where ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/X(0).gif?raw=true) is half thickness of beam in X direction, ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/gamma_0.gif?raw=true) is beam convergence angle; 
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/p_const.gif?raw=true), where I is linear current density of beam, U is accelerating voltage, which determines initial velocity of the particles, ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/eta.gif?raw=true) is charge/mass ratio , ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/eps.gif?raw=true) is vacuum permittivity 
 
