@@ -9,10 +9,9 @@ It's "height" (dimension along the Y-axis) is much greater than it's width (dime
 Suppose that the beam propagates in free space; it widens due to particle-particle repulsion.
 
 Under certain approximations it is possible to obtain a trajectory of the electron on the edge of the beam.
-First of all, for sufficiently "high" beam it is possible to assume that `E_y = 0` for an electron in the middle of the beam. If the beam has been propagating long enough time, the away from it's front and the source it is possible to approximate `E_z = 0`.
+First of all, for sufficiently "high" beam it is possible to assume that `E_y = 0` for an electron in the middle of the beam. If the beam has been propagating long enough time, the away from it's front and the source it is possible to approximate `E_z = 0`. Another assumption is that charge density `rho` is constant along the beam width (though it changes along the beam length). 
 
-
-Trajectory of contour such kind of beam is describe by follow equation:
+Under such approximations it is possible to derive an equation for an electron on the X-edge of the beam:
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/CodeCogsEqn.gif?raw=true) , 
 
