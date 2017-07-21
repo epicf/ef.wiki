@@ -3,8 +3,8 @@ Such beams are sometimes called ribbon beams.
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d.png?raw=true)
 
-Let's assume that the beam propagates along the Z-axis. 
-It's "height" (dimension along the Y-axis) is much greater than it's width (dimension along the X-axis).
+Let's assume that the beam propagates along the z-axis. 
+It's "height" (dimension along the y-axis) is much greater than it's "width" (dimension along the x-axis).
 
 Suppose that the beam propagates in free space; it widens due to particle-particle repulsion.
 
