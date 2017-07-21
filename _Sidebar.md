@@ -14,7 +14,7 @@
     * [Single Particle In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Ex2:-Single-Particle-In-Uniform-Magnetic-Field)
     * [Single Particle In Uniform Electric Field](https://github.com/epicf/ef/wiki/Ex3:-Single-Particle-In-Uniform-Electric-Field)  
 Ribbon Beam  
-    * [Contour of Ribbon Beam](https://github.com/epicf/ef/wiki/Ex6:-Contour-of-ribbon-beam)
+    * [Ribbon Beam Contour](https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour)
     * [Contour of Ribbon Beam In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field)  
 Axially Symmetric Beam
     * [Axially Symmetric Beam Contour](https://github.com/epicf/ef/wiki/Ex7:-Axially-Symmetric-Beam-Contour)
