@@ -1,8 +1,8 @@
-In this example we consider a divergence of a beam with a rectangular cross section propagating in free space. 
-Such beams are sometimes called ribbon beams.
+In this example we consider an evolution of a ribbon propagating in free space. 
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d.png?raw=true)
 
+A ribbon beam has a rectangular cross section. 
 Let's assume that the beam propagates along the Z-axis. 
 It's "height" (dimension along the Y-axis) is much greater than it's width (dimension along the X-axis).
 
