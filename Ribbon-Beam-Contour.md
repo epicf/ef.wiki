@@ -6,7 +6,7 @@ Such beams are sometimes called ribbon beams.
 Suppose there is a beam with rectangular cross section in x-y plane, propagating along the z-axis.  
 It's "height" (dimension along the y-axis) is much greater than it's "width" (dimension along the x-axis).
 
-Due to particle-particle interaction, the beam widens as it propagates further. 
+Due to particle-particle interaction, the beam widens as it propagates forward. 
 Under certain approximations it is possible to obtain a trajectory of the electron on the edge of the beam.
 First of all, for sufficiently "high" beam it is possible to assume that `E_y = 0` for an electron in the middle of the beam. If the beam has been propagating long enough time, the away from it's front and the source it is possible to approximate `E_z = 0`. Another assumption is that charge density `rho` is constant along the beam width (though it changes along the beam length). 
 
