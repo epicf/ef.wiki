@@ -9,7 +9,7 @@ It's "height" (dimension along the y-axis) is much greater than it's "width" (di
 Due to particle-particle interaction, the beam widens as it propagates forward. 
 If we consider an electron located on the x-axis edge of the beam, under 
 certain approximations it is possible to obtain it's law of motion and the trajectory.
-First of all, for sufficiently "high" beam (large size along y-axis) it is possible to assume that `E_y = 0` for an electron in the middle of the beam. Second, if the beam has been propagating long enough time, so that it has acquired sufficient length, it is possible to approximate `E_z = 0` at the points away from the front and the source of the beam. Another assumption is that charge density `rho` is constant along the beam width (though it changes along the beam length). 
+First of all, for sufficiently "high" beam (large size along y-axis) it is possible to assume that `E_y = 0` for an electron in the middle of the beam. Second, if the beam has been propagating long enough time, so that it has acquired sufficient length, it is possible to approximate `E_z = 0` at the points away from the front and the source of the beam. Another assumption is that the charge density `rho` varies along the beam length, but constant along the beam width (x-axis direction). 
 
 Under such approximations it is possible to derive an equation for an electron on the X-edge of the beam:
 
