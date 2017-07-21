@@ -7,9 +7,9 @@ Suppose there is a beam with rectangular cross section in x-y plane, propagating
 It's "height" (dimension along the y-axis) is much greater than it's "width" (dimension along the x-axis).
 
 Due to particle-particle interaction, the beam widens as it propagates forward. 
-If we consider an electron located on the edge of the beam along the x-axis, then under 
-certain approximations it is possible to obtain it's law of motion and trajectory.
-First of all, for sufficiently "high" beam it is possible to assume that `E_y = 0` for an electron in the middle of the beam. If the beam has been propagating long enough time, the away from it's front and the source it is possible to approximate `E_z = 0`. Another assumption is that charge density `rho` is constant along the beam width (though it changes along the beam length). 
+If we consider an electron located on the x-axis edge of the beam, under 
+certain approximations it is possible to obtain it's law of motion and the trajectory.
+First of all, for sufficiently "high" beam (large size along y-axis) it is possible to assume that `E_y = 0` for an electron in the middle of the beam. Second, if the beam has been propagating long enough time, so that it has acquired sufficient length, it is possible to approximate `E_z = 0` at the points away from the front and the source of the beam. Another assumption is that charge density `rho` is constant along the beam width (though it changes along the beam length). 
 
 Under such approximations it is possible to derive an equation for an electron on the X-edge of the beam:
 
