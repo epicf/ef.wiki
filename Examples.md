@@ -10,7 +10,7 @@ Ribbon Beam
 * [Contour of Ribbon Beam In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field)  
 
 Axially Symmetric Beam
-* [Axially Symmetric Beam Contour](https://github.com/epicf/ef/wiki/Ex7:-Axially-Symmetric-Beam-Contour)
+* [Axially Symmetric Beam Contour](https://github.com/epicf/ef/wiki/Axially-Symmetric-Beam-Contour)
 * [Contour of Axially Symmetric Beam In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Contour-of-Axially-Symmetric-Beam-In-Uniform-Magnetic-Field)
 
 Other
