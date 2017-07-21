@@ -3,8 +3,8 @@ Such beams are sometimes called ribbon beams.
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d.png?raw=true)
 
-Suppose the beam propagates along the z-axis and it's x-y-plane cross section is rectangular.  
-Besides, it's "height" (dimension along the y-axis) is much greater than it's "width" (dimension along the x-axis).
+Suppose there is a beam with rectangular cross section in x-y plane, propagating along the z-axis.  
+It's "height" (dimension along the y-axis) is much greater than it's "width" (dimension along the x-axis).
 
 Due to particle-particle interaction, the beam widens with time. 
 Under certain approximations it is possible to obtain a trajectory of the electron on the edge of the beam.
