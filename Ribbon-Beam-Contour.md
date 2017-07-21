@@ -9,7 +9,7 @@ It's "height" (dimension along the y-axis) is much greater than it's "width" (di
 Due to particle-particle interaction, the beam widens as it propagates forward. 
 If we consider an electron located on the x-axis edge of the beam, under 
 certain approximations it is possible to obtain it's law of motion and the trajectory.
-For example, it's trajectory in the x-z plane is given by the following expression:
+For example, in the x-z plane it's trajectory is given by the following expression:
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/CodeCogsEqn.gif?raw=true)  
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/p_const.gif?raw=true)
