@@ -11,8 +11,6 @@ If we consider an electron located on the x-axis edge of the beam, under
 certain approximations it is possible to obtain it's law of motion and the trajectory.
 For example, it's trajectory in the x-z plane is given by the following expression:
 
-Under such approximations it is possible to derive an equation for an electron on the X-edge of the beam:
-
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/CodeCogsEqn.gif?raw=true) , 
 
 where ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/X(0).gif?raw=true) is half thickness of beam in X direction, ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/gamma_0.gif?raw=true) is beam convergence angle; 
