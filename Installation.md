@@ -1,4 +1,4 @@
-### Local installation
+### Local Installation
 
 1) Install git and development tools ( compilers, make, etc... )
 On Debian GNU/Linux:
@@ -27,7 +27,7 @@ On Debian GNU/Linux:
     make 
 ```
 
-### Optional dependencies
+### Optional Dependencies
 
 1) [Hdftools](https://www.hdfgroup.org/HDF5/Tutor/cmdtools.html) and [hdfview](https://www.hdfgroup.org/HDF5/Tutor/hdfview.html) are helpfull in order to examine output *.h5 files. Hdftools are console, hdfview is graphical.
 
@@ -63,7 +63,7 @@ Ef distribution.
     ln -s /your-ef-dir/paraview/ef.py ~/.config/ParaView/Macros/ef.py
 ```
 
-### Note on installation on HPC clusters:
+### Note on Installation on HPC Clusters
 
 Some libraries might be missing in the system.
 You'll have to either contact system administrator to install all missing libraries system-wide, or to install them locally (which is more likely). The [following script](https://github.com/noooway/epicf/blob/hydra-version/hydra_install_deps.sh), used on Scientific Linux, might be usefull.
