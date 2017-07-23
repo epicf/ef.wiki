@@ -18,7 +18,7 @@ where ![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/X(0)
 
 We are going to compare this analytical model with results of a numerical simulation. 
 
-While the full derivation can be found in the supplementary notebook[link], it is useful to state the employed approximations. First, for sufficiently "high" beam (large size along the y-axis) it is possible to assume that `E_y = 0` for an electron in the middle of the beam. Second, if the beam has been propagating long enough time, so that it has acquired sufficient length, it is possible to approximate `E_z = 0` at the points away from the front and the origin of the beam. Another assumption is that the charge density `rho` varies along the beam length (z-axis 
+While the full derivation can be found in the [supplementary notebook](https://github.com/epicf/ef/blob/dev/examples/ribbon_beam_contour/Ribbon%20Beam%20Contour.ipynb), it is useful to state the employed approximations. First, for sufficiently "high" beam (large size along the y-axis) it is possible to assume that `E_y = 0` for an electron in the middle of the beam. Second, if the beam has been propagating long enough time, so that it has acquired sufficient length, it is possible to approximate `E_z = 0` at the points away from the front and the origin of the beam. Another assumption is that the charge density `rho` varies along the beam length (z-axis 
 direction), but for a fixed z remains constant along the beam width (x-axis direction). 
 
 To compare the analytical model with the numerical simulation, it is possible to perform a numerical simulation of a beam propagating in free space and plot particles coordinates on the x-z plane. Before preparing a config file, 
