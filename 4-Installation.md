@@ -51,10 +51,9 @@ To use the module, install FreeCAD and create a link from it's module directory
     ln -s /your-ef-dir/freecad/ ~/.FreeCAD/Mod/ef
 ```
 
-4) Paraview.
-Ef comes with experimental model for Paraview.
+4) Paraview support.
 To perform complex visualization of large amount of data several excellent tools exist. 
-Two of them are [Paraview](http://www.paraview.org/) and [Visit](https://wci.llnl.gov/simulation/computer-codes/visit/). Ef comes with paraview 'plugin'.
+Two of them are [Paraview](http://www.paraview.org/) and [Visit](https://wci.llnl.gov/simulation/computer-codes/visit/). Ef comes with Paraview 'plugin'.
 Install Paraview and create a link from Paraview macros directory to 'paraview/ef.py' script in 
 Ef distribution.
 
