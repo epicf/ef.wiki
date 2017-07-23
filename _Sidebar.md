@@ -1,5 +1,5 @@
 * [Home](https://github.com/epicf/ef/wiki)
-* [Motivation and Goals](https://github.com/epicf/ef/wiki/1-Rationale-and-Aims)
+* [Motivation and Goals](https://github.com/epicf/ef/wiki/Motivation-and-Goals)
 * [Alternatives](https://github.com/epicf/ef/wiki/2-Alternatives)
 * [Feature Matrix and Development Roadmap](https://github.com/epicf/ef/wiki/3-Feature-Matrix-and-Development-Roadmap)
 * [Installation](https://github.com/epicf/ef/wiki/Installation)
