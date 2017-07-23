@@ -41,9 +41,10 @@ use python and [h5py](http://www.h5py.org/) library. Apart from it, python3, num
     sudo apt-get install python3 python3-h5py python3-numpy python3-matplotlib
 ```
 
-3) Ef comes with FreeCAD module. FreeCAD is a parametric 3d-modelling software. 
-To use FreeCAD module, install FreeCAD and create a link from it's module directory
-(typically, ~/.FreeCAD/Mod, to `freecad` folder in the distribution.
+3) Ef comes with experimental FreeCAD module to simplify preparation of config files. 
+FreeCAD is a parametric 3d-modelling software. 
+To use the module, install FreeCAD and create a link from it's module directory
+(typically, ~/.FreeCAD/Mod, to `freecad` folder in the Ef distribution.
 
 ```bash
     sudo apt-get install freecad
@@ -51,7 +52,7 @@ To use FreeCAD module, install FreeCAD and create a link from it's module direct
 ```
 
 4) Paraview.
-_Paraview module is work in progress._
+Ef comes with experimental model for Paraview.
 To perform complex visualization of large amount of data several excellent tools exist. 
 Two of them are [Paraview](http://www.paraview.org/) and [Visit](https://wci.llnl.gov/simulation/computer-codes/visit/). Ef comes with paraview 'plugin'.
 Install Paraview and create a link from Paraview macros directory to 'paraview/ef.py' script in 
