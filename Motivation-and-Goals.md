@@ -11,6 +11,5 @@ Those requirements have influenced general design goals of the program:
 
 1. Detailed control over simulation algorithm. This is essential for choosing right balance between accuracy and speed of modeling.
 2. Source code is free and open, available for modifications and redistribution.
-3. Support parallel execution (both CPU and GPU).
+3. Support for parallel execution (both CPU and GPU).
 4. Integration with CAD systems.
-5. General flexibility in use.[???]
