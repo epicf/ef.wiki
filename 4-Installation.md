@@ -70,7 +70,7 @@ Before compilation, you'll have to specify pathes to these libraries in Makefile
 Example Makefile is [attached](https://github.com/noooway/epicf/blob/hydra-version/Makefile).
 
 Before running the program, you have to ensure that libraries you installed are seen in LD_LIBRARIES_PATH.
-This would require exporting them each time you log in into system:
+This requires exporting them each time you log in into system:
 
 ```bash    
     export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:${HOME}/petsc/opt/lib/
