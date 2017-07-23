@@ -2,7 +2,7 @@
 * [Motivation and Goals](https://github.com/epicf/ef/wiki/1-Rationale-and-Aims)
 * [Alternatives](https://github.com/epicf/ef/wiki/2-Alternatives)
 * [Feature Matrix and Development Roadmap](https://github.com/epicf/ef/wiki/3-Feature-Matrix-and-Development-Roadmap)
-* [Installation](https://github.com/epicf/ef/wiki/4-Installation)
+* [Installation](https://github.com/epicf/ef/wiki/Installation)
 * [How it works](https://github.com/epicf/ef/wiki/5-How-it-works)
     * [Overview of Simulation Algorithm](https://github.com/epicf/ef/wiki/5-How-it-works#overview-of-simulation-algorithm)
     * [Particle-in-Cell](https://github.com/epicf/ef/wiki/5-How-it-works#particle-in-cell-method)
