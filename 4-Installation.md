@@ -41,7 +41,7 @@ use python and [h5py](http://www.h5py.org/) library. Apart from it, python3, num
     sudo apt-get install python3 python3-h5py python3-numpy python3-matplotlib
 ```
 
-3) Ef comes with experimental FreeCAD module to simplify preparation of config files. 
+3) Ef comes with experimental [FreeCAD](https://www.freecadweb.org/) module to simplify preparation of config files. 
 FreeCAD is a parametric 3d-modelling software. 
 To use the module, install FreeCAD and create a link from it's module directory
 (typically, ~/.FreeCAD/Mod, to `freecad` folder in the Ef distribution.
