@@ -16,16 +16,18 @@ Since it's energy is nonrelativistic, it's possible to calculate it's speed as
 `v = sqrt( 2 E / m ) = 1.808e+09 [cm/s]`. To cover a `10 [cm]` distance with such speed,
 it will take the electron `t = 5.530e-09 [s]`.
 
-
-To perform simulation, we need to prepare a config file. 
-First, we need to set total time of simulation and time step. 
-Besides, we need a frequency of writing output files to disk.
+To perform a simulation, it's necessary to prepare a config file. 
+First, it's necessary to set a total time of the simulation and a time step. 
+Besides, we need to decide, which time steps should be written to disk.
+Let's use the estimates above as guiding values and set the total time to `6e-9 [s]`.
+We use `1000` time steps, so that `time_step_size = 6.0e-12 [s]`. Each of them
+is written to file `time_save_step = 6.0e-12`.
 
 ```ini
 [Time grid]
-total_time = 6e-3
-time_step_size = 1.0e-8
-time_save_step = 1.0e-5
+total_time = 6.0e-9
+time_step_size = 6.0e-12
+time_save_step = 6.0e-12
 ```
 
 Next, we need to define a computation volume. 
