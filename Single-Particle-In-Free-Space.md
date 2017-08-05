@@ -69,13 +69,15 @@ It's momentum can be arbitrary.
 Boundary conditions. In a free space, potentials on each boundary should
 be equal. We set it to zero.
 
-    [Boundary conditions]
-    boundary_phi_left = 0.0 
-    boundary_phi_right = 0.0
-    boundary_phi_bottom = 0.0
-    boundary_phi_top = 0.0
-    boundary_phi_near = 0.0
-    boundary_phi_far = 0.0	
+```ini
+[Boundary conditions]
+boundary_phi_left = 0.0 
+boundary_phi_right = 0.0
+boundary_phi_bottom = 0.0
+boundary_phi_top = 0.0
+boundary_phi_near = 0.0
+boundary_phi_far = 0.0	
+```
 
 Section with magnetic field is mandatory.
 All of it's components are set to zero.
@@ -90,11 +92,12 @@ Particle interaction mode.
 Since there is only one particle, there is no need to use PIC method, and noninteracting mode is enough.
 Moreover, PIC will lead to wrong results ( because particle produce electric field, that act back on the particle ). 
 
-    [Particle interaction model]
-    # 'noninteracting' or 'PIC'; without quotes
-    particle_interaction_model = noninteracting
-    # particle_interaction_model = PIC
-
+```ini
+[Particle interaction model]
+# 'noninteracting' or 'PIC'; without quotes
+particle_interaction_model = noninteracting
+# particle_interaction_model = PIC
+```
 The last step is to specify output file names. They will be of the form `single_particle_free_space_0001000.h5`,
 where `0001000` is a time step number.
 
