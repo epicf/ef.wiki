@@ -32,7 +32,8 @@ time_save_step = 6.0e-12
 
 Next we need to define size of a computational volume. 
 The parameters for PIC-mesh are also set in this section.
-Since we are not going to use noninteracting particle instead of PIC, they can be set arbitrary. 
+Since we are going to use noninteracting particle instead of PIC, they can be set arbitrary. 
+Domain size is 15 [cm] along the z-axis, and 5 [cm] along x and y.
 
 ```ini
 [Spatial mesh]
