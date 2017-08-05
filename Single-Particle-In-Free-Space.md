@@ -1,4 +1,3 @@
-### Single particle in a free space
 Dynamics of a single particle in a free space is the simplest kind of simulation.
 It allows to check some basic functionality of the program and
 it is a good way to become familiar with program operationing and results postprocessing.
