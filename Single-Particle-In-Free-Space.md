@@ -30,16 +30,19 @@ time_step_size = 6.0e-12
 time_save_step = 6.0e-12
 ```
 
-Next, we need to define a computation volume. 
-It's size and it's discretization by rectangular grid. 
+Next we need to define size of a computational volume. 
+The parameters for PIC-mesh are also set in this section.
+Since we are not going to use noninteracting particle instead of PIC, they can be set arbitrary. 
 
-    [Spatial mesh]
-    grid_x_size = 1.0
-    grid_x_step = 0.1
-    grid_y_size = 3.0
-    grid_y_step = 0.3
-    grid_z_size = 5.0
-    grid_z_step = 0.5
+```ini
+[Spatial mesh]
+grid_x_size = 5.0
+grid_x_step = 0.5
+grid_y_size = 5.0
+grid_y_step = 0.5
+grid_z_size = 15.0
+grid_z_step = 1.5
+```
 
 Next, a particle source. 
 We need a single particle at startup ( `initial_number_of_particles = 1` ), somewhere in the middle of computation volume ( `box_x_left = 0.51` etc ).
