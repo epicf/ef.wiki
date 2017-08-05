@@ -2,6 +2,10 @@ Dynamics of a single particle in a free space is the simplest kind of simulation
 It allows to check some basic functionality of the program and
 it is a good way to become familiar with program operationing and results postprocessing.
 
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/3d.png" width="500"/>
+</p>
+
 In the absence of external forces, a body moves in straight line with constant speed
 
 ![](http://mathurl.com/hk7w4d6.png)
@@ -159,6 +163,5 @@ Px, py, and pz momenta are also compared.
 
 This results in the following figures (todo: fix figures appearance):
 
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/3d.png" width="500"/>
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/2d.png" width="500"/>
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/kin_en.png" width="500"/>
