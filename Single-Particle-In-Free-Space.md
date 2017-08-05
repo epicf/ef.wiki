@@ -10,14 +10,18 @@ In the absence of external forces, a body moves in straight line with constant s
 
 ![](http://mathurl.com/hk7w4d6.png)
 
+To get some sense of scales, suppose the particle is an electron that has just passed an 1 keV accelerating potential. 
+
 To perform simulation, we need to prepare a config file. 
 First, we need to set total time of simulation and time step. 
 Besides, we need a frequency of writing output files to disk.
 
-    [Time grid]
-    total_time = 6e-3
-    time_step_size = 1.0e-8
-    time_save_step = 1.0e-5
+```ini
+[Time grid]
+total_time = 6e-3
+time_step_size = 1.0e-8
+time_save_step = 1.0e-5
+```
 
 Next, we need to define a computation volume. 
 It's size and it's discretization by rectangular grid. 
