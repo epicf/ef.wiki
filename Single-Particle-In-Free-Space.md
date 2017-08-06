@@ -97,7 +97,7 @@ particle-in-cell method. Since there is only one particle, there is no need to u
 particle_interaction_model = noninteracting
 # particle_interaction_model = PIC
 ```
-The last step is to specify output file names. 
+The last step is to specify pattern for output file names. 
 They will be of the form `single_particle_free_space_0001000.h5`, where `0001000` is a time step number.
 ```ini
 [Output filename]
@@ -111,9 +111,8 @@ To start the simulation, the config should be provided as an argument to the `ef
     ../../ef.out single_particle_in_free_space.conf
 ```
 
-After the simulation, a bunch of `*.h5` files will emerge in the directory.
-To open them and glance over the results, an [Hdfview](https://support.hdfgroup.org/products/java/hdfview/) 
-program is a convenient tool.
+After the simulation finishes, a bunch of `*.h5` files will emerge in the directory.
+To open them and glance over the results, an [Hdfview](https://support.hdfgroup.org/products/java/hdfview/) is a convenient tool.
 In this simulation, two places are of interest: `current time` and particle position
 and momentum at this time moment:
 
