@@ -49,22 +49,23 @@ Next, a particle source.
 We need a single particle at startup ( `initial_number_of_particles = 1` ), somewhere in the middle of computation volume ( `box_x_left = 0.51` etc ).
 It's momentum can be arbitrary. 
 
-    [Particle_source_box.emit_single_particle]
-    initial_number_of_particles = 1
-    particles_to_generate_each_step = 0
-    box_x_left = 0.51
-    box_x_right = 0.50
-    box_y_bottom = 1.50
-    box_y_top = 1.51
-    box_z_near = 2.50
-    box_z_far = 2.51
-    mean_momentum_x = 1.0e-19
-    mean_momentum_y = 1.0e-19
-    mean_momentum_z = 1.0e-19
-    temperature = 0.0
-    # macroparticle of 100000 protons
-    charge = 4.8e-4
-    mass = 1.6e-18
+```ini
+[Particle_source_box.emit_single_particle]
+initial_number_of_particles = 1
+particles_to_generate_each_step = 0
+box_x_left = 0.51
+box_x_right = 0.50
+box_y_bottom = 1.50
+box_y_top = 1.51
+box_z_near = 2.50
+box_z_far = 2.51
+mean_momentum_x = 1.0e-19
+mean_momentum_y = 1.0e-19
+mean_momentum_z = 1.0e-19
+temperature = 0.0
+charge = 4.8e-4
+mass = 1.6e-18
+```
 
 Boundary conditions. In a free space, potentials on each boundary should
 be equal. We set it to zero.
