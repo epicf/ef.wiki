@@ -18,7 +18,7 @@ it will take the electron `t = 5.530e-09 [s]`.
 
 To perform a simulation, it's necessary to prepare a config file. 
 First, it's necessary to set a total time of the simulation and a time step. 
-Besides, we need to decide, which time steps should be written to disk.
+Besides, we need to decide, which time steps should be written on the disk.
 Let's use the estimates above as guiding values and set the total time to `6e-9 [s]`.
 We use `1000` time steps, so that `time_step_size = 6.0e-12 [s]`. Each of them
 is written to file `time_save_step = 6.0e-12`.
