@@ -135,7 +135,7 @@ def main():
     plot_trajectories( num , an )
 ```
 
-It uses [h5py](http://www.h5py.org/) library to work with h5 files, [numpy](http://www.numpy.org/) to simplify working with arrays and [matplotlib](https://matplotlib.org/) to perform plotting of the trajectory. 
+It uses [h5py](http://www.h5py.org/) library to read from h5 files, [numpy](http://www.numpy.org/) to simplify working with arrays and [matplotlib](https://matplotlib.org/) to perform plotting of the trajectory. 
 
 ```python
 import os, glob
