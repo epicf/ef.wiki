@@ -167,7 +167,7 @@ def extract_num_trajectory_from_out_files():
     num_trajectory = np.array( num_trajectory, 
                                dtype=[('t','float'),
                                       ('x','float'), ('y','float'), ('z','float'),
-                                      ('px','float'), ('py','float'), ('pz','float') ] )
+                                      ('px','float'), ('py','float'),('pz','float')])
     return( num_trajectory )
 ```
 
