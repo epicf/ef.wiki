@@ -145,7 +145,7 @@ import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d import Axes3D 
 ```
 
-Let's examine the process of obtaining numerical trajectory:
+Let's examine the function to obtain the numerical trajectory:
 
 ```python 
 def extract_num_trajectory_from_out_files():
