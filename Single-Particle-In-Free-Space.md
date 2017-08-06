@@ -54,6 +54,8 @@ Such value is set for momentum along the z-axis.
 Momenta along the x and y axes could be set to zero; instead they are set 3 times smaller than the z-axis momentum
 (domain size along the x and y is 3 times smaller than along the z). 
 To prevent any variation in momentum, the `temperature` is set to 0.
+Notice that each source can be given a descriptive name - `emit_single_particle` in this case
+(part of the section name, that follows after the source type and the dot `.`). 
 
 ```ini
 [Particle_source_box.emit_single_particle]
