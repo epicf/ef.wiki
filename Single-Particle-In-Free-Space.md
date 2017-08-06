@@ -75,9 +75,9 @@ charge = 4.8e-10
 mass = 9.8e-28
 ```
 
-Boundary conditions. In a free space, potentials on each boundary should
-be equal. We set it to zero.
-
+Next section is boundary conditions. 
+In a free space, potentials on each boundary should be equal. 
+It is possible to simply set them to zero.
 ```ini
 [Boundary conditions]
 boundary_phi_left = 0.0 
@@ -90,7 +90,6 @@ boundary_phi_far = 0.0
 
 Section with magnetic field is mandatory.
 All of it's components are set to zero.
-
 ```ini
 [External magnetic field]
 magnetic_field_x = 0.0
@@ -101,7 +100,7 @@ speed_of_light = 3.0e10
 
 Particle interaction mode. 
 Since there is only one particle, there is no need to use PIC method, and noninteracting mode is enough.
-Moreover, PIC will lead to wrong results ( because particle produce electric field, that act back on the particle ). 
+Moreover, PIC will lead to wrong results (because particle creates electric field that acts back on the particle). 
 
 ```ini
 [Particle interaction model]
@@ -109,9 +108,8 @@ Moreover, PIC will lead to wrong results ( because particle produce electric fie
 particle_interaction_model = noninteracting
 # particle_interaction_model = PIC
 ```
-The last step is to specify output file names. They will be of the form `single_particle_free_space_0001000.h5`,
-where `0001000` is a time step number.
-
+The last step is to specify output file names. 
+They will be of the form `single_particle_free_space_0001000.h5`, where `0001000` is a time step number.
 ```ini
 [Output filename]
 # No quotes; no spaces till end of line
@@ -119,17 +117,20 @@ output_filename_prefix = single_particle_free_space_
 output_filename_suffix = .h5
 ```
 
-Feed this config to `ef` and wait until it finishes simulation.
+Feed this config to `ef` and wait until it finishes the simulation.
 ```bash
     ../../ef.out single_particle_in_free_space.conf
 ```
 
-After the simulation, a bunch of *.h5 files will emerge in the directory.
-To open them and glance over the results, an 'hdfview' program is a convenient tool.
-In this simulation, two places are of interest: 'current time' and particle postition
-and velocity at this time moment
+After the simulation, a bunch of `*.h5` files will emerge in the directory.
+To open them and glance over the results, an [Hdfview](https://support.hdfgroup.org/products/java/hdfview/) 
+program is a convenient tool.
+In this simulation, two places are of interest: `current time` and particle position
+and momentum at this time moment:
 
+<p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/hdfview_results.png" alt="hdfview" width="800"/>
+</p>
 
 If we were able to extract [t,pos,moment] from each file, we would obtain numerical trajectory, which could be compared with the analytical one. 
 Data extraction and comparison are accomplished with python script. 
