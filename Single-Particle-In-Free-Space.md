@@ -88,19 +88,8 @@ boundary_phi_near = 0.0
 boundary_phi_far = 0.0	
 ```
 
-Section with magnetic field is mandatory.
-All of it's components are set to zero.
-```ini
-[External magnetic field]
-magnetic_field_x = 0.0
-magnetic_field_y = 0.0
-magnetic_field_z = 0.0
-speed_of_light = 3.0e10
-```
-
-Particle interaction mode. 
-Since there is only one particle, there is no need to use PIC method, and noninteracting mode is enough.
-Moreover, PIC will lead to wrong results (because particle creates electric field that acts back on the particle). 
+Particle interaction mode allows to choose between noninteracting particles and particles interacting by
+particle-in-cell method. Since there is only one particle, there is no need to use PIC, and noninteracting mode is enough. Moreover, PIC will lead to wrong results (because particle creates electric field that acts back on the particle). 
 
 ```ini
 [Particle interaction model]
