@@ -119,8 +119,8 @@ output_filename_prefix = single_particle_free_space_
 output_filename_suffix = .h5
 ```
 
-Feed this config to 'ef' and wait until it finishes simulation.
-```sh
+Feed this config to `ef` and wait until it finishes simulation.
+```bash
     ../../ef.out single_particle_in_free_space.conf
 ```
 
