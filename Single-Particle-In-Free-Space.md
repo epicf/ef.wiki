@@ -88,7 +88,7 @@ boundary_phi_near = 0.0
 boundary_phi_far = 0.0	
 ```
 
-Particle interaction mode allows to choose between noninteracting particles and particles interacting by
+Particle interaction model allows to choose between noninteracting particles and particles interacting by
 particle-in-cell method. Since there is only one particle, there is no need to use PIC, and noninteracting mode is enough. Moreover, PIC will lead to wrong results (because particle creates electric field that acts back on the particle). 
 
 ```ini
