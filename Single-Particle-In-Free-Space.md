@@ -6,7 +6,7 @@ it is a good way to become familiar with how the program works.
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/3d.png" width="500"/>
 </p>
 
-In the absence of external forces, a body moves in straight line with constant speed
+In absence of external forces, a body moves in straight line with constant speed
 
 ![](http://mathurl.com/hk7w4d6.png)
 
