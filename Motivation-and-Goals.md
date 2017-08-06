@@ -1,5 +1,5 @@
 Ef started as a hobby project to become familiar with particle-in-cell method.
-Gradually it has evolved into state, where it is capable to perform basic simulation tasks. 
+Gradually it has evolved into state capable to perform basic simulation tasks. 
 Currently it posses certain features unique among open-source particle simulation programs.
 
 Ef has been developed with a particular application in mind: namely, a simulation of a certatin type of ion source with high number of particles and long time duration to simulate.
