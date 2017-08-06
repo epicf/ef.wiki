@@ -186,7 +186,7 @@ vx0, vy0, vz0 = px0/m, py0/m, pz0/m
 ```
 
 Finally, both numerical and analytical trajectories are plotted in 3d and side views. 
-Px, py, and pz momenta are also compared. 
+Kinetic energies are also compared.
 
 ```python
 def plot_trajectories( num , an ):
