@@ -132,7 +132,8 @@ and momentum at this time moment:
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/hdfview_results.png" alt="hdfview" width="800"/>
 </p>
 
-If we were able to extract [t,pos,moment] from each file, we would obtain numerical trajectory, which could be compared with the analytical one. 
+Each output `h5`-file corresponds to a different time step. 
+If we were able to extract time, position and momentum of the particle from each file, we could obtain numerical trajectory, which could be compared with the analytical one. 
 Data extraction and comparison are accomplished with python script. 
 
     def main():
