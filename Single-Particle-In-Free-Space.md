@@ -14,7 +14,7 @@ To get some sense of scales (see estimates.py[link]), suppose the particle is an
 It's mass `m` and charge `q` are `q = 4.8e-10 [cgs]`, `m = 9.1e-28 [g]`. 
 Since it's energy is nonrelativistic, it's possible to calculate it's speed as 
 `v = sqrt( 2 E / m ) = 1.808e+09 [cm/s]`. To cover a `10 [cm]` distance with such speed,
-it will take the electron `t = 5.530e-09 [s]`.
+it will take the electron `t = 5.530e-09 [s] ~ 6 [ns]`.
 
 To perform a simulation, it's necessary to prepare a config file. 
 First, it's necessary to set a total time of the simulation and a time step. 
