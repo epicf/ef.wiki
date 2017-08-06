@@ -3,7 +3,7 @@ It allows to check some basic functionality of the program, and, besides,
 it is a good way to become familiar with how the program works.
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/3d.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/external_fields/doc/figs/ex1_single_particle_free_space/3d.png" width="500"/>
 </p>
 
 In absence of external forces, a body moves in straight line with constant speed
@@ -195,7 +195,15 @@ def plot_trajectories( num , an ):
     plot_kin_en( num , an )
 ```
 
-This results in the following figures (todo: fix figures appearance):
+This results in the following figures:
 
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/2d.png" width="500"/>
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/kin_en.png" width="500"/>
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/external_fields/doc/figs/ex1_single_particle_free_space/2d.png" width="800"/>
+</p>
+
+
+It can be seen, that energy is conserved during the simulation:
+
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/external_fields/doc/figs/ex1_single_particle_free_space/kin_en.png" width="500"/>
+</p>
