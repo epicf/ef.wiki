@@ -46,25 +46,31 @@ grid_z_step = 1.5
 ```
 
 Next, a particle source. 
-We need a single particle at startup ( `initial_number_of_particles = 1` ), somewhere in the middle of computation volume ( `box_x_left = 0.51` etc ).
-It's momentum can be arbitrary. 
+We need a single particle at startup ( `initial_number_of_particles = 1` ), approximately 1 [mm] away from
+coordinate axis origin at the bottom-left-near corner of the domain (`box_x_left = 0.11` etc).
+Charge and mass are set to those of the electron.
+Momentum corresponding to 1 keV energy is `1.772e-18 [g * cm / s]`.
+Such value is set for momentum along the z-axis. 
+Momenta along the x and y axes could be set to zero; instead they are set 3 times smaller than the z-axis momentum
+(domain size along the x and y is 3 times smaller than along the z). 
+To prevent any variation in momentum, the `temperature` is set to 0.
 
 ```ini
 [Particle_source_box.emit_single_particle]
 initial_number_of_particles = 1
 particles_to_generate_each_step = 0
-box_x_left = 0.51
-box_x_right = 0.50
-box_y_bottom = 1.50
-box_y_top = 1.51
-box_z_near = 2.50
-box_z_far = 2.51
-mean_momentum_x = 1.0e-19
-mean_momentum_y = 1.0e-19
-mean_momentum_z = 1.0e-19
+box_x_left = 0.11
+box_x_right = 0.10
+box_y_bottom = 0.10
+box_y_top = 0.11
+box_z_near = 0.10
+box_z_far = 0.11
+mean_momentum_x = 0.6e-18
+mean_momentum_y = 0.6e-18
+mean_momentum_z = 1.77e-18
 temperature = 0.0
-charge = 4.8e-4
-mass = 1.6e-18
+charge = 4.8e-10
+mass = 9.8e-28
 ```
 
 Boundary conditions. In a free space, potentials on each boundary should
