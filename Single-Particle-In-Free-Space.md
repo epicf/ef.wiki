@@ -121,8 +121,12 @@ and momentum at this time moment:
 </p>
 
 Each output `h5`-file corresponds to a different time step. 
-If we were able to extract time, position and momentum of the particle from each file, we could obtain numerical trajectory, which could be compared with the analytical one. 
-Data extraction and comparison are accomplished by the accompanying [`plot.py`](https://github.com/epicf/ef/blob/master/examples/single_particle_in_free_space/plot.py) python script. 
+If we were able to extract time, position and momentum of the particle from each file, we could have obtained numerical trajectory, which could be compared to the analytical one. 
+
+Data extraction and comparison are accomplished by the accompanying [`plot.py`](https://github.com/epicf/ef/blob/master/examples/single_particle_in_free_space/plot.py) python script.
+It's `main` function does exactly what is described above: extracts numerical trajectory from the output
+files, evaluates analytical trajectory at the extracted time points and plots both numerical and analytical
+trajectories on the same axes.  
 
 ```python
 def main():
