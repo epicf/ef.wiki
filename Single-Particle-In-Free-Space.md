@@ -1,6 +1,6 @@
-Dynamics of a single particle in a free space is the simplest kind of simulation.
-It allows to check some basic functionality of the program and
-it is a good way to become familiar with program operationing and results postprocessing.
+Dynamics of a single particle in free space is the simplest kind of simulation.
+It allows to check some basic functionality of the program, and, besides,
+it is a good way to become familiar with how the program works.
 
 <p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/3d.png" width="500"/>
