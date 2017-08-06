@@ -31,7 +31,7 @@ time_save_step = 6.0e-12
 ```
 
 Next we need to define size of a computational volume.
-Domain size is set to 15 [cm] along the z-axis and 5 [cm] along x and y. 
+Domain size is set to 15 [cm] along the z-axis and 5 [cm] along the x- and y-axes. 
 The parameters for PIC-mesh are also defined in this section.
 Since we are going to use noninteracting particle model instead of PIC, they can be set arbitrary. 
 
