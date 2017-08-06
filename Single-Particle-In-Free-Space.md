@@ -143,14 +143,15 @@ def main():
     plot_trajectories( num , an )
 ```
 
-It uses 'h5py' library to work with h5 files. 
-And 'matplotlib' to perform plotting of the trajectory. 
+It uses [h5py](http://www.h5py.org/) library to work with h5 files, [numpy](http://www.numpy.org/) to simplify working with arrays and [matplotlib](https://matplotlib.org/) to perform plotting of the trajectory. 
 
-    import os, glob
-    import h5py
-    import numpy as np
-    import matplotlib.pyplot as plt
-    from mpl_toolkits.mplot3d import Axes3D 
+```python
+import os, glob
+import h5py
+import numpy as np
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D 
+```
 
 Let's examine the process of obtaining numerical trajectory:
  
