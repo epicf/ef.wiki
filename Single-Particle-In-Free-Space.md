@@ -112,14 +112,17 @@ particle_interaction_model = noninteracting
 The last step is to specify output file names. They will be of the form `single_particle_free_space_0001000.h5`,
 where `0001000` is a time step number.
 
-    [Output filename]
-    # No quotes; no spaces till end of line
-    output_filename_prefix = single_particle_free_space_
-    output_filename_suffix = .h5
+```ini
+[Output filename]
+# No quotes; no spaces till end of line
+output_filename_prefix = single_particle_free_space_
+output_filename_suffix = .h5
+```
 
 Feed this config to 'ef' and wait until it finishes simulation.
-
+```sh
     ../../ef.out single_particle_in_free_space.conf
+```
 
 After the simulation, a bunch of *.h5 files will emerge in the directory.
 To open them and glance over the results, an 'hdfview' program is a convenient tool.
