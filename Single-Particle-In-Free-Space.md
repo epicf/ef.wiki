@@ -51,7 +51,7 @@ coordinate axis origin at the bottom-left-near corner of the domain (`box_x_left
 Charge and mass are set to those of the electron.
 Momentum corresponding to 1 keV energy is `1.772e-18 [g * cm / s]`.
 Such value is set for momentum along the z-axis. 
-Momenta along the x and y axes could be set to zero; instead they are set 3 times smaller than the z-axis momentum
+Momenta along the x- and y-axes could be set to zero; instead they are set 3 times smaller than the z-axis momentum
 (domain size along the x and y is 3 times smaller than along the z). 
 To prevent any variation in momentum, the `temperature` is set to 0.
 Notice that each source can be given a descriptive name - `emit_single_particle` in this case
