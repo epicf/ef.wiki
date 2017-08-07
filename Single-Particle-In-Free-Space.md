@@ -61,8 +61,8 @@ after the dot `.` in the section name (`emit_single_particle` in this case).
 [Particle_source_box.emit_single_particle]
 initial_number_of_particles = 1
 particles_to_generate_each_step = 0
-box_x_left = 0.11
-box_x_right = 0.10
+box_x_left = 0.10
+box_x_right = 0.11
 box_y_bottom = 0.10
 box_y_top = 0.11
 box_z_near = 0.10
