@@ -12,7 +12,7 @@ In absence of external forces, a body moves in straight line with constant veloc
 
 To get some sense of scales (see [estimates.py](https://github.com/epicf/ef/blob/external_fields/examples/single_particle_in_free_space/estimates.py)), suppose the particle is an electron that has just passed an 1 keV accelerating potential difference. 
 It's mass `m` and charge `q` are `q = 4.8e-10 [cgs]`, `m = 9.1e-28 [g]`. 
-Since it's energy is nonrelativistic, it's possible to calculate it's speed as 
+Since it's energy is nonrelativistic, it's possible to calculate it's speed simply as 
 `v = sqrt( 2 E / m ) = 1.808e+09 [cm/s]`. To cover a `10 [cm]` distance with such speed,
 it will take the electron `t = 5.530e-09 [s] ~ 6 [ns]`.
 
