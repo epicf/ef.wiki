@@ -15,7 +15,7 @@ Basic MPI support allows to take advantage of parallel execution in multiprocess
 
 [Development goals](https://github.com/epicf/ef/wiki/Motivation-and-Goals) 
 and 
-[current features](https://github.com/epicf/ef/wiki/3-Feature-Matrix-and-Development-Roadmap) 
+[current features](https://github.com/epicf/ef/wiki/Current-Features-and-Development-Roadmap) 
 are described in detail in appropriate wiki sections,
 as well as [installation procedure](https://github.com/epicf/ef/wiki/Installation). 
 Some usage [examples](https://github.com/epicf/ef/wiki/Examples) are also given.
