@@ -17,11 +17,11 @@ Since it's energy is nonrelativistic, it's possible to calculate it's speed simp
 it will take the electron `t = 5.530e-09 [s] ~ 6 [ns]`.
 
 To perform a simulation, it's necessary to prepare a config file. 
-First, it's necessary to set a total time of the simulation and a time step. 
-Besides, we need to decide at which time steps the state of the whole simulation should be saved to the disk.
+First, it's necessary to set a total time of the simulation and a time step.
 Let's use the estimates above as guiding values and set the total time to `6e-9 [s]`.
-We use `1000` time steps, so that `time_step_size = 6.0e-12 [s]`. Each of them
-is written to a file: `time_save_step = 6.0e-12`.
+We use `1000` time steps, so that `time_step_size = 6.0e-12 [s]`. 
+Besides, it's necessary to decide at which time steps the state of the whole simulation should be saved to the disk.
+To save each step, set `time_save_step` equal to `time_step_size`: `time_save_step = 6.0e-12`.
 
 ```ini
 [Time grid]
