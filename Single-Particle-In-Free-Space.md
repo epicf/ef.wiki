@@ -47,7 +47,7 @@ grid_z_step = 1.5
 
 Next, a particle source. 
 We need a single particle at startup ( `initial_number_of_particles = 1` ), approximately 1 [mm] away from
-coordinate axis origin at the bottom-left-near corner of the domain (`box_x_left = 0.11` etc).
+coordinate axis origin at the bottom-left-near corner of the domain (`box_x_left = 0.10` etc).
 Charge and mass are set to those of the electron.
 Momentum corresponding to 1 keV energy is `1.772e-18 [g * cm / s]`.
 Such value is set for momentum along the z-axis. 
