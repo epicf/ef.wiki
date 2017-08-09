@@ -169,18 +169,38 @@ def extract_num_trajectory_from_out_files():
 time steps. In is convenient to sort it over time values.  
 
 
-We have a numerical trajectory. 
-For analytical trajectory, we need initial position and momentum.
-They can be extracted directly from numerical trajectory 
-( see `def eval_an_trajectory_at_num_time_points( num_trajectory ):` )
-
+After these step we have a numerical trajectory. 
+For analytical trajectory we need initial position and momentum.
+They can be extracted from the first h5-file:
 ```python
-global B0, q, m
-B0 = extract_magn_field( initial_h5 )
-q, m = extract_particle_charge_and_mass( initial_h5 )
-global x0, y0, z0, px0, py0, pz0, vx0, vy0, vz0
-x0, y0, z0, px0, py0, pz0 = extract_initial_pos_and_mom( initial_h5 )
-vx0, vy0, vz0 = px0/m, py0/m, pz0/m 
+def get_mass_and_initial_pos_and_mom():
+    initial_out_file = "single_particle_free_space_0000000.h5"
+    h5 = h5py.File( initial_out_file, mode="r")
+    m = h5["/Particle_sources/emit_single_particle"].attrs["mass"][0]
+    x0 = h5["/Particle_sources/emit_single_particle/position_x"][0]
+    y0 = h5["/Particle_sources/emit_single_particle/position_y"][0]
+    z0 = h5["/Particle_sources/emit_single_particle/position_z"][0]
+    px0 = h5["/Particle_sources/emit_single_particle/momentum_x"][0]
+    py0 = h5["/Particle_sources/emit_single_particle/momentum_y"][0]
+    pz0 = h5["/Particle_sources/emit_single_particle/momentum_z"][0]
+    h5.close()
+    return( m, x0, y0, z0, px0, py0, pz0 )
+```
+
+After that, the analytical trajectory can be computed at the same 
+time points as the numerical one. 
+```python
+def eval_an_trajectory_at_num_time_points( num_trajectory ):
+    global particle_mass
+    particle_mass, x0, y0, z0, px0, py0, pz0 =  get_mass_and_initial_pos_and_mom()
+
+    an_trajectory = np.empty_like( num_trajectory )
+    for i, t in enumerate( num_trajectory['t'] ):
+        x, y, z = coords( particle_mass, t, x0, y0, z0, px0, py0, pz0 )
+        px, py, pz = momenta( t, px0, py0, pz0 )
+        an_trajectory[i] = ( t, x, y ,z, px, py, pz )
+
+    return( an_trajectory )
 ```
 
 Finally, both numerical and analytical trajectories are plotted in 3d and side views. 
