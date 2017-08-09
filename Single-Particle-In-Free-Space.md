@@ -21,7 +21,7 @@ First, it's necessary to set a total time of the simulation and a time step.
 Let's use the estimates above as guiding values and set the total time to `6e-9 [s]`.
 We use `1000` time steps, so that `time_step_size = 6.0e-12 [s]`. 
 Besides, it's necessary to decide at which time steps the state of the whole simulation should be saved to the disk.
-To save each step, set `time_save_step` equal to `time_step_size`: `time_save_step = 6.0e-12`.
+To save each step, `time_save_step` is set equal to `time_step_size`: `time_save_step = 6.0e-12`.
 
 ```ini
 [Time grid]
