@@ -149,13 +149,13 @@ Let's examine the function to obtain the numerical trajectory:
 
 ```python 
 def extract_num_trajectory_from_out_files():
-    out_files = find_necessary_out_files()    
+    out_files = find_necessary_out_files()                           # (*1)
 
     num_trajectory = []
     for f in out_files:
-        num_trajectory.append( extract_time_pos_mom( f ) )    
+        num_trajectory.append( extract_time_pos_mom( f ) )           # (*2)  
 
-    num_trajectory = remove_empty_and_sort_by_time( num_trajectory )
+    num_trajectory = remove_empty_and_sort_by_time( num_trajectory ) # (*3)
     num_trajectory = np.array( num_trajectory, 
                                dtype=[('t','float'),
                                       ('x','float'), ('y','float'), ('z','float'),
@@ -163,12 +163,10 @@ def extract_num_trajectory_from_out_files():
     return( num_trajectory )
 ```
 
-To extract data, first we find all *.h5 files in the current directory `out_files = find_necessary_out_files()`
-Then script iterates over them and extracts a relevant data from each one `for f in out_files:
-num_trajectory.append( extract_time_pos_mom( f ) )`    
-In the end of this process, 'num' array contains positions and velocities of particle at different
-time steps. In is convenient to sort it over time values  
-`num_trajectory = remove_empty_and_sort_by_time( num_trajectory )`
+(\*1): To extract data, first we find all *.h5 files in the current directory.  
+(\*2): Then the script iterates over them and extracts a relevant data from each one.  
+(\*3): In the end of this process, `num_trajectory` array contains positions and velocities of particle at different
+time steps. In is convenient to sort it over time values.  
 
 
 We have a numerical trajectory. 
