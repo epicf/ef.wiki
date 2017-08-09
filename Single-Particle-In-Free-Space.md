@@ -168,9 +168,9 @@ def extract_num_trajectory_from_out_files():
 (\*3): In the end of this process, `num_trajectory` array contains positions and velocities of particle at different
 time steps. In is convenient to sort it over time values.  
 
-
-After this step we have the numerical trajectory. 
-For analytical trajectory we need initial position and momentum.
+After this step we have the numerical trajectory in the format of a list of tuples:
+`[ (t, x, y, z, px, py, pz), ..... ]` .
+For analytical trajectory we need the initial position and momentum.
 They can be extracted from the first h5-file:
 ```python
 def get_mass_and_initial_pos_and_mom():
@@ -188,7 +188,7 @@ def get_mass_and_initial_pos_and_mom():
 ```
 
 With this function, the analytical trajectory can be computed at the same 
-time points as the numerical one. 
+time points as the numerical one:
 ```python
 def eval_an_trajectory_at_num_time_points( num_trajectory ):
     global particle_mass
