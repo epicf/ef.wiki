@@ -169,7 +169,7 @@ def extract_num_trajectory_from_out_files():
 time steps. In is convenient to sort it over time values.  
 
 
-After these step we have a numerical trajectory. 
+After this step we have the numerical trajectory. 
 For analytical trajectory we need initial position and momentum.
 They can be extracted from the first h5-file:
 ```python
