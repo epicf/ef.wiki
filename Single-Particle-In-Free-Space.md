@@ -187,7 +187,7 @@ def get_mass_and_initial_pos_and_mom():
     return( m, x0, y0, z0, px0, py0, pz0 )
 ```
 
-After that, the analytical trajectory can be computed at the same 
+With this function, the analytical trajectory can be computed at the same 
 time points as the numerical one. 
 ```python
 def eval_an_trajectory_at_num_time_points( num_trajectory ):
