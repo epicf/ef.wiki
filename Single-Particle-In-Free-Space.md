@@ -156,7 +156,7 @@ def extract_num_trajectory_from_out_files():
         num_trajectory.append( extract_time_pos_mom( f ) )           # (*2)  
 
     num_trajectory = remove_empty_and_sort_by_time( num_trajectory ) # (*3)
-    num_trajectory = np.array( num_trajectory, 
+    num_trajectory = np.array( num_trajectory,                       # (*4)
                                dtype=[('t','float'),
                                       ('x','float'), ('y','float'), ('z','float'),
                                       ('px','float'), ('py','float'),('pz','float')])
@@ -167,9 +167,10 @@ def extract_num_trajectory_from_out_files():
 (\*2): Then the script iterates over them and extracts a relevant data from each one.  
 (\*3): In the end of this process, `num_trajectory` array contains positions and velocities of particle at different
 time steps. In is convenient to sort it over time values.  
+(\*4): After the previous step the numerical trajectory is in a format of a list of tuples:
+`[ (t, x, y, z, px, py, pz), ..... ]` . It is convenient to convert it into one of the `np.array` types to simplify further manipulations with it.  
 
-After this step we have the numerical trajectory in the format of a list of tuples:
-`[ (t, x, y, z, px, py, pz), ..... ]` .
+
 For analytical trajectory we need the initial position and momentum.
 They can be extracted from the first h5-file:
 ```python
