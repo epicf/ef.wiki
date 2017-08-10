@@ -10,7 +10,7 @@
 * [Installation](https://github.com/epicf/ef/wiki/Installation)
 * [Examples](https://github.com/epicf/ef/wiki/Examples)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Single Particle  
-    * [Single Particle In Free Space](https://github.com/epicf/ef/wiki/Single-Particle-in-Free-Space)
+    * [Single Particle in Free Space](https://github.com/epicf/ef/wiki/Single-Particle-in-Free-Space)
     * [Single Particle In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field)
     * [Single Particle In Uniform Electric Field](https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Electric-Field)  
 Ribbon Beam  
