@@ -45,12 +45,14 @@ All of this can be extracted from relevant sections of output *.h5 files.
 
 Trajectory plots: ( todo: fix figures appearance )
 
-
+<p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/2d.png" width="500"/>
-
+</p>
 
 Apart from trajectory, kinetic energy is also plotted. 
 In theory, particle should not gain or loss any energy by interacting with magnetic field. 
 However, [due to numerical errors](https://en.wikipedia.org/wiki/Energy_drift), this might not be the case in simulations.
 
+<p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/kin_en.png" width="500"/>
+</p>
