@@ -1,6 +1,10 @@
 In this example, we compare exact analytical trajectory of a charged particle
 moving in a uniform magnetic field with results of numerical simulation. 
 
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/3d.png" width="500"/>
+</p>
+
 It is well know, that a charged particle moves in uniform magnetic field 
 in spiral trajectory. A radius is given by the following equation, 
 which is known as [Larmor radius](https://en.wikipedia.org/wiki/Gyroradius)
@@ -41,7 +45,7 @@ All of this can be extracted from relevant sections of output *.h5 files.
 
 Trajectory plots: ( todo: fix figures appearance )
 
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/3d.png" width="500"/>
+
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/2d.png" width="500"/>
 
 
