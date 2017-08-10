@@ -8,7 +8,7 @@ moving in a uniform magnetic field with results of numerical simulation.
 It is well know, that a charged particle moves in uniform magnetic field 
 in circular trajectory. An exact expressions for the trajectory can be obtained by solving Newton's equation:
 
-![](http://mathurl.com/zsow45k.png)
+![](http://mathurl.com/ydgsmunr.png)
 
 We chose z-axis to be directed along the magnetic field. 
 Then the previous expression becomes:
