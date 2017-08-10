@@ -32,11 +32,13 @@ generates a single particle at a startup. Config is mostly similar
 to ['singe particle in free space'](https://github.com/epicf/ef/wiki/Ex1:-Single-Particle-In-Free-Space) example, except this time we need
 nonzero magnetic field:
 
-    [External magnetic field]
-    magnetic_field_x = 0.0
-    magnetic_field_y = 0.0
-    magnetic_field_z = 1
-    speed_of_light = 3.0e10
+```ini
+[External magnetic field]
+magnetic_field_x = 0.0
+magnetic_field_y = 0.0
+magnetic_field_z = 1
+speed_of_light = 3.0e10
+```
 
 Processing of simulation results is also mostly similar to previous example.
 The law of motion is more complicated this time, and to define it we need not only
