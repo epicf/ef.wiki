@@ -20,12 +20,9 @@ particle's law of motion:
 
 ![](http://mathurl.com/zlg6c7j.png)
 
-with ![](http://mathurl.com/h8pefc8.png) -- cyclotron frequency.
+The parameters of the [circular motion](https://en.wikipedia.org/wiki/Gyroradius) - cyclotron frequency `\Omega` and Larmor radius `r` - are
 
-A radius is given by the following equation, 
-which is known as [Larmor radius](https://en.wikipedia.org/wiki/Gyroradius)
-
-    [eqn].
+![](http://mathurl.com/y7q6lx3x.png) 
 
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
