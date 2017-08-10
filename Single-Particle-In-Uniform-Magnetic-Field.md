@@ -13,7 +13,7 @@ in circular trajectory. An exact expressions for the trajectory can be obtained 
 We chose z-axis to be directed along the magnetic field. 
 Then the previous expression becomes:
 
-![](http://mathurl.com/hghqaa3.png)
+![](http://mathurl.com/y7sc2vql.png)
 
 Performing integration over time, it is possible to obtain
 particle's law of motion:
