@@ -6,12 +6,7 @@ moving in a uniform magnetic field with results of numerical simulation.
 </p>
 
 It is well know, that a charged particle moves in uniform magnetic field 
-in circular trajectory. A radius is given by the following equation, 
-which is known as [Larmor radius](https://en.wikipedia.org/wiki/Gyroradius)
-
-    [eqn].
-
-An exact expressions for the trajectory can be obtained by solving Newton equation:
+in circular trajectory. An exact expressions for the trajectory can be obtained by solving Newton equation:
 
 ![](http://mathurl.com/zsow45k.png)
 
@@ -26,6 +21,11 @@ particle's law of motion:
 ![](http://mathurl.com/zlg6c7j.png)
 
 with ![](http://mathurl.com/h8pefc8.png) -- cyclotron frequency.
+
+A radius is given by the following equation, 
+which is known as [Larmor radius](https://en.wikipedia.org/wiki/Gyroradius)
+
+    [eqn].
 
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
