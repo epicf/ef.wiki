@@ -6,7 +6,7 @@ moving in a uniform magnetic field with results of numerical simulation.
 </p>
 
 It is well know, that a charged particle moves in uniform magnetic field 
-in spiral trajectory. A radius is given by the following equation, 
+in circular trajectory. A radius is given by the following equation, 
 which is known as [Larmor radius](https://en.wikipedia.org/wiki/Gyroradius)
 
     [eqn].
