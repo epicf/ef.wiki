@@ -5,8 +5,8 @@ moving in a uniform magnetic field with results of numerical simulation.
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/3d.png" width="500"/>
 </p>
 
-It is well know, that a charged particle moves in uniform magnetic field 
-in circular trajectory. An exact expressions for the trajectory can be obtained by solving Newton's equation:
+A charged particle moves in uniform magnetic field in circular trajectory. 
+An exact expressions for the trajectory can be obtained by solving Newton's equation:
 
 ![](http://mathurl.com/ydgsmunr.png)
 
