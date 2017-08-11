@@ -26,8 +26,9 @@ The parameters of the [circular motion](https://en.wikipedia.org/wiki/Gyroradius
 
 Let's perform some estimates. 
 Suppose there is an electron (`q = 4.8e-10 [cgs]`, `m = 9.1e-28 [g]`) with 1 [keV] energy
-moving in the `200 [Gs] = 2 * 10^-2 [T]` magnetic field perpendicular to it's speed.
-It's cyclotron frequency and Larmor radius are `Omega = , r = `.
+moving in the `1000 [Gs] = 1 * 10^-1 [T]` magnetic field perpendicular to it's speed.
+It's cyclotron frequency and Larmor radius are `Omega = 1.633e+10 [1/s], r = 1.108e-01 [cm]`.
+Period equals to `3.848e-10 [s]` and single period distance is `6.959e-01 [cm]`
 
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
