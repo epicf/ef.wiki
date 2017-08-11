@@ -24,6 +24,11 @@ The parameters of the [circular motion](https://en.wikipedia.org/wiki/Gyroradius
 
 ![](http://mathurl.com/y7q6lx3x.png) 
 
+Let's perform some estimates. 
+Suppose there is an electron (`q = 4.8e-10 [cgs]`, `m = 9.1e-28 [g]`) with 1 [keV] energy
+moving in the `200 [Gs] = 2 * 10^-2 [T]` magnetic field.
+
+
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
 to ['singe particle in free space'](https://github.com/epicf/ef/wiki/Ex1:-Single-Particle-In-Free-Space) example, except this time we need
