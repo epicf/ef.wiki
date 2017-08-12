@@ -1,5 +1,5 @@
-In this example, we compare exact analytical trajectory of a charged particle
-moving in a uniform magnetic field with results of numerical simulation. 
+In this example, we compare an exact analytical trajectory of a charged particle
+moving in a uniform magnetic field with results of a numerical simulation. 
 
 <p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/3d.png" width="500"/>
