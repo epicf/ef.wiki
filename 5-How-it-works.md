@@ -1,4 +1,4 @@
-### Overview of Simulation Algorithm
+### The Problem of Charged Particles Dynamics Simulation 
 
 Ef is a particle dynamics simulation software.
 It models changes in particles position and momenta during specified time interval. 
@@ -27,7 +27,8 @@ Of course, we have to perform it's discretization.
 Finally, some particles may fly out of simulation region or hit a solid object inside this region.
 In this case, we have to remove them from simulation.
 
-### Particle-in-Cell method
+### Intuitive Introduction to Particle-in-Cell Method
+
 Particle-particle interaction can significantly influence various processes in a simulated system.
 In principe, calculation of this interaction can be performed directly using Coulomb's law.
 However, computational complexity of such approach grows as a square of a number of particles N, and for a large N it becomes unacceptable.
@@ -59,7 +60,7 @@ Particle-mesh interpolation function is invoked here for the second time.
 Finally, when electric field acting on particle is obtained, it is possible to evaluate force on the particle and update it's position and momentum accordingly.
 
 
-### Workflow
+### Simulation Workflow
 
 Basic workflow goes like this:
 
@@ -84,8 +85,17 @@ Most languages and other tools used in scientific computing have a library to wo
 Extracting relevant information from one or several files, it is possible to postprocess, plot, 
 and analyze it.
 
-### Details:
+### Mathematical Model Description:
 
-Time: [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog_integration) is used:
+1) Time: [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog_integration) is used:
 
    ![](http://mathurl.com/ztqenbq.png)
+
+(Boris in newer versions).
+
+2) Electrostatic PIC
+
+3) External fields
+
+4) Fields from electrodes
+
