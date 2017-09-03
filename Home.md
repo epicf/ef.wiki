@@ -10,8 +10,8 @@ Ef is a software for simulation of charged particles motion. It's primary areas 
 [[Trajectory of a single particle in uniform magnetic field](https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field); [widening of a ribbon beam during the propagation](https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour),
 [volt-ampere characteristic of a planar diode](https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode);  *todo: add captions, fix appearance*]
 
-Ef focuses on nonrelativistic energies. 
-Currently, particular emphasis is placed on low-energy beams, such that can be found in ion sources and electron guns.
+Ef focuses on nonrelativistic energies.
+Particular emphasis is placed on low-energy beams, such that can be found in ion sources and electron guns.
 A motivation behind the program, the scope and the general goals are discussed [here](https://github.com/epicf/ef/wiki/Motivation-and-Goals).
 
 Particles dynamics is traced under action of external electromagnetic fields. 
