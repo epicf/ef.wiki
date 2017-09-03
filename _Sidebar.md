@@ -21,6 +21,6 @@ Axially Symmetric Beam
     * [Contour of Axially Symmetric Beam In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Contour-of-Axially-Symmetric-Beam-In-Uniform-Magnetic-Field)
 Other
     * [Conducting Sphere Potential](https://github.com/epicf/ef/wiki/Ex4:-Conducting-Sphere-Potential)
-    * [Child-Langmuir Law for Planar Diode](https://github.com/epicf/ef/wiki/Ex5:-Child-Langmuir-Law-for-Planar-Diode)
+    * [Child-Langmuir Law for Planar Diode](https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode)
     * [FreeCAD and ParaView](https://github.com/epicf/ef/wiki/Freecad-and-Paraview)
 * [Code structure](https://github.com/epicf/ef/wiki/Code-structure)
