@@ -86,6 +86,7 @@ Extracting relevant information from one or several files, it is possible to pos
 and analyze it.
 
 ### Mathematical Model Description:
+[todo]
 
 1) Time: [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog_integration) is used:
 
@@ -93,7 +94,8 @@ and analyze it.
 
 (Boris in newer versions).
 
-2) Electrostatic PIC
+2) Electrostatic PIC  
+2.1) Particle-mesh  
 
 3) External fields
 
