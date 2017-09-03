@@ -1,5 +1,5 @@
 ### FreeCAD
-FreeCAD module allows to visualize placement of particle sources and inner regions inside computation domain.
+[FreeCAD](http://www.freecadweb.org/) module allows to visualize placement of particle sources and inner regions inside computation domain.
 Ultimately, it generates config file, which can be used by Ef. 
 
 To intall module, create a symlink from `freecad` folder in ef distribution to FreeCAD module folder:
