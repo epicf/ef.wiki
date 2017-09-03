@@ -1,4 +1,4 @@
-Ef is a software for charged particles dynamics simulation. It's primary areas of application are accelerator science and plasma physics. 
+Ef is a software for simulation of charged particles motion. It's primary areas of application are accelerator science and plasma physics. Below are several examples of the simulations that can be done with this program:
 
 <p align="center">
 <a href="https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/3d.png" width="400"/></a>
@@ -7,10 +7,12 @@ Ef is a software for charged particles dynamics simulation. It's primary areas o
 <a href="https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/diode_VC.png" width="300"/></a>
 </p>
 
-[*todo: add captions, fix appearance*]
+[[Trajectory of a single particle in uniform magnetic field](https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field); [widening of a ribbon beam during the propagation](https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour),
+[volt-ampere characteristic of a planar diode](https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode);  *todo: add captions, fix appearance*]
 
 Ef focuses on nonrelativistic energies. 
 Currently, particular emphasis is placed on low-energy beams, such that can be found in ion sources and electron guns.
+A motivation behind the program, the scope and the general goals are discussed [here](https://github.com/epicf/ef/wiki/Motivation-and-Goals).
 
 Particles dynamics is traced under action of external electromagnetic fields. 
 Particle self-interaction is taken into account with [particle-in-cell](https://en.wikipedia.org/wiki/Particle-in-cell) method.
@@ -22,9 +24,7 @@ Ef is a free software -- it's source code is open and avaible for modification a
 It is written mostly in C++. 
 Basic MPI support allows to take advantage of parallel execution in multiprocessor environment.
 
-[Development goals](https://github.com/epicf/ef/wiki/Motivation-and-Goals) 
-and 
-[current features](https://github.com/epicf/ef/wiki/Current-Features-and-Development-Roadmap) 
+[Current features](https://github.com/epicf/ef/wiki/Current-Features-and-Development-Roadmap) 
 are described in detail in appropriate wiki sections,
 as well as [installation procedure](https://github.com/epicf/ef/wiki/Installation). 
 Some usage [examples](https://github.com/epicf/ef/wiki/Examples) are also given.
