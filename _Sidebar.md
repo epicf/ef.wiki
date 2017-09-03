@@ -5,8 +5,8 @@
 * [What It Is and How It Works](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works)
     * [The Problem of Charged Particles Dynamics Simulation](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#the-problem-of-charged-particles-dynamics-simulation)
     * [Intuitive Introduction to Particle-in-Cell Method](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#intuitive-introduction-to-particle-in-cell-method)
-    * [Simulation Workflow](https://github.com/epicf/ef/wiki/https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#simulation-workflow)
-    * [Mathematical Model](https://github.com/epicf/ef/wiki/https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#mathematical-model-description)
+    * [Simulation Workflow](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#simulation-workflow)
+    * [Mathematical Model](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#mathematical-model-description)
 * [Installation](https://github.com/epicf/ef/wiki/Installation)
 * [Examples](https://github.com/epicf/ef/wiki/Examples)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Single Particle  
