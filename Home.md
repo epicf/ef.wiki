@@ -1,4 +1,4 @@
-Ef is a software for simulation of charged particles motion. It's primary areas of application are accelerator science and plasma physics. Below are several examples of the simulations that can be done with this program:
+Ef is a software for simulation of charged particles dynamics. It's primary areas of application are accelerator science and plasma physics. Below are several examples of the simulations that can be done with this program:
 
 <p align="center">
 <a href="https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/3d.png" width="400"/></a>
