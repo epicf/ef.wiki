@@ -1,5 +1,14 @@
 Ef is a software for charged particles dynamics simulation. It's primary areas of application are accelerator science and plasma physics. 
 
+<p align="center">
+<a href="https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/3d.png" width="400"/></a>
+<a href="https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour"><img src="https://raw.githubusercontent.com/epicf/ef/dev/doc/figs/ribbon_beam_contour/countour_beam.png" width="250"/></a>
+<br>
+<a href="https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/diode_VC.png" width="300"/></a>
+</p>
+
+[*todo: add captions, fix appearance*]
+
 Ef focuses on nonrelativistic energies. 
 Currently, particular emphasis is placed on low-energy beams, such that can be found in ion sources and electron guns.
 
