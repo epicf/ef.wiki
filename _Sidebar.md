@@ -2,7 +2,7 @@
 * [Motivation and Goals](https://github.com/epicf/ef/wiki/Motivation-and-Goals)
 * [Alternatives](https://github.com/epicf/ef/wiki/2-Alternatives)
 * [Current Features and Development Roadmap](https://github.com/epicf/ef/wiki/Current-Features-and-Development-Roadmap)
-* [What It Is and How It Works](https://github.com/epicf/ef/wiki/5-How-it-works)
+* [What It Is and How It Works](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works)
     * [The Problem of Charged Particles Dynamics Simulation](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#the-problem-of-charged-particles-dynamics-simulation)
     * [Intuitive Introduction to Particle-in-Cell Method](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#intuitive-introduction-to-particle-in-cell-method)
     * [Simulation Workflow](https://github.com/epicf/ef/wiki/https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#simulation-workflow)
