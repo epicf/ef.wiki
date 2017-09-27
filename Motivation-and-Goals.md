@@ -2,7 +2,7 @@ Ef started as a hobby project to become familiar with particle-in-cell method.
 Gradually it has evolved into state capable to perform basic simulation tasks. 
 Currently it posses certain features unique among open-source particle simulation programs.
 
-Ef has been developed with a particular application in mind: namely, a simulation of a certatin type of ion source - electron beam ion source, EBIS. Due to high number of particles and long time duration to simulate,
+Ef has been developed with a particular application in mind: simulation of a certain type of ion source - electron beam ion source, EBIS. Due to high number of particles and long time duration to simulate,
 such problem is computationally demanding and requires fine control on details of simulation algorithm to achieve acceptable balance between accuracy and computational time. 
 Parallelization is mandatory to accomplish simulation in reasonable amount of time. 
 Integration with CAD systems is highly desirable to simplify geometry specification. 
