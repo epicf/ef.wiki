@@ -1,3 +1,14 @@
+General design goals of the program are following:
+
+1. Focus on simulation of low-energy charged particle beam devices: ion sources, electron guns, etc.
+Current goal is simulation of electron beam ion source.  
+2. Detailed control over simulation algorithm. This is essential for choosing right balance between accuracy and speed of modeling.  
+3. Support for parallel execution (both CPU and GPU).  
+4. Integration with CAD systems to simplify device geometry specification and data analysis.  
+5. Source code is free and open, available for modifications and redistribution.  
+
+They have been influenced by the following considerations:
+
 Ef is developed with a particular application in mind: simulation and optimization of certain type of ion source - electron beam ion source, EBIS. Such sources are commonly used to produce beams of highly charged ions for applications in particle physics, medicine and surface modification.
 Their principle of operation employs an electrostatic ion trap to hold the ions while ionizing them 
 to desired charge state with an electron beam.
@@ -13,12 +24,3 @@ A useful feature would be to provide an opportunity to automate the search for t
 An ideal program should allow to display them and provide tool to analyze them easily. 
 
 The principle of reproducible research and general common sense dictate ...
-
-Those considerations have influenced general design goals of the program:
-
-1. Focus on simulation of low-energy charged particle beam devices: ion sources, electron guns, etc.
-Current goal is simulation of electron beam ion source.  
-2. Detailed control over simulation algorithm. This is essential for choosing right balance between accuracy and speed of modeling.  
-3. Support for parallel execution (both CPU and GPU).  
-4. Integration with CAD systems to simplify device geometry specification and data analysis.  
-5. Source code is free and open, available for modifications and redistribution.  
