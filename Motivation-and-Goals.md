@@ -12,7 +12,7 @@ Therefore, integration with CAD systems is highly desirable to simplify geometry
 A useful feature would be to provide an opportunity to automate the search for the optimal geometry of the device and it’s parameters. For practical means, the following parameters are important: ... 
 An ideal program should allow to display them and provide tool to analyze them easily. 
 
-The principle of reproducible research dictate 
+The principle of reproducible research and general common sense dictate ...
 
 Those requirements have influenced general design goals of the program:
 
