@@ -1,7 +1,3 @@
-Ef started as a hobby project to become familiar with particle-in-cell method.
-Gradually it has evolved into state capable to perform basic simulation tasks. 
-Currently it posses certain features unique among open-source particle simulation programs.
-
 ### Features
 
 todo: make a table with common functionality present in particle dynamics software, and compare this program to others. 
