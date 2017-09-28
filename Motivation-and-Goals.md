@@ -2,7 +2,7 @@ Ef started as a hobby project to become familiar with particle-in-cell method.
 Gradually it has evolved into state capable to perform basic simulation tasks. 
 Currently it posses certain features unique among open-source particle simulation programs.
 
-Ef is developed with a particular application in mind: simulation and optimization of certain ion source type - electron beam ion source, EBIS. Such sources are commonly used to produce beams of highly charged ions for applications in particle physics, medical treatment and surface modification.
+Ef is developed with a particular application in mind: simulation and optimization of certain ion source type - electron beam ion source, EBIS. Such sources are commonly used to produce beams of highly charged ions for applications in particle physics, medicine and surface modification.
 Their principle of operation employs an electrostatic ion trap to hold the ions while ionizing them 
 to desired charge state with an electron beam.
 
