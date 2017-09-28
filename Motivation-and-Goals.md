@@ -2,10 +2,15 @@ Ef is developed with a particular application in mind: simulation and optimizati
 Their principle of operation employs an electrostatic ion trap to hold the ions while ionizing them 
 to desired charge state with an electron beam.
 
-Due to high number of particles and long time duration to simulate,
-such problem is computationally demanding and requires fine control over details of simulation algorithm to achieve acceptable balance between accuracy and computational time. 
-Parallelization is mandatory to accomplish simulation in reasonable amount of time. 
-Integration with CAD systems is highly desirable to simplify geometry specification. 
+This problem is non-relativistic (unlike many other accelerator physics problems).
+Due to large number of particles and long time duration to simulate it is computationally demanding and 
+requires parallelization to accomplish the simulation in reasonable amount of time.
+Different spatial and time scales are involved: slow ions and fast electrons have uncomparable time evolution scales, and transversal size of the beam (less than 1 mm radius) is much much less longitudinal trap length (50-100 cm). This requires fine control over details of simulation algorithm to achieve acceptable balance between accuracy and computational time. 
+
+Device geometry plays a major role in low-energy beam devices. 
+Therefore, integration with CAD systems is highly desirable to simplify geometry specification. 
+A useful feature would be to provide an opportunity to automate the search for the optimal geometry of the device and it’s parameters. For practical means, the following parameters are important: ... 
+An ideal program should allow to display them and provide tool to analyze them easily. 
 
 Those requirements have influenced general design goals of the program:
 
