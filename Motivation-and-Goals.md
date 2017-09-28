@@ -7,7 +7,7 @@ Their principle of operation employs an electrostatic ion trap to hold the ions 
 to desired charge state with an electron beam.
 
 Due to high number of particles and long time duration to simulate,
-such problem is computationally demanding and requires fine control on details of simulation algorithm to achieve acceptable balance between accuracy and computational time. 
+such problem is computationally demanding and requires fine control over details of simulation algorithm to achieve acceptable balance between accuracy and computational time. 
 Parallelization is mandatory to accomplish simulation in reasonable amount of time. 
 Integration with CAD systems is highly desirable to simplify geometry specification. 
 
