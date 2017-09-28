@@ -14,7 +14,7 @@ An ideal program should allow to display them and provide tool to analyze them e
 
 The principle of reproducible research and general common sense dictate ...
 
-Those requirements have influenced general design goals of the program:
+Those considerations have influenced general design goals of the program:
 
 1. Focus on simulation of low-energy charged particle beam devices: ion sources, electron guns, etc.
 Current goal is simulation of electron beam ion source.  
