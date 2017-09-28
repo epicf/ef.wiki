@@ -2,7 +2,7 @@ Ef started as a hobby project to become familiar with particle-in-cell method.
 Gradually it has evolved into state capable to perform basic simulation tasks. 
 Currently it posses certain features unique among open-source particle simulation programs.
 
-# Features
+### Features
 
 todo: make a table with common functionality present in particle dynamics software, and compare this program to others. 
 
@@ -18,7 +18,7 @@ Experimental features:
 7. Paraview plugin for easy visualization of simulation results.
 8. Support for STEP models as inner regions: seems to work correctly, but very slow. 
 
-# Plans
+### Plans
 
 Current prioreties are:
 
