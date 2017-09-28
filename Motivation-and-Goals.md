@@ -13,7 +13,9 @@ Integration with CAD systems is highly desirable to simplify geometry specificat
 
 Those requirements have influenced general design goals of the program:
 
-1. Detailed control over simulation algorithm. This is essential for choosing right balance between accuracy and speed of modeling.
-2. Source code is free and open, available for modifications and redistribution.
-3. Support for parallel execution (both CPU and GPU).
-4. Integration with CAD systems.
+1. Focus on simulation of low-energy charged particle beam devices, such as ion sources, electron guns, etc.  
+Current goal is simulation of electron beam ion source.  
+2. Detailed control over simulation algorithm. This is essential for choosing right balance between accuracy and speed of modeling.  
+3. Support for parallel execution (both CPU and GPU).  
+4. Integration with CAD systems to simplify device geometry specification and data analysis.  
+5. Source code is free and open, available for modifications and redistribution.  
