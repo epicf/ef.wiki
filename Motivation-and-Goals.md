@@ -1,4 +1,4 @@
-General design goals of the program are following:
+Ef general design goals are following:
 
 1. Focus on simulation of low-energy charged particle beam devices: ion sources, electron guns, etc.
 Current goal is simulation of electron beam ion source.  
