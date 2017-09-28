@@ -4,7 +4,7 @@ Ef general design goals are following:
 Current goal is simulation of electron beam ion source (EBIS).  
 2. Detailed control over simulation algorithm. This is essential if nonstandard numerical scheme is required. 
 3. Support for parallel execution (both CPU and GPU) to handle large number of particles and long simulation times.  
-4. Integration with CAD systems to simplify device geometry specification and data analysis.  
+4. Integration with CAD systems to simplify device geometry specification and output data analysis.  
 5. Source code is free and open, available for modifications and redistribution.  
 
 They have been influenced by the following considerations:
