@@ -29,6 +29,10 @@ In this case, we have to remove them from simulation.
 
 ### Intuitive Introduction to Particle-in-Cell Method
 
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/pic_intro/pic.png" width="500"/>
+</p>
+
 Particle-particle interaction can significantly influence various processes in a simulated system.
 In principe, calculation of this interaction can be performed directly using Coulomb's law.
 However, computational complexity of such approach grows as a square of a number of particles N, and for a large N it becomes unacceptable.
