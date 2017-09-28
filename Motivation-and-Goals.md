@@ -5,12 +5,14 @@ to desired charge state with an electron beam.
 This problem is non-relativistic (unlike many other accelerator physics problems).
 Due to large number of particles and long time duration to simulate it is computationally demanding and 
 requires parallelization to accomplish the simulation in reasonable amount of time.
-Different spatial and time scales are involved: slow ions and fast electrons have uncomparable time evolution scales, and transversal size of the beam (less than 1 mm radius) is much much less longitudinal trap length (50-100 cm). This requires fine control over details of simulation algorithm to achieve acceptable balance between accuracy and computational time. 
+Different spatial and time scales are involved: slow ions and fast electrons have uncomparable time evolution scales, and transversal size of the beam (less than 1 mm radius) is much much less longitudinal trap length (50-100 cm). This requires fine control over details of simulation algorithm to incorporate certain modifications in the numerical scheme if necessary. 
 
 Device geometry plays a major role in low-energy beam devices. 
 Therefore, integration with CAD systems is highly desirable to simplify geometry specification. 
 A useful feature would be to provide an opportunity to automate the search for the optimal geometry of the device and it’s parameters. For practical means, the following parameters are important: ... 
 An ideal program should allow to display them and provide tool to analyze them easily. 
+
+The principle of reproducible research dictate 
 
 Those requirements have influenced general design goals of the program:
 
