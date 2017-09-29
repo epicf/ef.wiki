@@ -13,7 +13,7 @@ Ef is developed with a particular application in mind: simulation and optimizati
 Their principle of operation employs an electrostatic ion trap to hold the ions while ionizing them 
 to desired charge state with an electron beam.
 
-Like many ion sources and electron guns, EBIS operates in non-relativistic energy regime.
+Like many ion sources and electron guns, EBIS primarily operates in non-relativistic energy regime.
 This can be used to simplify calculations without too much loss in accuracy, whereas 
 relativistic regime can be provided as an option. 
 Due to large number of particles and long time duration to simulate the problem is computationally demanding and 
