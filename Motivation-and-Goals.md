@@ -14,6 +14,8 @@ Their principle of operation employs an electrostatic ion trap to hold the ions 
 to desired charge state with an electron beam.
 
 Like many ion sources and electron guns, EBIS operates in non-relativistic energy regime.
+This can be used to simplify calculations without too much loss in accuracy; relativistic regime can be provided
+as an option. 
 Due to large number of particles and long time duration to simulate the problem is computationally demanding and 
 requires parallelization to accomplish the simulation in reasonable amount of time.
 In EBIS different spatial and time scales are involved: slow ions and fast electrons have uncomparable time evolution scales, and transversal size of the beam (less than 1 mm radius) is much much less longitudinal trap length (50-100 cm). This requires fine control over details of simulation algorithm to incorporate certain modifications in the numerical scheme if necessary. 
