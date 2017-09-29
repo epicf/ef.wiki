@@ -7,15 +7,15 @@ Current goal is simulation of electron beam ion source (EBIS).
 4. Integration with CAD systems to simplify device geometry specification. Implementation of specialized tools to easily extract, display and analyze properties of practical interest from output data.  
 5. Source code is free and open, available for modifications and redistribution.  
 
-The goals have been influenced by the following considerations:
+The goals have been influenced by the following considerations.
 
 Ef is developed with a particular application in mind: simulation and optimization of certain type of ion source - electron beam ion source, EBIS. Such sources are commonly used to produce beams of highly charged ions for applications in particle physics, medicine and surface modification.
 Their principle of operation employs an electrostatic ion trap to hold the ions while ionizing them 
 to desired charge state with an electron beam.
 
 Like many ion sources and electron guns, EBIS operates in non-relativistic energy regime.
-This can be used to simplify calculations without too much loss in accuracy; relativistic regime can be provided
-as an option. 
+This can be used to simplify calculations without too much loss in accuracy, whereas 
+relativistic regime can be provided as an option. 
 Due to large number of particles and long time duration to simulate the problem is computationally demanding and 
 requires parallelization to accomplish the simulation in reasonable amount of time.
 In EBIS different spatial and time scales are involved: slow ions and fast electrons have uncomparable time evolution scales, and transversal size of the beam (less than 1 mm radius) is much much less longitudinal trap length (50-100 cm). This requires fine control over details of simulation algorithm to incorporate certain modifications in the numerical scheme if necessary. 
