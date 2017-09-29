@@ -13,14 +13,20 @@ Ef is developed with a particular application in mind: simulation and optimizati
 Their principle of operation employs an electrostatic ion trap to hold the ions while ionizing them 
 to desired charge state with an electron beam.
 
-This problem is non-relativistic (unlike many other accelerator physics problems).
-Due to large number of particles and long time duration to simulate it is computationally demanding and 
+Like many ion sources and electron guns, EBIS operates in non-relativistic energy regime.
+Due to large number of particles and long time duration to simulate the problem is computationally demanding and 
 requires parallelization to accomplish the simulation in reasonable amount of time.
-Different spatial and time scales are involved: slow ions and fast electrons have uncomparable time evolution scales, and transversal size of the beam (less than 1 mm radius) is much much less longitudinal trap length (50-100 cm). This requires fine control over details of simulation algorithm to incorporate certain modifications in the numerical scheme if necessary. 
+In EBIS different spatial and time scales are involved: slow ions and fast electrons have uncomparable time evolution scales, and transversal size of the beam (less than 1 mm radius) is much much less longitudinal trap length (50-100 cm). This requires fine control over details of simulation algorithm to incorporate certain modifications in the numerical scheme if necessary. 
 
 Device geometry plays a major role in low-energy beam devices. 
 Therefore, integration with CAD systems is highly desirable to simplify geometry specification. 
-A useful feature would be to provide an opportunity to automate the search for the optimal geometry of the device and it’s parameters. For practical means, the following parameters are important: ... 
-An ideal program should allow to display them and provide tool to analyze them easily. 
+A useful feature would be to provide an opportunity to automate the search for the optimal geometry of the device and it’s regimes. For practical means, such parameters as intensity, emittance, 
+current fluctuations, particle energy spectrum, phase profiles and particle trajectories are 
+of most interest. An ideal program should allow to display them and provide tools to analyze them easily. 
 
-The principle of reproducible research and general common sense dictate ...
+The source code of the program is free and open, available for modifications and redistribution.
+Apart from various general considerations and immediate practical benefits, this is also
+essential to comply with a principle of reproducible research. 
+
+While the program currently focuses on ion sources of certain type, it should be useful
+for simulation of other low-energy charged particle beam and (possibly) plasma devices. 
