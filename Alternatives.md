@@ -1,8 +1,8 @@
-In the field of high-energy physics and physics of plasma, several state-of-the-art tools exist to model beam dynamics. Most of the available programs are listed in these two Wikipedia articles: https://en.wikipedia.org/wiki/Accelerator_physics_codes , 
-https://en.wikipedia.org/wiki/Particle-in-cell .
+Several state-of-the-art programs to model charged particles dynamics exist. Most of them are listed in Wikipedia articles on [Accelerator physics codes](https://en.wikipedia.org/wiki/Accelerator_physics_codes) and 
+[Particle-in-cell method](https://en.wikipedia.org/wiki/Particle-in-cell).
 
 Broadly speaking, the codes can be categorized in the following way: 
-low-energy beams, high-energy particle accelerators, plasma simulation, other applications.
+low-energy beams, high-energy beams, plasma simulation, other applications.
 
 Several commercial packages are also available.
 
