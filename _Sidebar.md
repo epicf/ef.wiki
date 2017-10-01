@@ -1,6 +1,6 @@
 * [Home](https://github.com/epicf/ef/wiki)
 * [Motivation and Goals](https://github.com/epicf/ef/wiki/Motivation-and-Goals)
-* [Alternatives](https://github.com/epicf/ef/wiki/2-Alternatives)
+* [Alternatives](https://github.com/epicf/ef/wiki/Alternatives)
 * [Current Features and Development Roadmap](https://github.com/epicf/ef/wiki/Current-Features-and-Development-Roadmap)
 * [What It Is and How It Works](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works)
     * [The Problem of Charged Particles Dynamics Simulation](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#the-problem-of-charged-particles-dynamics-simulation)
