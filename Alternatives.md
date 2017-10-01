@@ -2,29 +2,32 @@ Several state-of-the-art programs to model charged particles dynamics exist. Mos
 [Particle-in-cell method](https://en.wikipedia.org/wiki/Particle-in-cell).
 
 Broadly speaking, the codes can be categorized in the following way: 
-low-energy beams, high-energy beams, plasma simulation, other applications.
+low-energy beams, high-energy beams, plasma simulation and other applications.
 
-Several commercial packages are also available.
+todo: expand
 
-todo: overview and comparison
+Low-energy beams:
+[Warp](http://warp.lbl.gov/) is the most interesting open-source code in this category. 
+It is not tailored to low-energy beams, but provides space charge support. 
+It has most of the desired functionality and certain very advanced features such as support for curved meshes. 
 
-* CST Studio https://www.cst.com/
-* Opera	http://operafea.com
-* Simion	http://simion.com
-* PIConGPU	https://www.hzdr.de/db/Cms?pNid=3227
-* Smilei	http://www.maisondelasimulation.fr/projects/Smilei/html/index.html
-* EGUN-IGUN	http://www.egun-igun.com/
-* KARAT	
+Several commercial packages are also available:
+* [CST Studio](https://www.cst.com/)
+* [Opera](http://operafea.com)
+* [Simion](http://simion.com) - for ions only.
+* [EGUN-IGUN](http://www.egun-igun.com/)
+
+In plasma physics: 
+two of the most interesting open source codes are 
+
+* [Smilei](http://www.maisondelasimulation.fr/projects/Smilei/html/index.html) -- strong team, development progresses quickly.
+* [PIConGPU](https://www.hzdr.de/db/Cms?pNid=3227) -- the most successful attempt to implement multi-GPU particle-in-cell. 
+
 * OSIRIS, MAGTAIL, PARSEC, QuickPIC, UPIC, and OSHUN"	https://plasmasim.physics.ucla.edu/codes
 * Educational codes http://picksc.idre.ucla.edu/software/skeleton-code/software-skeleton-code-openmpmpi/
-* PicUp 3D http://dev.spis.org/projects/spine/home/picup
-* IMPACT "http://www.sciencedirect.com/science/article/pii/S0021999100965707 http://journals.aps.org/prab/abstract/10.1103/PhysRevSTAB.5.124201"
-* ASTRA	http://www.desy.de/~mpyflo/
-* GPT	"http://www.pulsar.nl/gpt/"
-* XOOPIC	http://ptsg.eecs.berkeley.edu/#Software
-* SNOP	
-* TRACK	
-* Z3CYCLONE	
-* DIMAD	
-* Large list of various programs https://en.wikipedia.org/wiki/Accelerator_physics_codes	
-* MAGIC3d	http://www.mrcwdc.com/magic/description.html
+
+High-energy physics: most codes in this category do not implement PIC for space charge.
+Some do, though 
+
+* [Mad](http://mad.web.cern.ch/mad/) seems to be de facto standard here.
+* SNOP - implements PIC
