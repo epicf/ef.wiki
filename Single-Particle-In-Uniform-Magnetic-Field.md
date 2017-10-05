@@ -32,14 +32,14 @@ Period equals to `3.848e-10 [s]` and single period distance is `6.959e-01 [cm]`
 
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
-to ['singe particle in free space'](https://github.com/epicf/ef/wiki/Ex1:-Single-Particle-In-Free-Space) example, except this time we need
+to ['Singe Particle in Free Space'](https://github.com/epicf/ef/wiki/Single-Particle-In-Free-Space) example, except this time we need
 nonzero magnetic field:
 
 ```ini
-[External magnetic field]
+[External_magnetic_field_uniform.mgn_uni]
 magnetic_field_x = 0.0
 magnetic_field_y = 0.0
-magnetic_field_z = 1
+magnetic_field_z = 100
 speed_of_light = 3.0e10
 ```
 
