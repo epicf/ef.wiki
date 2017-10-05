@@ -2,13 +2,20 @@ Ef is a software for simulation of charged particles dynamics. It's primary area
 
 <p align="center">
 <a href="https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/3d.png" width="400"/></a>
-<a href="https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour"><img src="https://raw.githubusercontent.com/epicf/ef/dev/doc/figs/ribbon_beam_contour/countour_beam.png" width="250"/></a>
+<a href="https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour"><img src="https://raw.githubusercontent.com/epicf/ef/dev/doc/figs/ribbon_beam_contour/countour_beam.png" width="250"/>
+</a>
 <br>
-<a href="https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/diode_VC.png" width="300"/></a>
+<a href="https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field">Trajectory of a single particle in uniform magnetic field;</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour">Widening of a ribbon beam during the propagation</a>
 </p>
 
-[[Trajectory of a single particle in uniform magnetic field](https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field); [widening of a ribbon beam during the propagation](https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour),
-[volt-ampere characteristic of a planar diode](https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode);  *todo: add captions, fix appearance*]
+<p align="center">
+<br>
+<a href="https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/diode_VC.png" width="300"/></a>
+<br>
+<a href="https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode">Volt-Ampere characteristic of a planar diode</a>
+</p>
 
 Ef focuses on nonrelativistic energies.
 Particular emphasis is placed on low-energy beams, such that can be found in ion sources and electron guns.
