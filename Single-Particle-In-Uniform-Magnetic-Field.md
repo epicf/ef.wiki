@@ -2,7 +2,7 @@ In this example, we compare an exact analytical trajectory of a charged particle
 moving in a uniform magnetic field with results of a numerical simulation. 
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/3d.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/3d.png" width="500"/>
 </p>
 
 A charged particle moves in uniform magnetic field in circular trajectory. 
@@ -51,7 +51,7 @@ All of this can be extracted from relevant sections of output *.h5 files.
 Trajectory plots: ( todo: fix figures appearance )
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/2d.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/2d.png" width="500"/>
 </p>
 
 Apart from trajectory, kinetic energy is also plotted. 
@@ -59,5 +59,5 @@ In theory, particle should not gain or loss any energy by interacting with magne
 However, [due to numerical errors](https://en.wikipedia.org/wiki/Energy_drift), this might not be the case in simulations.
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex2_single_particle_in_magnetic_field/kin_en.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/kin_en.png" width="500"/>
 </p>
