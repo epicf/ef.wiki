@@ -117,7 +117,7 @@ In this simulation, two places are of interest: `current time` and particle posi
 and momentum at this time moment:
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex1_single_particle_free_space/hdfview_results.png" alt="hdfview" width="800"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_free_space/hdfview_results.png" alt="hdfview" width="800"/>
 </p>
 
 Each output `h5`-file corresponds to a different time step. 
