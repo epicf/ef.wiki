@@ -48,10 +48,10 @@ The law of motion is more complicated this time, and to define it we need not on
 particle mass and initial position and momentum, but also it's charge and magnitude of magnetic field.
 All of this can be extracted from relevant sections of output *.h5 files. 
 
-Trajectory plots: ( todo: fix figures appearance )
+Trajectory plots:
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/2d.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/2d.png" width="800"/>
 </p>
 
 Apart from trajectory, kinetic energy is also plotted. 
