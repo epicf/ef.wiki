@@ -24,7 +24,7 @@ The parameters of the [circular motion](https://en.wikipedia.org/wiki/Gyroradius
 
 ![](http://mathurl.com/y7q6lx3x.png) 
 
-Let's perform some estimates. 
+Let's perform some [estimates](https://github.com/epicf/ef/blob/dev/examples/single_particle_in_magnetic_field/estimates.py). 
 Suppose there is an electron (`q = 4.8e-10 [cgs]`, `m = 9.1e-28 [g]`) with 1 keV energy
 moving in the `1000 [Gs] = 1 * 10^-1 [T]` magnetic field perpendicular to it's speed.
 It's cyclotron frequency and Larmor radius are `Omega = 1.633e+10 [1/s], r = 1.108e-01 [cm]`.
