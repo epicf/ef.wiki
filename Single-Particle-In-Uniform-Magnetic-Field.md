@@ -25,10 +25,13 @@ The parameters of the [circular motion](https://en.wikipedia.org/wiki/Gyroradius
 ![](http://mathurl.com/y7q6lx3x.png) 
 
 Let's perform some [estimates](https://github.com/epicf/ef/blob/dev/examples/single_particle_in_magnetic_field/estimates.py). 
-Suppose there is an electron (`q = 4.8e-10 [cgs]`, `m = 9.1e-28 [g]`) with 1 keV energy
-moving in the `1000 [Gs] = 1 * 10^-1 [T]` magnetic field perpendicular to it's speed.
-It's cyclotron frequency and Larmor radius are `Omega = 1.633e+10 [1/s], r = 1.108e-01 [cm]`.
-Period equals to `3.848e-10 [s]` and single period distance is `6.959e-01 [cm]`
+Suppose there is an electron (`q = 4.8e-10 [cgs]`, `m = 9.1e-28 [g]`) moving 
+in the `1000 [Gs] = 1 * 10^-1 [T]` magnetic field. It's speed along the field (z-axis) corresponds
+to 1 keV energy, and it's speed in perpendicular plane corresponds to energy 100 eV (initially distributed
+evenly between x- and y-components).
+It's cyclotron frequency and Larmor radius are `Omega = 1.633e+10 [1/s], r = 3.502e-02 [cm] ~ 0.35 [mm]`.
+Gyration period equals to `3.848e-10 [s]` and distance along the field covered 
+during single revolution is `6.959e-01 [cm] ~ 7 [mm]`
 
 Now, to check this, in config file we define a single source which
 generates a single particle at a startup. Config is mostly similar
