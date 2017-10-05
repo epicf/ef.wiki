@@ -30,7 +30,7 @@ in the `1000 [Gs] = 1 * 10^-1 [T]` magnetic field. It's speed along the field (z
 to 1 keV energy, and it's speed in perpendicular plane corresponds to energy 100 eV (initially distributed
 evenly between x- and y-components).
 It's cyclotron frequency and Larmor radius are `Omega = 1.633e+10 [1/s], r = 3.502e-02 [cm] ~ 0.35 [mm]`.
-Gyration period equals to `3.848e-10 [s]` and distance along the field covered 
+Gyration period equals to `3.848e-10 [s]` and distance in the direction of the field covered 
 during single revolution is `6.959e-01 [cm] ~ 7 [mm]`
 
 Now, to check this, in config file we define a single source which
