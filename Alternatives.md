@@ -2,7 +2,7 @@ Several state-of-the-art programs to model charged particles dynamics exist. Mos
 [Particle-in-cell method](https://en.wikipedia.org/wiki/Particle-in-cell).
 
 Broadly speaking, the codes can be categorized in the following way: 
-beam dynamics with PIC for space charge, plasma simulation, high-energy beams and other applications.
+beam dynamics with PIC for space charge, plasma simulation, high-energy beams, other applications.
 
 **Beam dynamics with PIC for space charge**  
 * [Warp](http://warp.lbl.gov/) is the most interesting open-source code in this category. 
