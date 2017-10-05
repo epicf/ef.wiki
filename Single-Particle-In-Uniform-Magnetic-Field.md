@@ -15,7 +15,7 @@ Then the previous expression becomes:
 
 ![](http://mathurl.com/y7sc2vql.png)
 
-Performing integration over time (see [Single Particle in Uniform Magnetic Field](https://github.com/epicf/ef/blob/dev/examples/single_particle_in_magnetic_field/Single%20Particle%20in%20Uniform%20Magnetic%20Field.ipynb) notebook), it is possible to obtain
+Performing integration over time (see [Single Particle in Uniform Magnetic Field](https://github.com/epicf/ef/blob/dev/examples/single_particle_in_magnetic_field/Single%20Particle%20in%20Uniform%20Magnetic%20Field.ipynb) [SymPy](http://www.sympy.org/en/index.html) notebook), it is possible to obtain
 particle's law of motion:
 
 ![](http://mathurl.com/zlg6c7j.png)
