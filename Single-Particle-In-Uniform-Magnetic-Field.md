@@ -33,10 +33,9 @@ It's cyclotron frequency and Larmor radius are `Omega = 1.633e+10 [1/s], r = 3.5
 Gyration period equals to `3.848e-10 [s]` and distance in the direction of the field covered 
 during single revolution is `6.959e-01 [cm] ~ 7 [mm]`
 
-Now, to check this, in config file we define a single source which
-generates a single particle at a startup. Config is mostly similar
-to ['Singe Particle in Free Space'](https://github.com/epicf/ef/wiki/Single-Particle-In-Free-Space) example, except this time we need
-nonzero magnetic field:
+Now, to check this, in config file we define a source which
+generates a single particle at startup. Config is mostly similar
+to ['Singe Particle in Free Space'](https://github.com/epicf/ef/wiki/Single-Particle-In-Free-Space) example, except this time we need nonzero magnetic field:
 
 ```ini
 [External_magnetic_field_uniform.mgn_uni]
@@ -46,10 +45,21 @@ magnetic_field_z = 1000
 speed_of_light = 3.0e10
 ```
 
-Processing of simulation results is also mostly similar to previous example.
+Total simulation time has been adjusted to approximately 10 full gyration cycles 
+(more precisely, `3.0e-9/3.848e-10 = 7.8` ).
+```ini
+[Time grid]                                                                                     
+total_time = 3.0e-9                                                                             
+time_step_size = 3.0e-12                                                                        
+time_save_step = 3.0e-12   
+```
+
+Processing of simulation results is also mostly similar to the [previous example](https://github.com/epicf/ef/wiki/Single-Particle-in-Free-Space).
 The law of motion is more complicated this time, and to define it we need not only
-particle mass and initial position and momentum, but also it's charge and magnitude of magnetic field.
-All of this can be extracted from relevant sections of output *.h5 files. 
+particle mass and initial position and momentum, but also it's charge and magnitude of the magnetic field.
+All of this can be extracted from the relevant sections of the output `*.h5` files. 
+(see functions `eval_an_trajectory_at_num_time_points`, `velocities` and `coords` at 
+[plot.py](https://github.com/epicf/ef/blob/dev/examples/single_particle_in_magnetic_field/plot.py))
 
 Trajectory plots:
 
@@ -57,9 +67,9 @@ Trajectory plots:
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/2d.png" width="800"/>
 </p>
 
-Apart from trajectory, kinetic energy is also plotted. 
+Apart from the trajectory, kinetic energy is also plotted. 
 In theory, particle should not gain or loss any energy by interacting with magnetic field. 
-However, [due to numerical errors](https://en.wikipedia.org/wiki/Energy_drift), this might not be the case in simulations.
+However, [due to numerical errors](https://en.wikipedia.org/wiki/Energy_drift), this might not be the case in simulations. In this case, the energy is conserved.
 
 <p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/kin_en.png" width="500"/>
