@@ -48,10 +48,10 @@ speed_of_light = 3.0e10
 Total simulation time has been adjusted to approximately 10 full gyration cycles 
 (more precisely, `3.0e-9/3.848e-10 = 7.8` ).
 ```ini
-[Time grid]                                                                                     
-total_time = 3.0e-9                                                                             
-time_step_size = 3.0e-12                                                                        
-time_save_step = 3.0e-12   
+[Time grid]
+total_time = 3.0e-9 
+time_step_size = 3.0e-12
+time_save_step = 3.0e-12
 ```
 
 Processing of simulation results is also mostly similar to the [previous example](https://github.com/epicf/ef/wiki/Single-Particle-in-Free-Space).
