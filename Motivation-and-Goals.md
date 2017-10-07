@@ -2,7 +2,7 @@ Ef general design goals are following:
 
 1. Focus on simulation of low-energy charged particle beam devices: ion sources, electron guns, etc.
 Current goal is simulation of electron beam ion sources (EBIS).  
-2. Detailed control over simulation algorithm. This is essential if nonstandard numerical scheme is required. 
+2. Implement particle-in-cell method and provide detailed control over simulation algorithm. This is essential if nonstandard numerical scheme is required. 
 3. Support for parallel execution (both CPU and GPU) to handle large number of particles and long simulation times.  
 4. Integration with CAD systems to simplify device geometry specification. Implementation of specialized tools to easily extract, display and analyze properties of practical interest from output data.  
 5. Source code is free and open, available for modifications and redistribution.  
