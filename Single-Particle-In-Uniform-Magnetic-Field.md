@@ -46,7 +46,7 @@ speed_of_light = 3.0e10
 ```
 
 Total simulation time has been adjusted to approximately 10 full gyration cycles 
-(more precisely, `3.0e-9/3.848e-10 = 7.8` ).
+(more precisely, `3.0e-9/3.848e-10 = 7.8` revolutions ).
 ```ini
 [Time grid]
 total_time = 3.0e-9 
