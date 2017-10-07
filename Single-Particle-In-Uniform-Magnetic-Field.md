@@ -64,3 +64,10 @@ However, [due to numerical errors](https://en.wikipedia.org/wiki/Energy_drift), 
 <p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/kin_en.png" width="500"/>
 </p>
+
+
+**Long Simulation Time**
+
+
+**Time Step Larger Than Gyration Period**
+
