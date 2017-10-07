@@ -42,7 +42,7 @@ nonzero magnetic field:
 [External_magnetic_field_uniform.mgn_uni]
 magnetic_field_x = 0.0
 magnetic_field_y = 0.0
-magnetic_field_z = 100
+magnetic_field_z = 1000
 speed_of_light = 3.0e10
 ```
 
