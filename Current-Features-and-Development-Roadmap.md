@@ -9,9 +9,9 @@
 
 Experimental features:
 
-6. FreeCAD plugin for visual specification of simulation setup.
-7. Paraview plugin for easy visualization of simulation results.
-8. Support for STEP models as inner regions: seems to work correctly, but very slow. 
+7. FreeCAD plugin for visual specification of simulation setup.
+8. Paraview plugin for easy visualization of simulation results.
+9. Support for STEP models as inner regions: seems to work correctly, but very slow. 
 
 _todo: make a table with common functionality present in particle dynamics software, and compare this program to others._
 
