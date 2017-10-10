@@ -76,8 +76,18 @@ However, [due to numerical errors](https://en.wikipedia.org/wiki/Energy_drift), 
 </p>
 
 
-**Long Simulation Time**
+**Long Simulation Time**  
+[Boris](https://en.wikipedia.org/wiki/Particle-in-cell#The_particle_mover) integration scheme is [notable](http://aip.scitation.org/doi/abs/10.1063/1.4818428?journalCode=php) for energy conservation even for long simulation times. 
 
 
-**Time Step Larger Than Gyration Period**
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/long_sim_kin_en.png" width="500"/>
+</p>
 
+**Time Step Larger Than Gyration Period**  
+In practice it is necessary to keep in mind that time step should not exceed gyration period. 
+Otherwise, this will lead to erroneous results. 
+
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/large_time_step_2d.png" width="800"/>
+</p>
