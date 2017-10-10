@@ -81,7 +81,7 @@ However, [due to numerical errors](https://en.wikipedia.org/wiki/Energy_drift), 
 
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/long_sim_kin_en.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/long_sim_kin_en.png" width="400"/>
 </p>
 
 **Time Step Larger Than Gyration Period**  
@@ -89,5 +89,5 @@ In practice it is necessary to keep in mind that time step should not exceed gyr
 Otherwise, this will lead to erroneous results. 
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/large_time_step_2d.png" width="800"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/large_time_step_2d.png" width="600"/>
 </p>
