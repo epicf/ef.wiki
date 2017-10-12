@@ -1,1 +1,1 @@
-gg
+Consider cylindrical beam in drift tube as show on Fig.1
