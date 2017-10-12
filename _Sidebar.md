@@ -22,7 +22,7 @@ Axially Symmetric Beam
 Other
     * [Conducting Sphere Potential](https://github.com/epicf/ef/wiki/Conducting-Sphere-Potential)
     * [Child-Langmuir Law for Planar Diode](https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode)
-    * [Potential well of cylindrical beam]()
+    * [Potential well of cylindrical beam in tube]()
     * [FreeCAD and ParaView](https://github.com/epicf/ef/wiki/Freecad-and-Paraview)
 * [Code structure](https://github.com/epicf/ef/wiki/Code-structure)
   * [Supported Config File Sections](https://github.com/epicf/ef/wiki/Supported-Config-File-Sections)
