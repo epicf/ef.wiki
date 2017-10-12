@@ -1,1 +1,1 @@
-Consider cylindrical beam in drift tube as show on Fig.1
+Consider cylindrical beam in drift tube. Potential decreases from the wall to the center of tube and beam 
