@@ -5,13 +5,12 @@ Single Particle
 * [Single Particle In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field)
 * [Single Particle In Uniform Electric Field](https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Electric-Field)  
 
-Ribbon Beam  
+Electron Beams  
 * [Ribbon Beam Contour](https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour)
 * [Contour of Ribbon Beam In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field)  
-
-Axially Symmetric Beam
 * [Axially Symmetric Beam Contour](https://github.com/epicf/ef/wiki/Axially-Symmetric-Beam-Contour)
 * [Contour of Axially Symmetric Beam In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Contour-of-Axially-Symmetric-Beam-In-Uniform-Magnetic-Field)
+* [Potential well of cylindrical beam in tube](https://github.com/epicf/ef/wiki/Potential-well-of-cylindrical-beam-in-tube) 
 
 Other
 * [Conducting Sphere Potential](https://github.com/epicf/ef/wiki/Conducting-Sphere-Potential)
