@@ -111,7 +111,7 @@ sphere_origin_z = 5.0
 sphere_radius = 0.5
 ```
 
-Constant magnetic field in some direction is possible to add:
+Uniform magnetic field in some direction is possible to add:
 ```ini
 [External magnetic field]
 magnetic_field_x = 0.0
