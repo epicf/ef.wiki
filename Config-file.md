@@ -1,6 +1,6 @@
 Minimal options in config file:
 
-'''ini
+```ini
 [Time grid]
 total_time = 6.0e-9
 time_step_size = 6.0e-12
@@ -47,4 +47,4 @@ particle_interaction_model = noninteracting
 # No quotes; no spaces till end of line
 output_filename_prefix = single_particle_free_space_
 output_filename_suffix = .h5
-'''
+```
