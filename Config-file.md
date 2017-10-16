@@ -2,9 +2,9 @@ Minimal options in config file. If it will be run, you get hdf5 file with empty 
 
 ```ini
 [Time grid]
-total_time = 6.0e-9
-time_step_size = 6.0e-12
-time_save_step = 6.0e-12
+total_time = 1.0e-9
+time_step_size = 1.0e-9
+time_save_step = 1.0e-9
 
 [Spatial mesh]
 grid_x_size = 5.0
@@ -13,6 +13,11 @@ grid_y_size = 5.0
 grid_y_step = 0.5
 grid_z_size = 15.0
 grid_z_step = 1.5
+
+[Particle interaction model]
+# 'noninteracting' or 'PIC'; without quotes
+particle_interaction_model = noninteracting
+# particle_interaction_model = PIC
 
 [Boundary conditions]
 boundary_phi_left = 0.0 
