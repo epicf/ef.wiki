@@ -70,4 +70,44 @@ charge = -2.398e-08
 mass = 4.89e-26
 ```
 
-Different kind of geometric model with potential can be used in simulation region:
+Different kind of geometric model with potential is available in simulation region. Such as cylinder, tube, box and sphere:
+
+```ini
+[Inner_region_cylinder.cylinder]
+potential = 1.0
+cylinder_axis_start_x = 2.0
+cylinder_axis_start_y = 2.0
+cylinder_axis_start_z = 0.1
+cylinder_axis_end_x = 2.0
+cylinder_axis_end_y = 2.0
+cylinder_axis_end_z = 0.5
+cylinder_radius = 0.5
+
+[Inner_region_tube.tube]
+potential = 0.0
+tube_axis_start_x = 0.2
+tube_axis_start_y = 0.2
+tube_axis_start_z = 0.04
+tube_axis_end_x = 0.2
+tube_axis_end_y = 0.2
+tube_axis_end_z = 1.76
+tube_inner_radius = 0.10
+tube_outer_radius = 0.18
+
+[Inner_region_box.anode]
+potential = +0.36667
+box_x_left = 5.99
+box_x_right = 0.01
+box_y_bottom = 0.01
+box_y_top = 5.99
+box_z_near = 0.9
+box_z_far = 0.98
+
+[Inner_region_sphere.sphere]
+potential = 3.0
+sphere_origin_x = 5.0
+sphere_origin_y = 5.0
+sphere_origin_z = 5.0
+sphere_radius = 0.5
+```
+
