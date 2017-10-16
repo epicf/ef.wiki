@@ -1,4 +1,4 @@
-Minimal options in config file:
+Minimal options in config file. If it will be run, you get hdf5 file with empty mesh grid.
 
 ```ini
 [Time grid]
