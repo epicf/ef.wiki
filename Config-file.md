@@ -119,3 +119,32 @@ magnetic_field_y = 0.0
 magnetic_field_z = 40000
 speed_of_light = 3.0e10
 ```
+  
+  
+In dev-branch:  
+Uniform electric and magnetic fields:
+```ini
+[External_magnetic_field_uniform.mgn_uni]
+magnetic_field_x = 0.0
+magnetic_field_y = 0.0
+magnetic_field_z = 500
+
+[External_electric_field_uniform.el_uni]
+electric_field_x = 0.0
+electric_field_y = 0.0
+electric_field_z = 100
+```
+(no need to specify speed of light for magnetic field; it is hardcoded)
+
+Analytical expressions for B(x,y,z,t) and E(x,y,z,t) can be specified:
+```ini
+[External_magnetic_field_tinyexpr.mgn_tiny]
+magnetic_field_x = x + y + z + t
+magnetic_field_y = t^2
+magnetic_field_z = 100 * ( sin(x) + cos(y) )
+
+[External_electric_field_tinyexpr.el_tiny]
+electric_field_x = x * y * z * t
+electric_field_y = t^3
+electric_field_z = 100 * ( tan(x) + exp(y) )
+```
