@@ -1,6 +1,6 @@
 List of examples:
-
-*[Config file](https://github.com/epicf/ef/wiki/Config-file)
+ 
+* [Config file](https://github.com/epicf/ef/wiki/Config-file)
 
 Single Particle  
 * [Single Particle in Free Space](https://github.com/epicf/ef/wiki/Single-Particle-in-Free-Space)
