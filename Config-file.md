@@ -111,3 +111,11 @@ sphere_origin_z = 5.0
 sphere_radius = 0.5
 ```
 
+Constant magnetic field in some direction is possible to add:
+```ini
+[External magnetic field]
+magnetic_field_x = 0.0
+magnetic_field_y = 0.0
+magnetic_field_z = 40000
+speed_of_light = 3.0e10
+```
