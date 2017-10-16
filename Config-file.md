@@ -24,6 +24,6 @@ boundary_phi_far = 0.0
 
 [Output filename]
 # No quotes; no spaces till end of line
-output_filename_prefix = single_particle_free_space_
+output_filename_prefix = example_
 output_filename_suffix = .h5
 ```
