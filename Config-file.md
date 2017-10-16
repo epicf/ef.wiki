@@ -69,3 +69,5 @@ temperature = 0.0
 charge = -2.398e-08
 mass = 4.89e-26
 ```
+
+Different kind of geometric model with potential can be used in simulation region:
