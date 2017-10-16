@@ -15,6 +15,7 @@ Electron Beams
 Other
 * [Conducting Sphere Potential](https://github.com/epicf/ef/wiki/Conducting-Sphere-Potential)
 * [Child-Langmuir Law for Planar Diode](https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode)
+* [Potential well of cylindrical beam in tube](https://github.com/epicf/ef/wiki/Potential-well-of-cylindrical-beam-in-tube)
 * [FreeCAD and ParaView](https://github.com/epicf/ef/wiki/Freecad-and-Paraview)
 
 Ideas for other examples:
