@@ -20,6 +20,7 @@ Electron Beams
     * [Contour of Axially Symmetric Beam In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Contour-of-Axially-Symmetric-Beam-In-Uniform-Magnetic-Field)
     * [Potential well of cylindrical beam in tube](https://github.com/epicf/ef/wiki/Potential-well-of-cylindrical-beam-in-tube)  
 Other
+    * [Config file](https://github.com/epicf/ef/wiki/Config-file)
     * [Conducting Sphere Potential](https://github.com/epicf/ef/wiki/Conducting-Sphere-Potential)
     * [Child-Langmuir Law for Planar Diode](https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode)
     * [FreeCAD and ParaView](https://github.com/epicf/ef/wiki/Freecad-and-Paraview)
