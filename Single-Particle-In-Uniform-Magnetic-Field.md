@@ -10,19 +10,54 @@ An exact expressions for the trajectory can be obtained by solving Newton's equa
 
 ![](http://mathurl.com/ydgsmunr.png)
 
+<!---
+m \frac{ d \textbf{v} }{ dt } = \frac{q}{c} [ \textbf{v} \ \textbf{H} ]
+-->
+
 We chose z-axis to be directed along the magnetic field. 
 Then the previous expression becomes:
 
 ![](http://mathurl.com/y7sc2vql.png)
+
+<!---
+& m v_x' = \frac{q}{c} v_y H_z \\
+& m v_y' = -\frac{q}{c} v_x H_z \\
+& m v_z' = 0
+-->
 
 Performing integration over time (see [Single Particle in Uniform Magnetic Field](https://github.com/epicf/ef/blob/dev/examples/single_particle_in_magnetic_field/Single%20Particle%20in%20Uniform%20Magnetic%20Field.ipynb) [SymPy](http://www.sympy.org/en/index.html) notebook), it is possible to obtain
 particle's law of motion:
 
 ![](http://mathurl.com/zlg6c7j.png)
 
+<!---
+\begin{align*}
+&v_x = v_{x0} \cos( \Omega t ) + v_{y0} \sin( \Omega t )
+\\
+&v_y = -v_{x0} \sin( \Omega t ) + v_{y0} \cos( \Omega t )
+\\
+&v_z = v_{z0}
+\end{align*}
+\qquad \qquad
+\begin{align*}
+&x = x_0 + \frac{1}{\Omega} \Big[ v_{x0} \sin( \Omega t ) - v_{y0} \cos( \Omega t ) + v_{y0} \Big]
+\\
+&y = y_0 + \frac{1}{\Omega} \Big[ v_{x0} \cos( \Omega t ) + v_{y0} \sin( \Omega t ) - v_{x0} \Big]
+\\
+&z = z_0 + v_{z0} t
+\end{align*}
+-->
+
+
 The parameters of the [circular motion](https://en.wikipedia.org/wiki/Gyroradius) - cyclotron frequency `\Omega` and Larmor radius `r` - are
 
 ![](http://mathurl.com/y7q6lx3x.png) 
+
+<!---
+\Omega = \frac{q H_z}{m c},
+\qquad
+r = \frac{m c v_{\perp}}{q H_z} = \frac{m c (v_x^2 + v_y^2)^{1/2}}{q H_z}
+-->
 
 Let's perform some [estimates](https://github.com/epicf/ef/blob/dev/examples/single_particle_in_magnetic_field/estimates.py). 
 Suppose there is an electron (`q = 4.8e-10 [cgs]`, `m = 9.1e-28 [g]`) moving 
