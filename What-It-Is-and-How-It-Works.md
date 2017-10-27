@@ -123,6 +123,14 @@ Previously, [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog
 2) Electrostatic PIC  
 2.1) Particle-mesh  
 
+On each time step, Poisson equation is solved
+
+![](http://mathurl.com/yard3bfw.png)
+<!---
+\Delta \phi = -4 \pi \rho
+-->
+
+
 3) External fields
 
 4) Fields from electrodes
