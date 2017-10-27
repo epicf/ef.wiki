@@ -92,14 +92,11 @@ and analyze it.
 ### Mathematical Model Description:
 [todo]
 
-1) Time: [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog_integration) is used:
-
-   ![](http://mathurl.com/ztqenbq.png)
-
-(Boris in newer versions).
-
+1) Time: 
+[Boris](https://en.wikipedia.org/wiki/Particle-in-cell#The_particle_mover) integration scheme is used
 
 ![](http://mathurl.com/y75hr9rj.png)
+
 <!---
 \mathbf{r}_{i+1} &= \mathbf{r}_i + \mathbf{v}_{i+1/2} \Delta t 
 \\ 
@@ -114,6 +111,14 @@ and analyze it.
 \\
 \mathbf{s} = \frac{ 2 \mathbf{h} }{ 1 + h^2 }
 -->
+Why is Boris algorithm so good?:
+http://aip.scitation.org/doi/abs/10.1063/1.4818428?journalCode=php
+
+
+Previously, [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog_integration) has been used:
+
+   ![](http://mathurl.com/ztqenbq.png)
+
 
 2) Electrostatic PIC  
 2.1) Particle-mesh  
