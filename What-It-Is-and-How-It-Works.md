@@ -98,6 +98,23 @@ and analyze it.
 
 (Boris in newer versions).
 
+
+![](http://mathurl.com/y75hr9rj.png)
+<!---
+\mathbf{r}_{i+1} &= \mathbf{r}_i + \mathbf{v}_{i+1/2} \Delta t 
+\\ 
+\mathbf{v}_{i+1/2} &= \mathbf{u}' + \mathbf{E}( \mathbf{r}_i) \frac{q}{m} \frac{\Delta t}{2}
+\\
+\mbox{with} \\
+\mathbf{u}' = \mathbf{u} + [ \mathbf{u} + [ \mathbf{u}, \mathbf{h} ] , \mathbf{s} ]
+\\
+\mathbf{u} = \mathbf{v}_{i-1/2} + \mathbf{E}( \mathbf{r}_i) \frac{q}{m} \frac{\Delta t}{2}
+\\
+\mathbf{h} = \mathbf{B}( \mathbf{r}_i) \frac{q}{m c} \frac{\Delta t}{2}
+\\
+\mathbf{s} = \frac{ 2 \mathbf{h} }{ 1 + h^2 }
+-->
+
 2) Electrostatic PIC  
 2.1) Particle-mesh  
 
