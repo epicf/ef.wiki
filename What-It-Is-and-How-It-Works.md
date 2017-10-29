@@ -111,7 +111,7 @@ where `i` is a number of time step and
 \mathbf{v}_{-} = \mathbf{v}_{i-1/2} + \frac{q \Delta t}{2 m}\mathbf{E}( \mathbf{r}_i)
 -->
 
-
+[todo: insert explicit expression for v_+]
 <!---
 ![](http://mathurl.com/y75hr9rj.png)
 \mathbf{r}_{i+1} &= \mathbf{r}_i + \mathbf{v}_{i+1/2} \Delta t 
@@ -127,7 +127,7 @@ where `i` is a number of time step and
 \\
 \mathbf{s} = \frac{ 2 \mathbf{h} }{ 1 + h^2 }
 -->
-Why is Boris algorithm so good?:
+The Boris algorithm is notable for it's excellent long term accuracy.
 http://aip.scitation.org/doi/abs/10.1063/1.4818428?journalCode=php
 
 
