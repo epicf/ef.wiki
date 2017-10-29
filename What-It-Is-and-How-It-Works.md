@@ -101,14 +101,14 @@ and analyze it.
 
 where `i` is a number of time step and 
 
-![](http://mathurl.com/yd6zvvln.png)
+![](http://mathurl.com/yap229dz.png)
 <!---
-\mathbf{v}_{i+1/2} &= \mathbf{v}_+ + \mathbf{E}( \mathbf{r}_i) \frac{q \Delta t}{2 m}
+\mathbf{v}_{i+1/2} &= \mathbf{v}_+ + \frac{q \Delta t}{2 m}\mathbf{E}( \mathbf{r}_i)
 \\
 \mathbf{v}_+ = \mathbf{v}_- + 
 \frac{q \Delta t}{2mc} (\mathbf{v}_+ + \mathbf{v}_-) \times \mathbf{B}( \mathbf{r}_i )
 \\
-\mathbf{v}_{-} = \mathbf{v}_{i-1/2} + \mathbf{E}( \mathbf{r}_i) \frac{q \Delta t}{2 m}
+\mathbf{v}_{-} = \mathbf{v}_{i-1/2} + \frac{q \Delta t}{2 m}\mathbf{E}( \mathbf{r}_i)
 -->
 
 
