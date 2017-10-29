@@ -125,10 +125,7 @@ using algebraic manipulations or geometric considerations:
 \mathbf{s} = \frac{ 2 \mathbf{h} }{ 1 + h^2 }
 -->
 
-The Boris algorithm is notable for it's excellent long term accuracy.
-http://aip.scitation.org/doi/abs/10.1063/1.4818428?journalCode=php
-
-
+The Boris algorithm is notable for it's [excellent long term accuracy](http://aip.scitation.org/doi/abs/10.1063/1.4818428?journalCode=php).
 
 Previously, [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog_integration) has been used:
 
