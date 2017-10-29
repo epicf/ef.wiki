@@ -132,14 +132,14 @@ With
 
 where `\omega_g` is the [gyrofrequency](https://en.wikipedia.org/wiki/Gyroradius#Variants), solution can be written as:
 
-![](http://mathurl.com/ybtdhgct.png)
+![](http://mathurl.com/ybkmfp8a.png)
 <!---
 \begin{gather*}
-  x = x_0 + c - c \cos( \omega_g \frac{z}{v} )
+  x = x_0 + C - C \cos( \omega_g \frac{z}{v} )
   \\
   \omega_g = \frac{q B}{m c}
   \quad \quad 
-  c = \frac{ 2 \pi I_0 m c^2}{q v B^2}
+  C = \frac{ 2 \pi I_0 m c^2}{q v B^2}
 \end{gather*}
 -->
 
