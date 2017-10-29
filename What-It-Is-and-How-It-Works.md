@@ -78,7 +78,9 @@ For more complex geometries, it can be generated with help of FreeCAD plugin.
 
 After config is prepared, starting the simulation is straightforward: issue the command like
 
+```bash
     ./ef.out test.conf
+```
 
 In standard output stream some information about simulation progress will be displayed. 
 
@@ -111,22 +113,18 @@ where `i` is a number of time step and
 \mathbf{v}_{-} = \mathbf{v}_{i-1/2} + \frac{q \Delta t}{2 m}\mathbf{E}( \mathbf{r}_i)
 -->
 
-[todo: insert explicit expression for v_+]
+`\vec{v}_+` can be expressed in term of `\vec{v}_-` from the last two equations
+using algebraic manipulations or geometric considerations:
+
+![](http://mathurl.com/y9sjk2na.png)
 <!---
-![](http://mathurl.com/y75hr9rj.png)
-\mathbf{r}_{i+1} &= \mathbf{r}_i + \mathbf{v}_{i+1/2} \Delta t 
-\\ 
-\mathbf{v}_{i+1/2} &= \mathbf{u}' + \mathbf{E}( \mathbf{r}_i) \frac{q}{m} \frac{\Delta t}{2}
+\mathbf{v}_+ = \mathbf{v}_- + [ \mathbf{v}_- + [ \mathbf{v}_-, \mathbf{h} ] , \mathbf{s} ]
 \\
-\mbox{with} \\
-\mathbf{u}' = \mathbf{u} + [ \mathbf{u} + [ \mathbf{u}, \mathbf{h} ] , \mathbf{s} ]
-\\
-\mathbf{u} = \mathbf{v}_{i-1/2} + \mathbf{E}( \mathbf{r}_i) \frac{q}{m} \frac{\Delta t}{2}
-\\
-\mathbf{h} = \mathbf{B}( \mathbf{r}_i) \frac{q}{m c} \frac{\Delta t}{2}
-\\
+\mathbf{h} =  \frac{q \Delta t}{2 m c} \mathbf{B}( \mathbf{r}_i),
+\quad
 \mathbf{s} = \frac{ 2 \mathbf{h} }{ 1 + h^2 }
 -->
+
 The Boris algorithm is notable for it's excellent long term accuracy.
 http://aip.scitation.org/doi/abs/10.1063/1.4818428?journalCode=php
 
