@@ -92,9 +92,9 @@ Extracting relevant information from one or several files, it is possible to pos
 and analyze it.
 
 ### Mathematical Model Description:
-1) Time:  
 
-[Boris](https://en.wikipedia.org/wiki/Particle-in-cell#The_particle_mover) integration scheme is used
+For time integration, [Boris](https://en.wikipedia.org/wiki/Particle-in-cell#The_particle_mover) 
+scheme is used
 
 ![](http://mathurl.com/ydyl3n8a.png)  
 <!---
