@@ -90,14 +90,30 @@ Extracting relevant information from one or several files, it is possible to pos
 and analyze it.
 
 ### Mathematical Model Description:
-[todo]
+1) Time:  
 
-1) Time: 
 [Boris](https://en.wikipedia.org/wiki/Particle-in-cell#The_particle_mover) integration scheme is used
 
-![](http://mathurl.com/y75hr9rj.png)
+![](http://mathurl.com/ydyl3n8a.png)  
+<!---
+\mathbf{r}_{i+1} &= \mathbf{r}_i + \mathbf{v}_{i+1/2} \Delta t 
+-->
+
+where `i` is a number of time step and 
+
+![](http://mathurl.com/yd6zvvln.png)
+<!---
+\mathbf{v}_{i+1/2} &= \mathbf{v}_+ + \mathbf{E}( \mathbf{r}_i) \frac{q \Delta t}{2 m}
+\\
+\mathbf{v}_+ = \mathbf{v}_- + 
+\frac{q \Delta t}{2mc} (\mathbf{v}_+ + \mathbf{v}_-) \times \mathbf{B}( \mathbf{r}_i )
+\\
+\mathbf{v}_{-} = \mathbf{v}_{i-1/2} + \mathbf{E}( \mathbf{r}_i) \frac{q \Delta t}{2 m}
+-->
+
 
 <!---
+![](http://mathurl.com/y75hr9rj.png)
 \mathbf{r}_{i+1} &= \mathbf{r}_i + \mathbf{v}_{i+1/2} \Delta t 
 \\ 
 \mathbf{v}_{i+1/2} &= \mathbf{u}' + \mathbf{E}( \mathbf{r}_i) \frac{q}{m} \frac{\Delta t}{2}
@@ -113,6 +129,7 @@ and analyze it.
 -->
 Why is Boris algorithm so good?:
 http://aip.scitation.org/doi/abs/10.1063/1.4818428?journalCode=php
+
 
 
 Previously, [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog_integration) has been used:
