@@ -49,8 +49,8 @@ To use the module, install FreeCAD and create a link from it's module directory
 
 ```bash
 sudo apt-get install freecad
-mkdir ~/.FreeCAD/Mod
-ln -s /your-ef-dir/freecad/ ~/.FreeCAD/Mod/ef
+mkdir -p ~/.FreeCAD/Mod
+ln -s your-ef-dir/freecad/ ~/.FreeCAD/Mod/ef
 ```
 
 4) Paraview support.
@@ -61,7 +61,8 @@ Ef distribution.
 
 ```bash
 sudo apt-get install paraview
-ln -s /your-ef-dir/paraview/ef.py ~/.config/ParaView/Macros/ef.py
+mkdir -p ~/.config/ParaView/Macros
+ln -s your-ef-dir/paraview/ef.py ~/.config/ParaView/Macros/ef.py
 ```
 
 ### Note on Installation on HPC Clusters
