@@ -49,6 +49,7 @@ To use the module, install FreeCAD and create a link from it's module directory
 
 ```bash
 sudo apt-get install freecad
+mkdir ~/.FreeCAD/Mod
 ln -s /your-ef-dir/freecad/ ~/.FreeCAD/Mod/ef
 ```
 
