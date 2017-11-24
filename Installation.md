@@ -4,27 +4,27 @@
 On Debian GNU/Linux:
 
 ```bash
-    sudo apt-get install build-essential
-    sudo apt-get install git-core
+sudo apt-get install build-essential
+sudo apt-get install git-core
 ```
 
 2) Install dependencies( boost, petsc, hdf5 ). Make sure to install *-dev packages, since they contain header files necessary for compilation:
 
 ```bash
-    sudo apt-get install libboost-all-dev petsc-dev libhdf5-dev
+sudo apt-get install libboost-all-dev petsc-dev libhdf5-dev
 ```
 
 3) Obtain the sources:
 
 ```bash
-    git clone https://github.com/epicf/ef your-ef-dir
+git clone https://github.com/epicf/ef your-ef-dir
 ```
 
 4) Compile:
 
 ```bash
-    cd your-ef-dir 
-    make 
+cd your-ef-dir 
+make 
 ```
 
 ### Optional Dependencies
@@ -32,14 +32,14 @@ On Debian GNU/Linux:
 1) [Hdftools](https://www.hdfgroup.org/HDF5/Tutor/cmdtools.html) and [hdfview](https://www.hdfgroup.org/HDF5/Tutor/hdfview.html) are helpfull in order to examine output *.h5 files. Hdftools are console, hdfview is graphical.
 
 ```bash
-    sudo apt-get install hdf5-tools hdfview
+sudo apt-get install hdf5-tools hdfview
 ```
 
 2) While there are many tools to work with hdf5 files, examples in the repositories
 use python and [h5py](http://www.h5py.org/) library. Apart from it, python3, numpy and matplotlib are necessary.
 
 ```bash
-    sudo apt-get install python3 python3-h5py python3-numpy python3-matplotlib
+sudo apt-get install python3 python3-h5py python3-numpy python3-matplotlib
 ```
 
 3) Ef comes with experimental [FreeCAD](https://www.freecadweb.org/) module to simplify preparation of config files. 
@@ -48,8 +48,8 @@ To use the module, install FreeCAD and create a link from it's module directory
 (typically, `~/.FreeCAD/Mod`), to `freecad` folder in the Ef distribution.
 
 ```bash
-    sudo apt-get install freecad
-    ln -s /your-ef-dir/freecad/ ~/.FreeCAD/Mod/ef
+sudo apt-get install freecad
+ln -s /your-ef-dir/freecad/ ~/.FreeCAD/Mod/ef
 ```
 
 4) Paraview support.
@@ -59,8 +59,8 @@ Install Paraview and create a link from Paraview macros directory to 'paraview/e
 Ef distribution.
 
 ```bash
-    sudo apt-get install paraview
-    ln -s /your-ef-dir/paraview/ef.py ~/.config/ParaView/Macros/ef.py
+sudo apt-get install paraview
+ln -s /your-ef-dir/paraview/ef.py ~/.config/ParaView/Macros/ef.py
 ```
 
 ### Note on Installation on HPC Clusters
@@ -75,5 +75,5 @@ Before running the program, you have to ensure that libraries you installed are 
 This requires exporting them each time you log in into system:
 
 ```bash    
-    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:${HOME}/petsc/opt/lib/
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:${HOME}/petsc/opt/lib/
 ```
