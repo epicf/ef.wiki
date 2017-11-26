@@ -33,7 +33,8 @@ output_filename_prefix = example_
 output_filename_suffix = .h5
 ```
 
-It is possible to add several types of particle source. It depends from geometry of region where particle will be appear.
+It is possible to add several particle sources. 
+Different geometries are supported.
 
 ```ini
 [Particle_source_cylinder.cathode_emitter]
@@ -70,7 +71,8 @@ charge = -2.398e-08
 mass = 4.89e-26
 ```
 
-Different kind of geometric model with potential is available in simulation region. Such as cylinder, tube, box and sphere:
+It is possible to add inner regions that absorb particles on collisions and act as conductors
+under potential. Several geometrical primitives are supported: cylinder, tube, box and sphere.
 
 ```ini
 [Inner_region_cylinder.cylinder]
