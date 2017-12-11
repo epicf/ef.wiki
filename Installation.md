@@ -71,7 +71,7 @@ sudo pacman -Sy git boost hdf5-openmpi wget python2 python-h5py-openmpi
 git clone http://github.com/noooway/ef
 cd ef
 git checkout master-arch-install
-
+sh arch_install_petsc.sh
 ```
 
 
