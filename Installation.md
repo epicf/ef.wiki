@@ -67,7 +67,11 @@ ln -s your-ef-dir/paraview/ef.py ~/.config/ParaView/Macros/ef.py
 
 ### Arch Linux Installation
 ```sh
-sudo pacman -S git boost hdf5-openmpi wget python2 python-h5py-openmpi
+sudo pacman -Sy git boost hdf5-openmpi wget python2 python-h5py-openmpi
+git clone http://github.com/noooway/ef
+cd ef
+git checkout master-arch-install
+
 ```
 
 
