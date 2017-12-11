@@ -65,6 +65,12 @@ mkdir -p ~/.config/ParaView/Macros
 ln -s your-ef-dir/paraview/ef.py ~/.config/ParaView/Macros/ef.py
 ```
 
+### Arch Linux Installation
+```sh
+sudo pacman -S git boost hdf5-openmpi wget python2 python-h5py-openmpi
+```
+
+
 ### Note on Installation on HPC Clusters
 
 Some libraries might be missing in the system.
