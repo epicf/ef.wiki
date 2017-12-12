@@ -68,9 +68,9 @@ ln -s your-ef-dir/paraview/ef.py ~/.config/ParaView/Macros/ef.py
 ### Arch Linux Installation
 ```sh
 sudo pacman -Sy git boost hdf5-openmpi wget python2 python-h5py-openmpi
-git clone http://github.com/noooway/ef
+git clone http://github.com/epicf/ef
 cd ef
-git checkout master-arch-install
+git checkout master-arch-install # or `git checkout dev-arch-install` 
 sh arch_install_petsc.sh # install PETSc into your-ef-dir/lib/
 make
 ```
