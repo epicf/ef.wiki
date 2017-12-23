@@ -1,7 +1,16 @@
 In this example we consider an evolution of a beam with rectangular cross section propagating in free space.
 Such beams are sometimes called ribbon beams. 
 
-![](https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d.png?raw=true)
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d.png" width="500"/>
+</p>
+
+To run the example:
+```bash
+cd your-ef-dir
+cd examples/ribbon_beam_contour
+sh run_example.sh
+```
 
 Suppose there is a beam with rectangular cross section in the x-y plane, propagating along the z-axis.
 It's "height" (dimension along the y-axis) is much greater than it's "width" (dimension along the x-axis).
