@@ -1,4 +1,6 @@
-Minimal options in config file. If it will be run, you get hdf5 file with empty mesh grid. # uses for comments.
+Minimal working config file. It defines a domain without particles.
+If you run the program with it, you'll get an hdf5 file with empty spatial mesh. 
+`#` is used for comments.
 
 ```ini
 [Time grid]
