@@ -5,11 +5,9 @@ beam propagating in free space is checked.
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/axially_symmetric_beam_contour/beam_3d.png" width="500"/>
 </p>
 
-To run the example:
 ```bash
-cd your-ef-dir
-cd examples/axially_symmetric_beam_contour
-sh run_example.sh
+# To run the example:
+cd your-ef-dir; cd examples/axially_symmetric_beam_contour; sh run_example.sh
 ```
 
 Suppose there is an axially symmetric charged particles beam propagating
