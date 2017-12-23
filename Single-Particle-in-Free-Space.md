@@ -6,8 +6,8 @@ it is a good way to become familiar with how the program works.
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_free_space/3d.png" width="500"/>
 </p>
 
-To run the example:
 ```bash
+# To run the example:
 cd your-ef-dir; cd examples/single_particle_in_free_space; sh run_example.sh
 ```
 
