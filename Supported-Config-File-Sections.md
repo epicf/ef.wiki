@@ -1,6 +1,6 @@
 Minimal working config file. It defines a domain without particles.
 If you run the program with it, you'll get an hdf5 file with empty spatial mesh. 
-`#` is used for comments.
+It is `ini`-format with `#` for comments.
 
 ```ini
 [Time grid]
