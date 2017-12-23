@@ -6,9 +6,7 @@ Consider cylindrical beam in drift tube. Potential decreases from the wall to th
 
 To run the example:
 ```bash
-cd your-ef-dir
-cd examples/potential_well
-sh run_example.sh
+cd your-ef-dir; cd examples/potential_well; sh run_example.sh
 ```
 
 Poisson equations for this case:
