@@ -8,9 +8,7 @@ it is a good way to become familiar with how the program works.
 
 To run the example:
 ```bash
-cd your-ef-dir
-cd examples/single_particle_in_free_space
-sh run_example.sh
+cd your-ef-dir; cd examples/single_particle_in_free_space; sh run_example.sh
 ```
 
 In absence of external forces, a body moves in straight line with constant velocity
