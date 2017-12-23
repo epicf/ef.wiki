@@ -6,6 +6,13 @@ it is a good way to become familiar with how the program works.
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_free_space/3d.png" width="500"/>
 </p>
 
+To run the example:
+```bash
+cd your-ef-dir
+cd examples/single_particle_in_free_space
+sh run_example.sh
+```
+
 In absence of external forces, a body moves in straight line with constant velocity
 
 ![](http://mathurl.com/hk7w4d6.png)
