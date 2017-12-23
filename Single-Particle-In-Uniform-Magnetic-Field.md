@@ -5,11 +5,9 @@ moving in a uniform magnetic field with results of a numerical simulation.
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/3d.png" width="500"/>
 </p>
 
-To run the example:
 ```bash
-cd your-ef-dir
-cd examples/single_particle_in_magnetic_field
-sh run_example.sh
+# To run the example:
+cd your-ef-dir; cd examples/single_particle_in_magnetic_field; sh run_example.sh
 ```
 
 A charged particle moves in uniform magnetic field in circular trajectory. 
