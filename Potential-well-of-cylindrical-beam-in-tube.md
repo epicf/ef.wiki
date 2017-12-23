@@ -4,6 +4,13 @@ Consider cylindrical beam in drift tube. Potential decreases from the wall to th
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/potential_well_of_beam_in_tube/plot.png" width="300"/>
 </p>
 
+To run the example:
+```bash
+cd your-ef-dir
+cd examples/potential_well
+sh run_example.sh
+```
+
 Poisson equations for this case:
 
 ![](https://github.com/epicf/ef/blob/dev/doc/figs/potential_well_of_beam_in_tube/formula_1.png)
