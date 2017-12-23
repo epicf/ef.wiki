@@ -5,11 +5,9 @@ Such beams are sometimes called ribbon beams.
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d.png" width="500"/>
 </p>
 
-To run the example:
 ```bash
-cd your-ef-dir
-cd examples/ribbon_beam_contour
-sh run_example.sh
+# To run the example:
+cd your-ef-dir; cd examples/ribbon_beam_contour; sh run_example.sh
 ```
 
 Suppose there is a beam with rectangular cross section in the x-y plane, propagating along the z-axis.
