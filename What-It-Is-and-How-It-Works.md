@@ -4,6 +4,8 @@ Ef is particle dynamics simulation software. It's task is to trace evolution of
 large number of charged particles, such as electrons and ions, 
 under action of external electromagnetic fields, taking particle-particle interaction into account. 
 
+_[img: typical device schematics]_
+
 The key elements of the problem are following:
 1) Particles. Each particle is represented by it's position, momentum, charge and mass. 
 2) Particle sources. Particles do not appear out of nowhere. Typically they are emitted from cathode,
