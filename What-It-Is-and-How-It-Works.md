@@ -5,7 +5,7 @@ large number of charged particles, such as electrons and ions,
 under action of external electromagnetic fields, taking particle-particle interaction into account. 
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/pic_intro/device.png"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/pic_intro/device.png" width="500"/>
 <br>
 1 - cathode, 2 - focusing electrodes that generate static electric field <b>E</b>, 3 - beam region, 4 - guiding system,
 typically employing static magnetic field <b>B</b>, 5 - extraction region. 
