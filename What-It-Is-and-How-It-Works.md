@@ -5,7 +5,7 @@ large number of charged particles, such as electrons and ions,
 under action of external electromagnetic fields, taking particle-particle interaction into account. 
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/pic_intro/device.png" width="500"/>
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/pic_intro/device.png"/>
 </p>
 
 The key elements of the problem are following:
