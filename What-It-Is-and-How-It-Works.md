@@ -58,15 +58,15 @@ Finally, when electric field acting on particle is obtained, it is possible to e
 
 Basic workflow goes like this:
 
-1. Create a config file describing your experiment [screens?, code?].
-2. Feed it to 'ef' to perform simulation.[screens?, command? ]
+1. Create a config file describing your experiment.
+2. Feed it to `ef` to perform simulation.
 3. Process output files.
 
-Config file is just a plain-text .ini file.
+Config file is just a plain-text `.ini` file.
 In simple cases it can be created with any text editor.
-For more complex geometries, it can be generated with help of FreeCAD plugin.
+For more complex geometries, it can be generated with help of the FreeCAD plugin.
 
-After config is prepared, starting the simulation is straightforward: issue the command like
+After config is prepared, starting the simulation is straightforward: issue a command like
 
 ```bash
     ./ef.out test.conf
@@ -74,9 +74,9 @@ After config is prepared, starting the simulation is straightforward: issue the 
 
 In standard output stream some information about simulation progress will be displayed. 
 
-After the simulation is finished, a number of *.h5 files will emerge in the output directory.
+After the simulation is finished, a number of `*.h5` files will emerge in the output directory.
 Each file contains particles' position and momenta at different time step, as well as 
-other supplemental information. An .h5 is [hdf5 format](https://www.hdfgroup.org/HDF5/). 
+other supplemental information. `.h5` is [hdf5 format](https://www.hdfgroup.org/HDF5/). 
 Most languages and other tools used in scientific computing have a library to work with this format.
 Extracting relevant information from one or several files, it is possible to postprocess, plot, 
 and analyze it.
