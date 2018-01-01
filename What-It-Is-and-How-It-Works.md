@@ -88,6 +88,8 @@ and analyze it.
 
 ### Mathematical Model Description:
 
+**1. Time integration**
+
 For time integration, [Boris](https://en.wikipedia.org/wiki/Particle-in-cell#The_particle_mover) 
 scheme is used
 
@@ -122,13 +124,14 @@ using algebraic manipulations or geometric considerations:
 
 The Boris algorithm is notable for it's [excellent long term accuracy](http://aip.scitation.org/doi/abs/10.1063/1.4818428?journalCode=php).
 
-Previously, [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog_integration) has been used:
 
+<!---
+Previously, [leapfrog integration scheme](https://en.wikipedia.org/wiki/Leapfrog_integration) has been used
    ![](http://mathurl.com/ztqenbq.png)
+It gives inadequate results in the presence of magnetic fields.
+-->
 
-
-2) Electrostatic PIC  
-2.1) Particle-mesh  
+**2. Electrostatic PIC**
 
 On each time step, Poisson equation is solved
 
@@ -137,8 +140,18 @@ On each time step, Poisson equation is solved
 \Delta \phi = -4 \pi \rho
 -->
 
+It is discretized using finite difference scheme:
 
-3) External fields
 
-4) Fields from electrodes
+2.1) Particle-mesh  
 
+
+
+
+**3. External fields**
+
+
+
+**4. Fields from electrodes**
+
+Fields from electrodes are currently computed on the same mesh as PIC. 
