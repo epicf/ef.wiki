@@ -1,27 +1,65 @@
-### Local Installation
+### Obtain the Repository
 
-1) Install git and development tools ( compilers, make, etc... )
-On Debian GNU/Linux:
+Currently it is possible to use the program either by compiling from source or by using Docker image. 
+In both cases it is recommended to obtain the repository first, since it contains example config files and postprocessing scripts:
 
+1. Install `git`. On Debian GNU/Linux:
 ```bash
-sudo apt-get install build-essential
 sudo apt-get install git-core
 ```
 
-2) Install dependencies( boost, petsc, hdf5 ). Make sure to install *-dev packages, since they contain header files necessary for compilation:
-
-```bash
-sudo apt-get install libboost-all-dev petsc-dev libhdf5-dev
-```
-
-3) Obtain the sources:
-
+2. Clone the repository to your local computer:
 ```bash
 git clone https://github.com/epicf/ef your-ef-dir
 ```
 
-4) Compile:
+### Docker
 
+The simplest way to try the program is to use [Docker](https://www.docker.com/). 
+Docker allows to package a program and part of the operating system environment necessary to run it into a self-contained "image". On any other machine where Docker is installed, it is possible to download the image and run it in isolated environment. In some sense, the concept is similar to virtual machines, but more lightweight.  
+
+1) Install Docker:
+
+```bash
+sudo apt-get install docker.io
+```
+
+It might be necessary to add your usual user to the `docker` group:
+```bash
+sudo usermod -aG docker $USER
+```
+
+2) Pull one of the `Ef` images from [Docker Hub](https://hub.docker.com/u/epicf/dashboard/):
+```bash
+docker pull epicf/ef:dev
+```
+
+3) To run the program with given config use the following command:
+```bash
+cd your-folder-with-config
+docker run -v ${PWD}:/app/run your-image-name your-config.conf
+```
+for example:
+```bash
+cd your-ef-dir/examples/single_particle_in_magnetic_field
+docker run -v ${PWD}:/app/run epicf/ef:dev single_particle_in_magnetic_field.conf
+```
+
+Note on `-v ${PWD}:/app/run`: by default, docker images are run in isolated environments and are not allowed to modify host system in any way. `-v ${PWD}:/app/run` mounts you current working directory (after `cd your-folder-with-config` command it should be the directory with your config file) to the `/app/run` directory of the image, so that when files are written to `/app/run` inside the image those files are visible in the `${PWD}` of the host.
+
+### Compile from Source
+
+1) Install git and development tools ( compilers, make, etc... ):
+```bash
+sudo apt-get install build-essential
+```
+
+2) Install dependencies( boost, petsc, hdf5 ). Make sure to install *-dev packages, since they contain header files necessary for compilation:
+```bash
+sudo apt-get install libboost-all-dev petsc-dev libhdf5-dev
+```
+
+3) Compile:
 ```bash
 cd your-ef-dir 
 make 
