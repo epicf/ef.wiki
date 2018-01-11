@@ -4,7 +4,7 @@ It is `ini`-format with `#` for comments.
 
 ```ini
 [Time grid]
-total_time = 1.0e-9
+total_time = 1.0e-8
 time_step_size = 1.0e-9
 time_save_step = 1.0e-9
 
