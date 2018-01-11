@@ -135,8 +135,14 @@ On each time step, Poisson equation is solved
 \Delta \phi = -4 \pi \rho
 -->
 
-It is discretized using finite difference scheme:
+It is discretized using finite difference scheme (*todo: add indices*):
 
+![](http://mathurl.com/ybf7a5wn.png)
+<!---
+\frac{ \phi - 2 \phi + \phi }{ \Delta x^2} +  
+\frac{ \phi - 2 \phi + \phi }{ \Delta y^2} +  
+\frac{ \phi - 2 \phi + \phi }{ \Delta z^2} = -4 \pi \rho
+-->
 
 2.1) Particle-mesh  
 
