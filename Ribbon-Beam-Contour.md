@@ -2,7 +2,8 @@ In this example we consider an evolution of a beam with rectangular cross sectio
 Such beams are sometimes called ribbon beams. 
 
 <p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d.png" width="500"/>
+<!-- <img src="https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d.png" width="500"/> -->
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_contour/Beam_3d_paraview.png" width="500"/>
 </p>
 
 ```bash
