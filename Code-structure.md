@@ -1,6 +1,6 @@
 _todo: rewrite this page into readable form_
 
-As has been said in [the problem description](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#the-problem-of-charged-particles-dynamics-simulation), the main components of each simulation task are: particles, 
+As has been said in [the problem description](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#the-problem-of-charged-particles-dynamics-simulation), the typical components of each simulation task are: particles, 
 particle sources, device geometry, and external static or quasistatic electromagnetic fields. Besides, we have to specify simulation volume and time interval. Apart from that, there and various parameters specific for particle-in-cell method, such as a number of nodes in spatial mesh to compute particles' fields, algorithm to solve Poisson equation, and so on.
 
 The code structure tries to follow the problem description, and for each type of object found in 
