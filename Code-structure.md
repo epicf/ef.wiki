@@ -7,7 +7,7 @@ The code structure tries to follow the problem description, and for each typical
 problem statement there is usually a corresponding data structure that represents it in the code. 
 Thus there are classes that model individual particles (Particle), particle sources (ParticleSourceBox, ParticleSourceCylinder, etc), time interval and time step (Time_grid) and so on. 
 
-From a high-level perspective the code reads config file, initializes all necessary objects and starts time-evolution algorithm. Occasionally it saves the state of the simulation on the hard disk. 
+From a high-level perspective the code reads config file, uses it to initialize all necessary objects and starts time-evolution algorithm. Occasionally it saves the state of the simulation on the hard disk. 
 
 During the run, the instances of the particle sources, time grid and other classes are stored in the object of class Domain, which is supposed to contain all the information necessary for simulation. Time evolution algorithm is defined as a method of this class.
 
