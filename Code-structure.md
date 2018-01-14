@@ -5,7 +5,7 @@ particle sources, device geometry, and external static or quasistatic electromag
 
 The code structure tries to follow the problem description, and for each typical object found in 
 problem statement there is usually a corresponding data structure that represents it in the code. 
-Thus there are classes that model individual particles (Particle), particle sources (ParticleSourceBox, ParticleSourceCylinder, etc), time parameters (Time_grid) and so on. 
+Thus there are classes that model individual particles (Particle), particle sources (ParticleSourceBox, ParticleSourceCylinder, etc), time interval and time step (Time_grid) and so on. 
 
 From a high-level perspective the code reads config file, initializes all necessary objects and starts time-evolution algorithm. Occasionally it saves the state of the simulation on the hard disk. 
 
