@@ -24,4 +24,4 @@ Other
     * [Child-Langmuir Law for Planar Diode](https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode)
     * [FreeCAD and ParaView](https://github.com/epicf/ef/wiki/Freecad-and-Paraview)
 * [Code structure](https://github.com/epicf/ef/wiki/Code-structure)
-  * [Supported Config File Sections](https://github.com/epicf/ef/wiki/Supported-Config-File-Sections)
+* [Supported Config File Sections](https://github.com/epicf/ef/wiki/Supported-Config-File-Sections)
