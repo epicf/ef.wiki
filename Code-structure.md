@@ -7,6 +7,8 @@ The code structure tries to follow the problem description, and for each type of
 problem statement there is usually a corresponding data structure that represents it in the code. 
 Thus there are classes that represent individual particles (Particle), particle sources (ParticleSourceBox, ParticleSourceCylinder, etc), time parameters (Time_grid) and so on. 
 
+During the simulation, the instances of these classes are stored in the object of class Domain. 
+In the methods of this class actual time evolution algorithm is defined. 
 
 
 ### The `Domain` Class
