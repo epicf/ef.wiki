@@ -1,5 +1,5 @@
 List of examples:
- 
+
 Single Particle  
 * [Single Particle in Free Space](https://github.com/epicf/ef/wiki/Single-Particle-in-Free-Space)
 * [Single Particle In Uniform Magnetic Field](https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field)
@@ -22,6 +22,11 @@ Ideas for other examples:
 * Elliptical beam evolution. (Essential!!!).
 * Circular beam envelope for laminar beam in free space with self-fields ignored [Reiser, eq. 3.162].
 * Laminar beam with uniform circular particle density propagating in free space, with action of self-fields included [Reiser, sec 4.2]. Possible to check radial potential distribution (eq. 4.13), laminar beam envelope (4.26 - 4.40), ... . 
+
+Preprints and Published Works 
+* _Ef: Software for Nonrelativistic Beam Simulation by Particle-in-Cell Algorithm_ ([preprint](https://www.overleaf.com/read/jcjdhcqbtkty)),  
+proceedings of [21st International Scientific Conference of Young Scientists and Specialists of JINR (AYSS-2017)](http://www.jinr.ru/posts/21st-international-scientific-conference-of-young-scientists-and-specialists-of-jinr-ayss-2017/)  
+
 
 References:
 * [Reiser]: M. Reiser, Theory and Design of Charged Particle Beams, 2nd ed. 
