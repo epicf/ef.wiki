@@ -18,7 +18,7 @@ z(t) = v t,
 The meaning of the parameters is the same as in [Ribbon Beam Contour example](https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour): `I_0` is linear current density of the beam along the y-axis (i.e. full beam current `I` 
 divided by beam "height"), `\epsilon_0` is vacuum permittivity, `v` is speed along the z-axis, `x_0` and `z_0` specify it's initial position, `B = B_z` is magnetic field amplitude, and `omega_g` is gyration frequency.
 Derivation of this equation can be found in supplementary
-[jupyter notebook](https://github.com/epicf/ef/blob/ribbon_beam_in_uniform_mgn_field/examples/ribbon_beam_in_magnetic_field_contour/Ribbon%20Beam%20Contour%20in%20Uniform%20Magnetic%20Field.ipynb).
+[jupyter notebook](https://github.com/epicf/ef/blob/dev/examples/ribbon_beam_in_magnetic_field_contour/Ribbon%20Beam%20Contour%20in%20Uniform%20Magnetic%20Field.ipynb).
 
 Numerical results can be compared with analytical predictions using the same procedure as in the field-free case.
 
