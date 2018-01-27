@@ -50,7 +50,7 @@ After the simulation, X-Z coordinates of the particles are plotted.
 <img src="https://raw.githubusercontent.com/epicf/ef/dev/doc/figs/ribbon_beam_contour/countour_beam.png" width="500"/>
 </p>
 
-**Nonzero beam beam convergence angle**
+**Nonzero beam convergence angle**
 
 For nonzero initial beam convergence angle, trajectory of the electron on the x-axis edge of the beam
 is given by the following expression:
