@@ -1,4 +1,4 @@
-_todo: update and rewrite_
+_todo: update and rewrite; use uniform electric field instead of boundary conditions_
 
 In this example, exact analytical trajectory of a charged particle moving in a uniform electric field is compared with results of numerical simulation. 
 
