@@ -1,8 +1,6 @@
 In this example, dynamics of a ribbon beam in uniform magnetic field is analyzed and 
 analytical prediction for it's envelope is compared with numerical simulations.
 
-_[intro figure]_
-
 In the case of ribbon beam propagating along the uniform magnetic field, trajectory of the electron on the edge of the beam is given by the following equation (in SI units):
 
 ![](http://mathurl.com/ycyf42f6.png)
