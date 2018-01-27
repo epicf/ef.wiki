@@ -1,5 +1,5 @@
 Dynamics of a single particle in free space is the simplest kind of simulation.
-It allows to check some basic functionality of the program, and, besides,
+It allows to check basic functionality of the program, and, besides,
 it is a good way to become familiar with how the program works.
 
 <p align="center">
