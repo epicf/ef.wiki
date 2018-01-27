@@ -12,6 +12,13 @@ Ef is a software for simulation of charged particles dynamics. It's primary area
 
 <p align="center">
 <br>
+<a href="https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field"><img src="https://github.com/epicf/ef/raw/dev/doc/figs/ribbon_beam_in_magnetic_field_contour/mgn_field_ribbon_contour.png" width="300"/></a>
+<br>
+<a href="https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field">Ribbon beam in uniform magnetic field</a>
+</p>
+
+<p align="center">
+<br>
 <a href="https://github.com/epicf/ef/wiki/Potential-well-of-cylindrical-beam-in-tube"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/potential_well_of_beam_in_tube/potential.png" width="300"/></a>
 <a href="https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/diode_VC.png" width="300"/></a>
 <br>
