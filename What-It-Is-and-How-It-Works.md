@@ -85,7 +85,7 @@ After config is prepared, starting the simulation is straightforward: issue a co
     ./ef.out test.conf
 ```
 
-In standard output stream some information about simulation progress will be displayed. 
+In the standard output stream some information about simulation progress will be displayed. 
 
 After the simulation is finished, a number of `*.h5` files will emerge in the output directory.
 Each file contains particles' position and momenta at different time step, as well as 
