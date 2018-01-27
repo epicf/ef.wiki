@@ -56,11 +56,16 @@ Image source: https://www.particleincell.com/2010/es-pic-method/
 After charge density at each node of the mesh is computed, potential values at the nodes can be calculated by solving Poisson's equation.
 Numerically evaluating a gradient of the potential, electric fields can be obtained.
 
+_todo: insert image_
+
 With values of electric field at each node known, it is necessary to interpolate these values back to particles' positions to obtain forces, acting on particles. 
 Particle-mesh interpolation function is invoked here for the second time.
 
+_todo: insert image_
+
 Finally, when electric field acting on particle is obtained, it is possible to evaluate force on the particle and update it's position and momentum accordingly.
 
+_todo: insert image_
 
 ### Simulation Workflow
 
