@@ -22,6 +22,10 @@ Numerical results can be compared with analytical predictions using the same pro
 
 Simulation parameters are following: total simulation time is `5 [ns]`, time step is `5 * 10^{-12} [s]`. Beam current is `0.008 [A]`, particles’ speed corresponds to `1 [keV]` energy. `500` new macroparticles are added each time step. Magnetic field is `B = 0.02 [T]`.
 
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/ribbon_beam_in_magnetic_field_contour/mgn_field_ribbon_contour.png" width="500"/>
+</p>
+
 
 _todo: insert several figures for different values of magnetic field._ 
 _The beam envelope behavior for several values of the magnetic field can be seen on the following figures..._ 
