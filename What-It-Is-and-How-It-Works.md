@@ -45,6 +45,14 @@ Electric charge density at each node `rho` is calculated by summing contribution
 In the simplest case particle contributes charge only to the nearest nodes, i.e. to the nodes of it's embedding cell.
 Particle's charge is distributed between these nodes proportionally to distance between each of the nodes and the particle: the closer the node, the bigger the contribution.
 
+<p align="center">
+<img src="https://www.particleincell.com/wp-content/uploads/2010/11/pic_interpolation.png" width="300"/>
+<br>
+Image source: https://www.particleincell.com/2010/es-pic-method/
+<br>
+<em>todo: redraw</em>
+</p>
+
 After charge density at each node of the mesh is computed, potential values at the nodes can be calculated by solving Poisson's equation.
 Numerically evaluating a gradient of the potential, electric fields can be obtained.
 
