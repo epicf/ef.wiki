@@ -29,7 +29,7 @@ It might be necessary to add your usual user to the `docker` group:
 sudo usermod -aG docker $USER
 ```
 
-2) Pull one of the `Ef` images from [Docker Hub](https://hub.docker.com/u/epicf/dashboard/):
+2) Pull one of the `Ef` images from [Docker Hub](https://hub.docker.com/r/epicf/ef/):
 ```bash
 docker pull epicf/ef:dev
 ```
