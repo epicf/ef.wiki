@@ -8,9 +8,7 @@ In both cases it is recommended to install `git` to work with repositories:
 sudo apt-get install git-core
 ```
 
-
-
-### Docker
+### Python
 
 The simplest way to try the program is to use [Python version](https://github.com/epicf/ef_python).
 It works slower than C++, but much easier to install.   
