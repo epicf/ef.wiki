@@ -1,4 +1,4 @@
-### Obtain the Repository
+### Git
 
 Currently it is possible to use either Python of C++ version of the program. 
 In both cases it is recommended to install `git` to work with repositories:
