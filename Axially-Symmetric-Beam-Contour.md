@@ -27,8 +27,8 @@ of the beam can be described by the following expressions:
 \end{gather*}
 -->
 
-where `u` is a parameter, `v` is a speed of the particles along the `z` axis,
-`r(0)` is an initial radius and `I` is a full current of the beam.
+where `u` is a parameter, `v` is speed of particles along the `z` axis,
+`r(0)` is initial radius and `I` is full current of the beam.
 Derivation of these relations can be found below.
 
 These equations define a contour of the beam `r(z)`. It is possible to perform 
