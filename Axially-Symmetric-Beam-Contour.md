@@ -12,8 +12,8 @@ cd your-ef-dir; cd examples/axially_symmetric_beam_contour; sh run_example.sh
 
 Suppose there is an axially symmetric charged particles beam propagating
 in free space.
-Under paraxial approximation, trajectory of a particle on the edge 
-of the beam is given by the following expressions:
+Under certain set of approximations, trajectory of a particle on the edge 
+of the beam can be described by the following expressions:
 
 ![](http://mathurl.com/y7dt7wdq.png)
 <!---
