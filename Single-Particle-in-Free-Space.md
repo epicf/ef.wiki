@@ -199,13 +199,13 @@ time points as the numerical one:
 def eval_an_trajectory_at_num_time_points( num_trajectory ):
     global particle_mass
     particle_mass, x0, y0, z0, px0, py0, pz0 =  get_mass_and_initial_pos_and_mom()
-
+    #
     an_trajectory = np.empty_like( num_trajectory )
     for i, t in enumerate( num_trajectory['t'] ):
         x, y, z = coords( particle_mass, t, x0, y0, z0, px0, py0, pz0 )
         px, py, pz = momenta( t, px0, py0, pz0 )
         an_trajectory[i] = ( t, x, y ,z, px, py, pz )
-
+    #
     return( an_trajectory )
 ```
 
