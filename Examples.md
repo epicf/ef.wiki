@@ -23,12 +23,6 @@ Ideas for other examples:
 * Circular beam envelope for laminar beam in free space with self-fields ignored [Reiser, eq. 3.162].
 * Laminar beam with uniform circular particle density propagating in free space, with action of self-fields included [Reiser, sec 4.2]. Possible to check radial potential distribution (eq. 4.13), laminar beam envelope (4.26 - 4.40), ... . 
 
-Preprints and Published Works 
-* _Ef: Software for Nonrelativistic Beam Simulation by Particle-in-Cell Algorithm_ ([preprint](https://www.overleaf.com/read/jcjdhcqbtkty)),  
-EPJ Web of Conferences [Volume 177, 18 April 2018, Article number 0700221st](https://www.scopus.com/record/display.uri?eid=2-s2.0-85046770158&doi=10.1051%2fepjconf%2f201817707002&origin=inward&txGid=2c6455dade2feefa8fed1c71b6dd1a37)  
-Proceedings of [21st International Scientific Conference of Young Scientists and Specialists of JINR (AYSS-2017)](http://www.jinr.ru/posts/21st-international-scientific-conference-of-young-scientists-and-specialists-of-jinr-ayss-2017/)  
-* _Off-Axis Ions Extraction Simulation in Tubular Electron String Ion Source (TESIS)_ ([preprint](https://www.overleaf.com/16049793rpfpcgdqbjyx#/61281093/))
-
 References:
 * [Reiser]: M. Reiser, Theory and Design of Charged Particle Beams, 2nd ed. 
 * [Alyamovsky]: И.В. Алямовский, Электронные пучки и электронные пушки.
