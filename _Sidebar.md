@@ -7,6 +7,7 @@
     * [Intuitive Introduction to Particle-in-Cell Method](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#intuitive-introduction-to-particle-in-cell-method)
     * [Simulation Workflow](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#simulation-workflow)
     * [Mathematical Model](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#mathematical-model-description)
+* [Preprints and Published Works](https://github.com/epicf/ef/wiki/Preprints-and-Published-Works)
 * [Installation](https://github.com/epicf/ef/wiki/Installation)
 * [Examples](https://github.com/epicf/ef/wiki/Examples)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Single Particle  
