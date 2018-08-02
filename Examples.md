@@ -26,7 +26,7 @@ Ideas for other examples:
 Preprints and Published Works 
 * _Ef: Software for Nonrelativistic Beam Simulation by Particle-in-Cell Algorithm_ ([preprint](https://www.overleaf.com/read/jcjdhcqbtkty)),  
 proceedings of [21st International Scientific Conference of Young Scientists and Specialists of JINR (AYSS-2017)](http://www.jinr.ru/posts/21st-international-scientific-conference-of-young-scientists-and-specialists-of-jinr-ayss-2017/)  
-
+* _Off-Axis Ions Extraction Simulation in Tubular Electron String Ion Source (TESIS)_ ([preprint](https://www.overleaf.com/16049793rpfpcgdqbjyx#/61281093/))
 
 References:
 * [Reiser]: M. Reiser, Theory and Design of Charged Particle Beams, 2nd ed. 
