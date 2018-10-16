@@ -2,7 +2,7 @@ Ef is a software for simulation of charged particles dynamics. It's primary area
 
 <p align="center">
 <a href="https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/3d.png" width="400"/></a>
-<a href="https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour"><img src="https://raw.githubusercontent.com/epicf/ef/dev/doc/figs/ribbon_beam_contour/countour_beam.png" width="400"/>
+<a href="https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour"><img src="https://raw.githubusercontent.com/epicf/ef/dev/doc/figs/ribbon_beam_contour/countour_beam.png" width="300"/>
 </a>
 <br>
 <a href="https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field">Single particle in uniform magnetic field;</a>
@@ -13,7 +13,7 @@ Ef is a software for simulation of charged particles dynamics. It's primary area
 <p align="center">
 <br>
 <a href="https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field"><img src="https://github.com/epicf/ef/raw/dev/doc/figs/ribbon_beam_in_magnetic_field_contour/mgn_field_ribbon_contour.png" width="300"/>
-<a href="https://github.com/epicf/ef/wiki/Potential-well-of-cylindrical-beam-in-tube"><img src="https://github.com/epicf/ef/raw/dev/doc/figs/potential_well_of_beam_in_tube/potential.png" width="250"/>
+<a href="https://github.com/epicf/ef/wiki/Potential-well-of-cylindrical-beam-in-tube"><img src="https://github.com/epicf/ef/raw/dev/doc/figs/potential_well_of_beam_in_tube/potential.png" width="400"/>
 </a>
 <br>
 <a href="https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field">Ribbon beam in uniform magnetic field</a>
