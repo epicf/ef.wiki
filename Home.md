@@ -17,15 +17,7 @@ Ef is a software for simulation of charged particles dynamics. It's primary area
 <a href="https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field">Ribbon beam in uniform magnetic field</a>
 </p>
 
-<p align="center">
-<br>
-<a href="https://github.com/epicf/ef/wiki/Potential-well-of-cylindrical-beam-in-tube"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/potential_well_of_beam_in_tube/potential.png" width="300"/></a>
-<a href="https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/ex5_diode_childs_law/diode_VC.png" width="300"/></a>
-<br>
-<a href="https://github.com/epicf/ef/wiki/Potential-well-of-cylindrical-beam-in-tube">Potential of electron beam inside conducting tube;</a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/epicf/ef/wiki/Child-Langmuir-Law-for-Planar-Diode">Volt-Ampere characteristic of a planar diode</a>
-</p>
+
 
 Ef focuses on nonrelativistic energies.
 Particular emphasis is placed on low-energy beams, such that can be found in ion sources and electron guns.
