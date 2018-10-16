@@ -17,6 +17,8 @@ Ef is a software for simulation of charged particles dynamics. It's primary area
 </a>
 <br>
 <a href="https://github.com/epicf/ef/wiki/Contour-of-Ribbon-Beam-In-Uniform-Magnetic-Field">Ribbon beam in uniform magnetic field</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour">Widening of a ribbon beam during the propagation</a>
 </p>
 
 
