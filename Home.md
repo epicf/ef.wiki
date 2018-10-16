@@ -2,7 +2,7 @@ Ef is a software for simulation of charged particles dynamics. It's primary area
 
 <p align="center">
 <a href="https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field"><img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_magnetic_field/3d.png" width="400"/></a>
-<a href="https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour"><img src="https://raw.githubusercontent.com/epicf/ef/dev/doc/figs/ribbon_beam_contour/countour_beam.png" width="250"/>
+<a href="https://github.com/epicf/ef/wiki/Ribbon-Beam-Contour"><img src="https://raw.githubusercontent.com/epicf/ef/dev/doc/figs/ribbon_beam_contour/countour_beam.png" width="400"/>
 </a>
 <br>
 <a href="https://github.com/epicf/ef/wiki/Single-Particle-In-Uniform-Magnetic-Field">Single particle in uniform magnetic field;</a>
