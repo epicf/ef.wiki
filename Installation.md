@@ -18,7 +18,7 @@ It works slower than C++, but much easier to install.
 git clone https://github.com/epicf/ef_python your-ef_python-dir
 ```
 
-### Compile from Source
+### C++ Compile from Source
 
 1) Install git and development tools ( compilers, make, etc... ):
 ```bash
