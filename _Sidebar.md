@@ -9,6 +9,7 @@
     * [Mathematical Model](https://github.com/epicf/ef/wiki/What-It-Is-and-How-It-Works#mathematical-model-description)
 * [Preprints and Published Works](https://github.com/epicf/ef/wiki/Preprints-and-Published-Works)
 * [Installation](https://github.com/epicf/ef/wiki/Installation)
+* [Quick start](https://github.com/epicf/ef/wiki/Quick-start)
 * [Examples](https://github.com/epicf/ef/wiki/Examples)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Single Particle  
     * [Single Particle in Free Space](https://github.com/epicf/ef/wiki/Single-Particle-in-Free-Space)
