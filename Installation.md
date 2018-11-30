@@ -42,11 +42,11 @@ make
 ```
 
 5) To check how program is works run example from folder "examples":
-'''bash
+```bash
 cd examples/axially_symmetric_beam_contour
 sh run_example.sh
-'''
-Description of examples you can find here https://github.com/epicf/ef/wiki/Examples
+```
+Description of examples you can find here [Examples](https://github.com/epicf/ef/wiki/Examples)
 
 ### Optional Dependencies
 
