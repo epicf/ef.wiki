@@ -27,7 +27,7 @@ sudo apt-get install build-essential
 
 2) Install dependencies( boost, petsc, hdf5 ). Make sure to install *-dev packages, since they contain header files necessary for compilation:
 ```bash
-sudo apt-get install libboost-all-dev petsc-dev libhdf5-dev
+sudo apt-get install libboost-all-dev libhdf5-dev
 ```
 
 3) Clone the repository to your local computer:
