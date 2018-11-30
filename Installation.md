@@ -52,10 +52,11 @@ pip3 install numpy scipy h5py
 cd examples/axially_symmetric_beam_contour
 sh run_example.sh
 ```
-As result you find several h5 files in directory and picture of beam <p align="center">
+As result you find several h5 files in directory and picture of beam. Description of examples you can find here [Examples](https://github.com/epicf/ef/wiki/Examples) 
+<p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/axially_symmetric_beam_contour/beam_contour.png" width="500"/>
 </p> 
-Description of examples you can find here [Examples](https://github.com/epicf/ef/wiki/Examples)
+
 
 ### Optional Dependencies
 
