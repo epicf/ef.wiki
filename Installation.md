@@ -41,7 +41,13 @@ cd your-ef-dir
 make 
 ```
 
-5) To check how program is works run example from folder "examples":
+5) To check how program is works run example from folder "examples". Python3 is used to access h5files. Therefore you can install pip3 and numpy, scipy and h5py
+
+```bash
+sudo apt-get install python3-pip
+pip3 install numpy scipy h5py
+```
+
 ```bash
 cd examples/axially_symmetric_beam_contour
 sh run_example.sh
