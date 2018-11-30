@@ -41,6 +41,13 @@ cd your-ef-dir
 make 
 ```
 
+5) To check how program is works run example from folder "examples":
+'''bash
+cd examples/axially_symmetric_beam_contour
+sh run_example.sh
+'''
+Description of examples you can find here https://github.com/epicf/ef/wiki/Examples
+
 ### Optional Dependencies
 
 1) [Hdftools](https://www.hdfgroup.org/HDF5/Tutor/cmdtools.html) and [hdfview](https://www.hdfgroup.org/HDF5/Tutor/hdfview.html) are helpfull in order to examine output *.h5 files. Hdftools are console, hdfview is graphical.
