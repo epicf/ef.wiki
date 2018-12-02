@@ -10,6 +10,11 @@ it is a good way to become familiar with how the program works.
 # To run the example:
 cd your-ef-dir; cd examples/single_particle_in_free_space; sh run_example.sh
 ```
+Jupyter Notebook:  
+https://github.com/epicf/ef_python/blob/master/examples/single_particle_in_free_space/single_particle_in_free_space.ipynb
+
+Live in Google Colab:  
+https://colab.research.google.com/drive/1sXa2tNonqMNLk7NjkUY6cx9_keGS3rG5
 
 In absence of external forces, a body moves in straight line with constant velocity
 
