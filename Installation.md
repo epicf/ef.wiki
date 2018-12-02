@@ -1,3 +1,45 @@
+Python version -- slower, but easier to install. 
+
+```bash
+sudo apt-get install git && 
+sudo apt-get install python3 python3-h5py python3-numpy python3-matplotlib python3-scipy &&
+sudo apt-get install jupyter &&
+sudo apt-get install hdf5-tools hdfview &&
+git clone https://github.com/epicf/ef_python your-ef_python-dir &&
+# test
+cd your-ef_python-dir/examples/axially_symmetric_beam_contour &&
+sh run_example.sh &&
+ls 
+```
+
+C++ version -- faster, but requires compilation. 
+```bash
+sudo apt-get install git build-essential libboost-dev libboost-program-options-dev libhdf5-dev &&
+sudo apt-get install python3 python3-h5py python3-numpy python3-matplotlib python3-scipy &&
+sudo apt-get install jupyter &&
+sudo apt-get install hdf5-tools hdfview &&
+git clone https://github.com/epicf/ef your-ef-dir &&
+cd your-ef-dir &&
+make &&
+# test
+cd ./examples/axially_symmetric_beam_contour &&
+sh run_example.sh &&
+ls
+```
+
+To check whether the program works, test example is launched. During the computation it should produce several `*.h5` files with the data; after it finishes -- a `.png` file with a picture of a beam profile, similar to the one below: 
+<p align="center">
+<img src="https://github.com/epicf/ef/blob/dev/doc/figs/axially_symmetric_beam_contour/beam_contour.png" width="500"/>
+</p> 
+
+In case the installation has been successful, it is suggested to examine available examples in the [wiki](https://github.com/epicf/ef/wiki/Examples). 
+
+
+
+
+
+
+<!---
 ### Git
 
 Currently it is possible to use either Python of C++ version of the program. 
@@ -41,7 +83,7 @@ cd your-ef-dir
 make 
 ```
 
-5) To check how program is works run example from folder "examples". Python3 is used to access h5files. Therefore you can install pip3 and numpy, scipy and h5py
+5)  Therefore you can install pip3 and numpy, scipy and h5py
 
 ```bash
 sudo apt-get install python3-pip
@@ -52,11 +94,6 @@ pip3 install numpy scipy h5py
 cd examples/axially_symmetric_beam_contour
 sh run_example.sh
 ```
-As result you find several h5 files in directory and picture of beam. Description of examples you can find here [Examples](https://github.com/epicf/ef/wiki/Examples) 
-<p align="center">
-<img src="https://github.com/epicf/ef/blob/dev/doc/figs/axially_symmetric_beam_contour/beam_contour.png" width="500"/>
-</p> 
-
 
 ### Optional Dependencies
 
@@ -121,3 +158,4 @@ This requires exporting them each time you log in into system:
 ```bash    
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:${HOME}/petsc/opt/lib/
 ```
+-->
