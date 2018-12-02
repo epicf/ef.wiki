@@ -6,6 +6,7 @@ sudo apt-get install python3 python3-numpy python3-matplotlib python3-scipy &&
 sudo apt-get install python3-h5py &&
 sudo apt-get install jupyter &&
 sudo apt-get install hdf5-tools hdfview &&
+# clone
 git clone https://github.com/epicf/ef_python your-ef_python-dir &&
 # test
 cd your-ef_python-dir/examples/axially_symmetric_beam_contour &&
@@ -21,6 +22,7 @@ sudo apt-get install python3 python3-numpy python3-matplotlib python3-scipy &&
 sudo apt-get install python3-h5py &&
 sudo apt-get install jupyter &&
 sudo apt-get install hdf5-tools hdfview &&
+# clone and compile
 git clone https://github.com/epicf/ef your-ef-dir &&
 cd your-ef-dir &&
 make &&
