@@ -2,7 +2,8 @@ Python version -- slower, but easier to install.
 
 ```bash
 sudo apt-get install git && 
-sudo apt-get install python3 python3-h5py python3-numpy python3-matplotlib python3-scipy &&
+sudo apt-get install python3 python3-numpy python3-matplotlib python3-scipy &&
+sudo apt-get install python3-h5py &&
 sudo apt-get install jupyter &&
 sudo apt-get install hdf5-tools hdfview &&
 git clone https://github.com/epicf/ef_python your-ef_python-dir &&
@@ -14,8 +15,10 @@ ls
 
 C++ version -- faster, but requires compilation. 
 ```bash
-sudo apt-get install git build-essential libboost-dev libboost-program-options-dev libhdf5-dev &&
-sudo apt-get install python3 python3-h5py python3-numpy python3-matplotlib python3-scipy &&
+sudo apt-get install git build-essential &&
+sudo apt-get install libboost-dev libboost-program-options-dev libhdf5-dev &&
+sudo apt-get install python3 python3-numpy python3-matplotlib python3-scipy &&
+sudo apt-get install python3-h5py &&
 sudo apt-get install jupyter &&
 sudo apt-get install hdf5-tools hdfview &&
 git clone https://github.com/epicf/ef your-ef-dir &&
