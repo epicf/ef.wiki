@@ -25,8 +25,10 @@ Two of the most interesting open source codes are
 
 Besides, there are a lot of other codes:
 
+* [P-I-C-S-A-R](https://picsar.net/)
 * OSIRIS, MAGTAIL, PARSEC, QuickPIC, UPIC, and OSHUN"	https://plasmasim.physics.ucla.edu/codes
 * Educational codes http://picksc.idre.ucla.edu/software/skeleton-code/software-skeleton-code-openmpmpi/
+
 
 **High-energy physics**  
 Most codes in this category do not implement PIC for space charge
