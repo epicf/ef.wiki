@@ -1,4 +1,4 @@
-Python version -- slower, but easier to install. 
+Python version -- slower, but easier to install: 
 
 ```bash
 sudo apt-get install git && 
@@ -14,7 +14,7 @@ sh run_example.sh &&
 ls 
 ```
 
-C++ version -- faster, but requires compilation. 
+C++ version -- faster, but requires compilation: 
 ```bash
 sudo apt-get install git build-essential &&
 sudo apt-get install libboost-dev libboost-program-options-dev libhdf5-dev &&
@@ -32,7 +32,7 @@ sh run_example.sh &&
 ls
 ```
 
-To check whether the program works, test example is launched. During the computation it should produce several `*.h5` files with the data; after it finishes -- a `.png` file with a picture of a beam profile, similar to the one below: 
+Test example is launched to check whether the program has been installed correctly. During the computation it should produce several `*.h5` files with the data; after it finishes -- a `.png` file with a picture of a beam profile, similar to the one below: 
 <p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/axially_symmetric_beam_contour/beam_contour.png" width="500"/>
 </p> 
