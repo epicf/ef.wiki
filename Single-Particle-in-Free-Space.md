@@ -6,7 +6,7 @@ In absence of external forces a body moves in straight line with constant veloci
 
 ![](http://mathurl.com/hk7w4d6.png)
 
-This is simulated in this example:
+This is simulated in the example:
 
 <p align="center">
 <img src="https://github.com/epicf/ef/blob/dev/doc/figs/single_particle_in_free_space/3d.png" width="500"/>
