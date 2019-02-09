@@ -5,7 +5,7 @@ sudo apt-get install git &&
 sudo apt-get install python3 &&
 sudo apt-get install jupyter &&
 sudo apt-get install hdf5-tools hdfview &&
-# clone and install python packages
+# clone and install necessary python packages
 git clone https://github.com/epicf/ef_python your-ef_python-dir &&
 pip3 install --user --requirement your-ef_python-dir/requirements.txt
 # test
