@@ -2,12 +2,12 @@ Python version -- slower, but easier to install:
 
 ```bash
 sudo apt-get install git && 
-sudo apt-get install python3 python3-numpy python3-matplotlib python3-scipy &&
-sudo apt-get install python3-h5py &&
+sudo apt-get install python3 &&
 sudo apt-get install jupyter &&
 sudo apt-get install hdf5-tools hdfview &&
-# clone
+# clone and install python packages
 git clone https://github.com/epicf/ef_python your-ef_python-dir &&
+pip3 install --user --requirements your-ef_python-dir/requirements.txt
 # test
 cd your-ef_python-dir/examples/axially_symmetric_beam_contour &&
 sh run_example.sh &&
