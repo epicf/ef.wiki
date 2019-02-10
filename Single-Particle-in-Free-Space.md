@@ -1,6 +1,6 @@
 Dynamics of a single particle in free space is the simplest kind of simulation.
 It allows to check basic functionality of the program, and 
-it is a good example to become familiar with the way the program works.
+it is a good example to introduce the way the program works.
 
 In absence of external forces a body moves in straight line with constant velocity:  
 
