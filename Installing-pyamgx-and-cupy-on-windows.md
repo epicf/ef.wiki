@@ -3,17 +3,20 @@ Step-by-step install guide, works on Windows 10
 
 ## Requirements
 
+python >=2.6,<=2.7
+
 ### CUDA
 
 Use [CUDA 10.1.105 ](https://developer.nvidia.com/cuda-10.1-download-archive-base)
 
 AMGX needs a fix for (internal) CUDA sparse matrix change: https://github.com/NVIDIA/AMGX/issues/75 to use newer versions (10.1.168 should work too, but was not tested).
+**_TODO: check that it was fixed_**
 
 ### Cmake
 https://cmake.org/download/
 
 ### Compiler
-Use [Visual Studio 2017](https://visualstudio.microsoft.com/vs/older-downloads/), AMGX needs a fix to be compiled with VS2019: https://github.com/NVIDIA/AMGX/issues/79
+Use [Visual Studio 2017](https://visualstudio.microsoft.com/vs/older-downloads/), AMGX does not compile with VS2019: https://github.com/NVIDIA/AMGX/issues/79
 
 ### scipy and cython
 `pip install scipy cython`
