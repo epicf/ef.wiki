@@ -29,8 +29,8 @@ Just `pip install cupy-cuda101`
 ### AMGX
 See also https://github.com/NVIDIA/AMGX#-building
 1. From empty AMGX build dir (for example AMGX/build):
-  - in powershell `& "C:\Program Files\CMake\bin\cmake.exe" -G "Visual Studio 15 2017" ..`
-  - in cmd `"C:\Program Files\CMake\bin\cmake.exe" -G "Visual Studio 15 2017" ..`
+  - in powershell `& "C:\Program Files\CMake\bin\cmake.exe" -G "Visual Studio 15 2017 Win64" ..`
+  - in cmd `"C:\Program Files\CMake\bin\cmake.exe" -G "Visual Studio 15 2017 Win64" ..`
 2. Open build/AMG.sln in VS 2017
 3. Switch build configuration from Debug to Release (https://github.com/NVIDIA/AMGX/issues/43)
 4. Build solution (TODO: find minimal necessary projects, maybe just amgx_core or amgx.sh is enough)
