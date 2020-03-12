@@ -3,7 +3,7 @@ Step-by-step install guide, works on Windows 10
 
 ## Requirements
 
-python >=2.6,<=2.7
+python >=3.6,<=3.7
 
 ### CUDA
 
