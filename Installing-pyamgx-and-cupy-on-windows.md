@@ -41,6 +41,6 @@ See also https://pyamgx.readthedocs.io/en/latest/install.html
 2. in setup.py add in setup arguments (line 54) `data_files=[('lib\\site-packages\\', [AMGX_BUILD_DIR + "\\amgxsh.dll"])]`
 3. in cmd 
   1. don't forget to activate your ef_python venv
-  2. `SET AMGX_DIR={{your AMGX source dir}}`
-  3. `SET AMGX_BUILD_DIR={{your AMGX build dir}}\Release`
-  4. pip install {{your pyamgx dir}}
+  2. `SET AMGX_DIR="your AMGX source dir"`
+  3. `SET AMGX_BUILD_DIR="your AMGX build dir\Release"`
+  4. pip install "your pyamgx dir"
