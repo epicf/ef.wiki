@@ -7,10 +7,7 @@ python >=3.6,<=3.7
 
 ### CUDA
 
-Use [CUDA 10.1.105 ](https://developer.nvidia.com/cuda-10.1-download-archive-base)
-
-AMGX needs a fix for (internal) CUDA sparse matrix change: https://github.com/NVIDIA/AMGX/issues/75 to use newer versions (10.1.168 should work too, but was not tested).
-**_TODO: check that it was fixed_**
+Latest [CUDA](https://developer.nvidia.com/cuda-downloads) (1.0.2) works now.
 
 ### Cmake
 https://cmake.org/download/
@@ -33,7 +30,7 @@ See also https://github.com/NVIDIA/AMGX#-building
   - in cmd `"C:\Program Files\CMake\bin\cmake.exe" -G "Visual Studio 15 2017 Win64" ..`
 2. Open build/AMG.sln in VS 2017
 3. Switch build configuration from Debug to Release (https://github.com/NVIDIA/AMGX/issues/43)
-4. Build solution (TODO: find minimal necessary projects, maybe just amgx_core or amgx.sh is enough)
+4. Build amgx.sh project, it is enough to install pyamgx.
 
 ### pyamgx
 See also https://pyamgx.readthedocs.io/en/latest/install.html
